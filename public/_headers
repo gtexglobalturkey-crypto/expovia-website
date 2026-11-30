@@ -1,0 +1,4 @@
+# Mailing HTML must be served unmodified (no injected scripts), so Mailrelay can import it.
+/mailing/*
+  Cache-Control: public, max-age=300, no-transform
+  X-Robots-Tag: noindex
