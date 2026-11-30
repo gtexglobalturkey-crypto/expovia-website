@@ -23,3 +23,10 @@ Konu: "Vietnam Pazarında Yeni İhracat Fırsatları | CONTECH VIETNAM 2027" · 
 ## Güncelleme (30.11.2026, kullanıcı onaylı)
 Afiş başlığı değiştirildi: `afis-tr-v2.jpg` ("Uluslararası İş İnşaat Makineleri Madencilik ve Ulaştırma Altyapı İhtisas Fuarı").
 Orijinal `afis-tr.jpg` korunuyor.
+
+## Katılımcı logoları (30.11.2026)
+- Bölüm: components/65-participants.html + campaigns/*.json içindeki participants alanları. Alan yoksa bölüm çıkmaz.
+- 11 logo kullanıcı onayıyla eklendi (public/mailing/assets/contech-vietnam-2027/logos/).
+- Kayıt: XCMG, Zoomlion, JFE, Nippon, EIRICH, DKSH → src/data/contechPastExhibitors.js; Herrenknecht, SICOMA, Zenith, Vanguard, Koken → Drive "CONTECH Katılımcıları.xlsx" (dosyada yıl yok).
+- Yeni logo kaynakları: herrenknecht.com, koken-boring.co.jp, zenithcrusher.com, vanguardtec.com, themixingsolution.com (SICOMA işareti kırpıldı).
+- Logo kullanım izni teyit edilmedi.

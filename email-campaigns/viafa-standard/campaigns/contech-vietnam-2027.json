@@ -19,10 +19,22 @@
   ],
   "benefits_title": "Firmanız İçin Ticari Fırsatlar",
   "benefits": [
-    ["Yeni ticari bağlantılar", "Vietnam ve Güneydoğu Asya pazarında yeni iş ilişkileri kurun."],
-    ["Distribütörlük ağı", "Bölgede distribütörlük ağınızı geliştirme imkânını değerlendirin."],
-    ["İhracat fırsatları", "Ürün ve teknolojilerinizi sergileyerek yeni pazarlara açılın."],
-    ["Türkçe katılım desteği", "Katılım sürecinizin tüm aşamalarında VIAFA yanınızda."]
+    [
+      "Yeni ticari bağlantılar",
+      "Vietnam ve Güneydoğu Asya pazarında yeni iş ilişkileri kurun."
+    ],
+    [
+      "Distribütörlük ağı",
+      "Bölgede distribütörlük ağınızı geliştirme imkânını değerlendirin."
+    ],
+    [
+      "İhracat fırsatları",
+      "Ürün ve teknolojilerinizi sergileyerek yeni pazarlara açılın."
+    ],
+    [
+      "Türkçe katılım desteği",
+      "Katılım sürecinizin tüm aşamalarında VIAFA yanınızda."
+    ]
   ],
   "sectors": [
     "İş ve inşaat makineleri",
@@ -36,11 +48,81 @@
     "Altyapı ve yapı teknolojileri"
   ],
   "stats_title": "ORGANİZATÖRÜN 2027 HEDEFLERİ",
-  "stats": [["250", "katılımcı firma"], ["5.000", "profesyonel ziyaretçi"], ["10.000 m²", "sergi alanı"]],
+  "stats": [
+    [
+      "250",
+      "katılımcı firma"
+    ],
+    [
+      "5.000",
+      "profesyonel ziyaretçi"
+    ],
+    [
+      "10.000 m²",
+      "sergi alanı"
+    ]
+  ],
   "stats_note": "Kaynak: Organizatör HADIFA'nın 2027 broşürü ve contechvietnam.com. Rakamlar hedef/tahmindir, gerçekleşmiş sonuç değildir.",
   "representation_text": "Fuarın <strong>Türkiye resmi satış temsilcisi VIAFA</strong> olarak, katılım sürecinizin tüm aşamalarında Türkçe destek sağlamaktayız.",
   "offer_text": "Güncel stand seçenekleri, katılım ücretleri, yerleşim planı ve devlet desteği imkânları hakkında bilgi almak için bizimle iletişime geçebilirsiniz.",
   "contact_name": "Gülşah Eryıldırım",
   "contact_email": "gulsah@expoviafair.com",
-  "phones": [["+905427895593", "+90 542 789 55 93"], ["+905427895591", "+90 542 789 55 91"]]
+  "phones": [
+    [
+      "+905427895593",
+      "+90 542 789 55 93"
+    ],
+    [
+      "+905427895591",
+      "+90 542 789 55 91"
+    ]
+  ],
+  "participants_title": "Önceki Yıllarda Katılan Firmalardan Bazıları",
+  "participants_note": "Fuarın geçmiş edisyonlarına katılan firmalardan bir seçkidir; 2027 katılımcı listesi değildir.",
+  "participants": [
+    [
+      "herrenknecht.png",
+      "Herrenknecht"
+    ],
+    [
+      "xcmg.png",
+      "XCMG"
+    ],
+    [
+      "zoomlion.png",
+      "Zoomlion"
+    ],
+    [
+      "jfe-steel.png",
+      "JFE Steel"
+    ],
+    [
+      "nippon-steel.png",
+      "Nippon Steel"
+    ],
+    [
+      "eirich.png",
+      "EIRICH"
+    ],
+    [
+      "dksh.png",
+      "DKSH"
+    ],
+    [
+      "sicoma.png",
+      "SICOMA"
+    ],
+    [
+      "zenith-mineral.png",
+      "Zenith Mineral"
+    ],
+    [
+      "vanguard.png",
+      "Vanguard Machinery"
+    ],
+    [
+      "koken.png",
+      "Koken Boring Machine"
+    ]
+  ]
 }
