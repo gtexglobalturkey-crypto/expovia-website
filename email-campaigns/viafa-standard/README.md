@@ -7,6 +7,7 @@
 - Yeni fuar (SECUREX, WAMPEX …): JSON dosyasını kopyalayın, görselleri `public/mailing/assets/<slug>/` altına koyun, derleyin.
   `fair_logo` boş bırakılırsa fuar logosu gösterilmez.
 - Çıktı: `public/mailing/<slug>.html` → https://expoviafair.com/mailing/<slug> (Cloudflare Pages `.html` adresini uzantısız adrese yönlendirir).
+- **Standart (kullanıcı kararı, 01.12.2026):** VIAMATE bölümü tüm VIAFA maillerinde imza gibi yer alır; kaldırılmaz, kampanyaya göre değiştirilmez.
 - VIAMATE bileşeni yalnızca `[[assets]]` değişkenine bağlıdır. Özellik metni uygulamanın gerçek işlevleriyle sınırlıdır
   (satış fırsatı takibi uygulamada bulunmadığı için yazılmaz).
 - Abonelikten çıkış: Mailrelay `{{ unsubscribe_url }}`.
