@@ -19,3 +19,7 @@ Konu: "Vietnam Pazarında Yeni İhracat Fırsatları | CONTECH VIETNAM 2027" · 
 - Ekranlar: `src/assets/images/viamate/optimized/viamate-home-tr.webp`, `viamate-meeting-details-tr.webp`
 - Rozet: play.google.com/intl/en_us/badges (Türkçe)
 - Abonelik değişkeni: help.mailrelay.com "Adding the unsubscribe link"
+
+## Güncelleme (30.11.2026, kullanıcı onaylı)
+Afiş başlığı değiştirildi: `afis-tr-v2.jpg` ("Uluslararası İş İnşaat Makineleri Madencilik ve Ulaştırma Altyapı İhtisas Fuarı").
+Orijinal `afis-tr.jpg` korunuyor.
