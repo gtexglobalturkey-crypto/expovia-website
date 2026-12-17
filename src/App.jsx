@@ -17,6 +17,7 @@ import EchoPathPrivacyPolicy, {
 import Exhibitions from "./pages/Exhibitions";
 import FlipItPrivacyPolicy from "./pages/FlipItPrivacyPolicy";
 import Home from "./pages/Home";
+import GemIndonesia2027 from "./pages/GemIndonesia2027";
 import Industries from "./pages/Industries";
 import MozaikPrivacyPolicy from "./pages/MozaikPrivacyPolicy";
 import NotFound from "./pages/NotFound";
@@ -62,6 +63,9 @@ function App() {
           path="/exhibition-detail/contech-vietnam-2027"
           element={<ContechVietnam2027 />}
         />
+
+        <Route path="/exhibition-detail/inapa-2027" element={<GemIndonesia2027 event="inapa" />} />
+        <Route path="/exhibition-detail/transport-logistics-indonesia-2027" element={<GemIndonesia2027 event="logistics" />} />
 
         <Route
           path="/industries"
