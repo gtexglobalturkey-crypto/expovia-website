@@ -25,9 +25,11 @@
   margin-top: 26px;
 }
 
-/* Right hero column: the other five sub-fair logos of the same event,
-   stacked, evenly spaced and at their original aspect ratios. Sized to
-   balance the left column's height without stretching the hero. */
+/* Right hero column: the other five sub-fair logos of the same event in a
+   2 + 2 + 1 grid (last row centered, full span). Each li carries a
+   --logo-h render height from GemHero.jsx; padded source files pass a
+   larger value so the marks themselves weigh the same. Original aspect
+   ratios are kept via object-fit: contain. */
 .gem-hero-logos {
   margin: 0;
   padding: 26px 30px;
@@ -39,7 +41,7 @@
 }
 
 .gem-hero-logos-label {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   text-align: center;
   color: #80162a;
   font-size: 0.78rem;
@@ -50,7 +52,8 @@
 
 .gem-hero-logos-list {
   display: grid;
-  gap: 14px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 24px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -60,12 +63,16 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 62px;
+  height: var(--logo-h, 110px);
+}
+
+.gem-hero-logos-list li:last-child {
+  grid-column: 1 / -1;
 }
 
 .gem-hero-logos-list img {
-  max-width: 88%;
-  max-height: 62px;
+  max-width: 100%;
+  max-height: var(--logo-h, 110px);
   width: auto;
   height: auto;
   object-fit: contain;
@@ -84,12 +91,16 @@
     padding: 20px 24px;
   }
 
+  .gem-hero-logos-list {
+    gap: 12px 16px;
+  }
+
   .gem-hero-logos-list li {
-    height: 54px;
+    height: calc(var(--logo-h, 110px) * 0.68);
   }
 
   .gem-hero-logos-list img {
-    max-height: 54px;
+    max-height: calc(var(--logo-h, 110px) * 0.68);
   }
 }
 

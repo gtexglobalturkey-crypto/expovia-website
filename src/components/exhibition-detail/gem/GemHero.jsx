@@ -22,8 +22,11 @@ import karoseriLogo from "../../../assets/exhibitions/gem/logos/karoseri.png";
 
 // Official organizer artwork: logos from the event sites (see the source
 // manifest in gemIndonesia2027.js). The hero shows the main fair's logo on
-// the left only; the right column stacks the other five sub-fair logos of
-// the same event, never the main fair's own logo.
+// the left only; the right panel lays the other five sub-fair logos of the
+// same event out as a 2 + 2 + 1 grid (last row centered), never the main
+// fair's own logo. heroH (px) is the render height; padded source files
+// (e.g. INABIKE's whitespace) get a larger render height to equalise the
+// visual weight of the marks themselves.
 const mainLogos = {
   inapa: inapaLogo,
   logistics: logisticsLogo,
@@ -31,7 +34,7 @@ const mainLogos = {
 
 const sideLogos = {
   inapa: [
-    { name: "INABIKE 2027", src: inabikeLogo, width: 512, height: 512 },
+    { name: "INABIKE 2027", src: inabikeLogo, width: 512, height: 512, heroH: 150 },
     {
       name: "Tyre & Rubber Indonesia 2027",
       src: tyreLogo,
@@ -95,7 +98,7 @@ function GemHero({ event }) {
       cta: "Request Participation Information",
       scopeAnchor: "Explore the Sub-Fairs",
       ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
-      sideLabel: "Co-Located Sub-Fairs",
+      sideLabel: "Co-Located Exhibitions",
     },
     tr: {
       dateLabel: "Tarih",
@@ -105,7 +108,7 @@ function GemHero({ event }) {
       cta: "Katılım Bilgisi Talep Edin",
       scopeAnchor: "Alt Fuarları İnceleyin",
       ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
-      sideLabel: "Eş Zamanlı Alt Fuarlar",
+      sideLabel: "Eş Zamanlı Fuarlar",
     },
   };
 
@@ -184,7 +187,10 @@ function GemHero({ event }) {
 
             <ul className="gem-hero-logos-list">
               {sideLogos[event].map((logo) => (
-                <li key={logo.name}>
+                <li
+                  key={logo.name}
+                  style={{ "--logo-h": `${logo.heroH ?? 110}px` }}
+                >
                   <img
                     src={logo.src}
                     alt={`${logo.name} ${logoSuffix}`}
