@@ -18,6 +18,14 @@ export const PAGE_TITLES = {
     tr: "CONTECH Vietnam 2027 – Hanoi İnşaat, Madencilik ve Ulaştırma Fuarı | VIAFA",
     en: "CONTECH Vietnam 2027 – Construction, Mining & Transport Exhibition in Hanoi | VIAFA",
   },
+  inapa2027: {
+    tr: "INAPA 2027 – Endonezya Otomotiv Parça, Aksesuar ve Ekipman Fuarı | VIAFA",
+    en: "INAPA 2027 – Indonesia Auto Parts, Accessories & Equip Exhibition | VIAFA",
+  },
+  transportLogisticsIndonesia2027: {
+    tr: "Transport & Logistics Indonesia 2027 – Cakarta Lojistik Fuarı | VIAFA",
+    en: "Transport & Logistics Indonesia 2027 – Jakarta | VIAFA",
+  },
   industries: {
     tr: "Hizmet Verdiğimiz Sektörler | VIAFA",
     en: "Industries We Serve | VIAFA",

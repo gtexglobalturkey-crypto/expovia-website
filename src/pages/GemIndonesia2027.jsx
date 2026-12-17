@@ -1,101 +1,89 @@
-import { Link } from "react-router-dom";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
-import SEO from "../components/seo/SEO";
-import { useTranslation } from "../hooks/useTranslation";
-import "./GemIndonesia2027.css";
 
-const events = {
+import SEO from "../components/seo/SEO";
+
+import GemHero from "../components/exhibition-detail/gem/GemHero";
+import GemAbout from "../components/exhibition-detail/gem/GemAbout";
+import GemFairs from "../components/exhibition-detail/gem/GemFairs";
+import GemProducts from "../components/exhibition-detail/gem/GemProducts";
+import GemProfiles from "../components/exhibition-detail/gem/GemProfiles";
+import GemMarket from "../components/exhibition-detail/gem/GemMarket";
+import GemGallery from "../components/exhibition-detail/gem/GemGallery";
+import GemCrossLink from "../components/exhibition-detail/gem/GemCrossLink";
+import GemCTA from "../components/exhibition-detail/gem/GemCTA";
+
+import { PAGE_TITLES } from "../config/pageTitles";
+import {
+  GEM_INAPA_PATH,
+  GEM_LOGISTICS_PATH,
+} from "../data/gemIndonesia2027";
+import { useTranslation } from "../hooks/useTranslation";
+
+import ogImage from "../assets/exhibitions/gem/gem-inapa-2027-banner.webp";
+
+const PAGE_CONFIG = {
   inapa: {
-    name: "INAPA 2027",
-    slug: "inapa-2027",
-    label: ["Automotive Industry Exhibition", "Otomotiv Endüstrisi Fuarı"],
-    description: ["An international B2B meeting point for automotive parts, aftermarket products, equipment and mobility technologies.", "Otomotiv parçaları, satış sonrası ürünler, ekipman ve mobilite teknolojilerine yönelik uluslararası B2B buluşma noktası."],
-    sectors: [
-      ["automotive", "INAPA", "Automotive parts, accessories, electronics and workshop equipment.", "Otomotiv parçaları, aksesuarlar, elektronik ve servis ekipmanları."],
-      ["inabike", "INABIKE", "Motorcycles, scooters, parts and accessories.", "Motosiklet, scooter, yedek parça ve aksesuarlar."],
-      ["tyre-rubber", "Tyre & Rubber Indonesia", "Tyres, wheels, rubber products and manufacturing equipment.", "Lastik, jant, kauçuk ürünleri ve üretim ekipmanları."],
-      ["lube", "Lube Indonesia", "Lubricants, greases, additives and maintenance products.", "Madeni yağlar, gresler, katkı maddeleri ve bakım ürünleri."],
-      ["ev-charging", "EV & Charging Indonesia", "Electric vehicles, batteries and charging technologies.", "Elektrikli araçlar, bataryalar ve şarj teknolojileri."],
-      ["fastener-hardware", "Fastener & Hardware Indonesia", "Fasteners, industrial hardware and related technologies.", "Bağlantı elemanları, endüstriyel hırdavat ve ilgili teknolojiler."]
-    ]
+    path: GEM_INAPA_PATH,
+    titleKey: "inapa2027",
+    description: {
+      en: "INAPA 2027 (26–28 May 2027, Jakarta International Expo): Indonesia International Auto Parts, Accessories & Equip Exhibition, co-located with INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia and Fastener & Hardware Indonesia within Indonesia Automotive & Logistics Week. Companies from Türkiye can contact VIAFA about participation.",
+      tr: "INAPA 2027 (26–28 Mayıs 2027, Jakarta International Expo): Indonesia Automotive & Logistics Week kapsamında INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia ve Fastener & Hardware Indonesia ile eş zamanlı düzenlenen Indonesia International Auto Parts, Accessories & Equip Exhibition. Türkiye'deki firmalar katılım konusunda VIAFA ile iletişime geçebilir.",
+    },
   },
   logistics: {
-    name: "Transport & Logistics Indonesia 2027",
-    slug: "transport-logistics-indonesia-2027",
-    label: ["Transport & Logistics Exhibition", "Taşımacılık ve Lojistik Fuarı"],
-    description: ["An international B2B platform for transport, logistics, warehousing, material handling and related industrial technologies.", "Taşımacılık, lojistik, depolama, yük elleçleme ve ilgili endüstriyel teknolojilere yönelik uluslararası B2B platformu."],
-    sectors: [
-      ["logistics", "Transport & Logistics Indonesia", "Freight services, warehouse systems, automation and supply chain technologies.", "Yük taşımacılığı, depo sistemleri, otomasyon ve tedarik zinciri teknolojileri."],
-      ["forklift", "Forklift Indonesia", "Forklifts, lifting equipment and material handling systems.", "Forkliftler, kaldırma ekipmanları ve yük elleçleme sistemleri."],
-      ["conmine", "CONMINE", "Construction and mining machinery, heavy equipment and components.", "İnşaat ve maden makineleri, ağır ekipman ve parçaları."],
-      ["cold-storage", "Cold Storage & Logistics Indonesia", "Industrial refrigeration, cold storage and cold chain logistics.", "Endüstriyel soğutma, soğuk hava depoları ve soğuk zincir lojistiği."],
-      ["commercial-vehicles", "Commercial Vehicles / Karoseri", "Commercial vehicles, trailers, bodywork and vehicle-mounted equipment.", "Ticari araçlar, treylerler, karoser ve araç üstü ekipmanlar."]
-    ]
-  }
+    path: GEM_LOGISTICS_PATH,
+    titleKey: "transportLogisticsIndonesia2027",
+    description: {
+      en: "Transport & Logistics Indonesia 2027 (26–28 May 2027, Jakarta International Expo): the international transport, logistics, equipment and services exhibition, co-located with Forklift Indonesia, CON-MINE, BusTruck Southeast Asia, ColdChain & Logistics Indonesia and Karoseri Indonesia within Indonesia Automotive & Logistics Week. Companies from Türkiye can contact VIAFA about participation.",
+      tr: "Transport & Logistics Indonesia 2027 (26–28 Mayıs 2027, Jakarta International Expo): Indonesia Automotive & Logistics Week kapsamında Forklift Indonesia, CON-MINE, BusTruck Southeast Asia, ColdChain & Logistics Indonesia ve Karoseri Indonesia ile eş zamanlı düzenlenen uluslararası taşımacılık, lojistik, ekipman ve hizmetler fuarı. Türkiye'deki firmalar katılım konusunda VIAFA ile iletişime geçebilir.",
+    },
+  },
 };
 
-export default function GemIndonesia2027({ event }) {
+// Draft pages for the two GEM Indonesia 2027 main exhibitions.
+// Deliberately kept out of the main exhibitions list and marked noIndex
+// until the owner approves publication. No prices; no hall-plan or
+// brochure download areas.
+function GemIndonesia2027({ event }) {
   const { language } = useTranslation();
-  const tr = language === "tr";
-  const i = tr ? 1 : 0;
-  const data = events[event];
-  const other = events[event === "inapa" ? "logistics" : "inapa"];
-  const cta = tr ? "Katılım Bilgisi Al" : "Request Participation Information";
-  return <>
-    <SEO title={data.name} description={data.description[i]} canonical={"/exhibition-detail/" + data.slug} noIndex />
-    <Header />
-    <main className="gem-2027">
-      <section className="exhibition-detail-hero contech-hero">
-        <div className="container detail-hero-grid">
-          <div className="detail-hero-content">
-            <p className="section-label">{data.label[i]}</p>
-            <h1 lang="en">{data.name}</h1>
-            <p className="detail-hero-description">{data.description[i]}</p>
-            <div className="detail-meta">
-              <div><strong>{tr ? "Tarih" : "Date"}</strong><span>{tr ? "26–28 Mayıs 2027" : "26–28 May 2027"}</span></div>
-              <div><strong>{tr ? "Fuar Alanı" : "Venue"}</strong><span>Jakarta International Expo (JIExpo), Jakarta</span></div>
-              <div><strong>{tr ? "Organizatör" : "Organizer"}</strong><span>GEM Indonesia</span></div>
-            </div>
-            <Link to="/contact" className="btn btn-primary">{cta}</Link>
-          </div>
-          <div className="gem-hero-panel">
-            <p>Indonesia Automotive &amp; Logistics Week</p>
-            <strong>{data.name}</strong>
-            <span>Jakarta · 2027</span>
-          </div>
-        </div>
-      </section>
-      <section className="section-spacing">
-        <div className="container">
-          <p className="section-label">{tr ? "Fuar kapsamı" : "Exhibition scope"}</p>
-          <h2>{tr ? "Sektörler ve eş zamanlı fuarlar" : "Sectors and co-located exhibitions"}</h2>
-          <p>{tr ? "İlgilendiğiniz ürün grubunu seçerek ilgili sektörü inceleyin." : "Explore the sector relevant to your products."}</p>
-          <nav className="gem-sector-nav" aria-label={tr ? "Sektörler" : "Sectors"}>
-            {data.sectors.map(([id,name]) => <a key={id} href={"#" + id}>{name}</a>)}
-          </nav>
-          <div className="gem-sector-grid">
-            {data.sectors.map(([id,name,en, turkish]) => <article id={id} key={id} className="gem-sector-card">
-              <h3 lang="en">{name}</h3><p>{tr ? turkish : en}</p>
-            </article>)}
-          </div>
-        </div>
-      </section>
-      <section className="section-spacing">
-        <div className="container">
-          <p className="section-label">{tr ? "Eş zamanlı ana fuar" : "Concurrent main exhibition"}</p>
-          <h2>{other.name}</h2><p>{other.description[i]}</p>
-          <Link to={"/exhibition-detail/" + other.slug} className="btn btn-primary">{tr ? "Fuarı İncele" : "View Exhibition"}</Link>
-        </div>
-      </section>
-      <section className="exhibition-detail-cta section-spacing">
-        <div className="container"><div className="cta-card">
-          <h2>{tr ? "Katılım seçeneklerini öğrenin" : "Explore participation options"}</h2>
-          <p className="cta-description">{tr ? "Stant seçenekleri, güncel yer durumu ve başvuru süreci hakkında VIAFA ile iletişime geçin." : "Contact VIAFA for booth options, current availability and application information."}</p>
-          <Link to="/contact" className="btn btn-primary">{cta}</Link>
-        </div></div>
-      </section>
-    </main>
-    <Footer />
-  </>;
+  const config = PAGE_CONFIG[event];
+
+  return (
+    <>
+      <SEO
+        title={PAGE_TITLES[config.titleKey][language]}
+        description={config.description[language]}
+        canonical={config.path}
+        image={ogImage}
+        noIndex
+      />
+
+      <Header />
+
+      <main>
+        <GemHero event={event} />
+
+        <GemAbout event={event} />
+
+        <GemFairs event={event} />
+
+        <GemProducts event={event} />
+
+        <GemProfiles event={event} />
+
+        <GemMarket event={event} />
+
+        <GemGallery event={event} />
+
+        <GemCrossLink event={event} />
+
+        <GemCTA event={event} />
+      </main>
+
+      <Footer />
+    </>
+  );
 }
+
+export default GemIndonesia2027;

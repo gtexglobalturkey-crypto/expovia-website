@@ -1,7 +1,405 @@
-.gem-2027 .gem-hero-panel { display: grid; align-content: center; gap: 1rem; min-height: 260px; padding: clamp(1.5rem, 5vw, 4rem); background: #7a1f2b; color: white; border-radius: 12px; overflow-wrap: anywhere; }
-.gem-hero-panel strong { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; }
-.gem-sector-nav { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0; }
-.gem-sector-nav a { border: 1px solid #7a1f2b; color: #7a1f2b; padding: .5rem .8rem; border-radius: 6px; }
-.gem-sector-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; }
-.gem-sector-card { border: 1px solid #dedede; border-radius: 10px; padding: 1.5rem; scroll-margin-top: 120px; }
-.gem-sector-card h3 { color: #7a1f2b; margin-bottom: .75rem; }
+// GEM Indonesia 2027 draft pages (INAPA 2027, Transport & Logistics
+// Indonesia 2027). Additive styles only: shared exhibition-detail and
+// Securex patterns (products-grid, overview, participation, cta) are
+// reused; everything new is prefixed .gem-.
+// Draft accent: deep red matching the existing #871c37 brand family.
+
+/* ------------------------------------------------------------------ */
+/* Hero                                                                */
+/* ------------------------------------------------------------------ */
+
+.gem-hero-logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 22px;
+  background: #ffffff;
+  border: 1px solid #e2ded7;
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(26, 24, 27, 0.06);
+}
+
+.gem-hero-logo img {
+  width: auto;
+  height: 68px;
+  object-fit: contain;
+}
+
+.gem-hero-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gem-hero-visual {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gem-hero-visual img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2ded7;
+  border-radius: 18px;
+  box-shadow:
+    0 28px 70px rgba(26, 24, 27, 0.12),
+    0 8px 22px rgba(26, 24, 27, 0.06);
+}
+
+.gem-hero-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.gem-hero-caption span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #871c37;
+  text-transform: uppercase;
+}
+
+.gem-hero-caption strong {
+  font-size: 0.85rem;
+  color: #55525a;
+}
+
+/* ------------------------------------------------------------------ */
+/* About                                                               */
+/* ------------------------------------------------------------------ */
+
+.gem-umbrella-note {
+  padding: 14px 18px;
+  background: rgba(135, 28, 55, 0.06);
+  border-left: 3px solid #871c37;
+  border-radius: 0 12px 12px 0;
+  font-size: 0.95rem;
+}
+
+.gem-facts-list {
+  display: grid;
+  gap: 10px;
+}
+
+.gem-fact-item {
+  position: relative;
+  padding: 14px 16px 14px 40px;
+  background: #ffffff;
+  border: 1px solid #e2ded7;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #27262a;
+}
+
+.gem-fact-item::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #871c37;
+  transform: translateY(-50%);
+}
+
+/* ------------------------------------------------------------------ */
+/* Sub-fair cards                                                      */
+/* ------------------------------------------------------------------ */
+
+.gem-fair-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.gem-fair-nav a {
+  padding: 8px 14px;
+  border: 1px solid #871c37;
+  border-radius: 999px;
+  color: #871c37;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.gem-fair-nav a:hover {
+  background: #871c37;
+  color: #ffffff;
+}
+
+.gem-fair-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 20px;
+}
+
+.gem-fair-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2ded7;
+  border-radius: 18px;
+  scroll-margin-top: 120px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gem-fair-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(26, 24, 27, 0.1);
+}
+
+.gem-fair-card h3 {
+  color: #871c37;
+}
+
+.gem-fair-sector {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #55525a;
+}
+
+.gem-fair-logo {
+  display: flex;
+  align-items: center;
+  min-height: 110px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #efede8;
+  border-radius: 12px;
+}
+
+.gem-fair-logo img {
+  max-width: 100%;
+  max-height: 84px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ------------------------------------------------------------------ */
+/* Product groups                                                      */
+/* ------------------------------------------------------------------ */
+
+.gem-scope-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gem-scope-list li {
+  position: relative;
+  padding: 14px 16px 14px 40px;
+  background: #ffffff;
+  border: 1px solid #e2ded7;
+  border-radius: 12px;
+}
+
+.gem-scope-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 16px;
+  color: #871c37;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------ */
+/* Exhibitor / visitor profiles                                        */
+/* ------------------------------------------------------------------ */
+
+.gem-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+
+.gem-profile-card {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2ded7;
+  border-radius: 18px;
+}
+
+.gem-profile-card h2 {
+  font-size: 1.25rem;
+  color: #871c37;
+  margin-bottom: 16px;
+}
+
+.gem-profile-card ul {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gem-profile-card li {
+  position: relative;
+  padding-left: 26px;
+}
+
+.gem-profile-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #871c37;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------ */
+/* Indonesia market                                                    */
+/* ------------------------------------------------------------------ */
+
+.gem-market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 20px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Gallery                                                             */
+/* ------------------------------------------------------------------ */
+
+.gem-gallery-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.gem-gallery-item {
+  margin: 0;
+}
+
+.gem-gallery-item img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2ded7;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(26, 24, 27, 0.08);
+}
+
+.gem-gallery-item figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #55525a;
+}
+
+/* ------------------------------------------------------------------ */
+/* Cross-link to the other main fair                                   */
+/* ------------------------------------------------------------------ */
+
+.gem-crosslink {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(135, 28, 55, 0.08), transparent 32%),
+    linear-gradient(180deg, #f7f7f5 0%, #efede8 100%);
+  border-top: 1px solid #e2ded7;
+  border-bottom: 1px solid #e2ded7;
+}
+
+.gem-crosslink-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.gem-crosslink-meta {
+  font-size: 0.9rem;
+  color: #55525a;
+}
+
+/* ------------------------------------------------------------------ */
+/* CTA                                                                 */
+/* ------------------------------------------------------------------ */
+
+.gem-cta-brand {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+  padding: 12px 18px;
+  background: #ffffff;
+  border-radius: 14px;
+}
+
+.gem-cta-brand--dark {
+  background: transparent;
+  padding-left: 0;
+}
+
+.gem-cta-brand--dark img {
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.25));
+}
+
+.gem-cta-brand img {
+  display: block;
+  width: auto;
+  height: 60px;
+  object-fit: contain;
+}
+
+.gem-cta-note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 900px) {
+  .gem-hero-logo img {
+    height: 56px;
+  }
+
+  .gem-fair-logo {
+    min-height: 96px;
+  }
+
+  .gem-fair-logo img {
+    max-height: 72px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gem-hero-logo img {
+    height: 48px;
+  }
+
+  .gem-hero-visual {
+    margin-top: 6px;
+  }
+
+  .gem-fair-card {
+    padding: 20px;
+  }
+
+  .gem-fair-logo img {
+    max-height: 60px;
+  }
+
+  .gem-cta-brand img {
+    height: 48px;
+  }
+
+  .gem-cta-brand--dark {
+    padding-left: 12px;
+  }
+}
