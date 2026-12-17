@@ -63,6 +63,8 @@ function GemIndonesia2027({ event }) {
       <main>
         <GemHero event={event} />
 
+        <GemMarket event={event} />
+
         <GemAbout event={event} />
 
         <GemFairs event={event} />
@@ -70,8 +72,6 @@ function GemIndonesia2027({ event }) {
         <GemProducts event={event} />
 
         <GemProfiles event={event} />
-
-        <GemMarket event={event} />
 
         <GemCrossLink event={event} />
 

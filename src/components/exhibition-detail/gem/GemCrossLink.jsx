@@ -29,13 +29,13 @@ function GemCrossLink({ event }) {
     en: {
       label: "Concurrent Main Exhibition",
       description:
-        "The second main exhibition of Indonesia Automotive & Logistics Week runs at the same time and venue. Explore its own sub-fairs, product groups, market figures and profiles.",
+        "The second main exhibition of Indonesia Automotive & Logistics Week runs at the same time and venue. Explore its own co-located fairs, product groups, market figures and profiles.",
       cta: language === "tr" ? "Fuarı İncele" : "View Exhibition",
     },
     tr: {
       label: "Eş Zamanlı Ana Fuar",
       description:
-        "Indonesia Automotive & Logistics Week'in ikinci ana fuarı aynı tarih ve mekânda düzenleniyor. Kendi alt fuarlarını, ürün gruplarını, pazar verilerini ve profillerini inceleyin.",
+        "Indonesia Automotive & Logistics Week'in ikinci ana fuarı aynı tarih ve mekânda düzenleniyor. Kendi eş zamanlı fuarlarını, ürün gruplarını, pazar verilerini ve profillerini inceleyin.",
       cta: "Fuarı İncele",
     },
   };

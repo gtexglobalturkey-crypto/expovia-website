@@ -34,10 +34,10 @@ function GemCTA({ event }) {
         ? "Interested in INAPA 2027?"
         : "Interested in Transport & Logistics Indonesia 2027?",
       description:
-        "Companies from Türkiye interested in exhibiting at Indonesia Automotive & Logistics Week are welcome to contact VIAFA to discuss their products, target sector and the sub-fairs relevant to them.",
+        "Companies from Türkiye interested in exhibiting at Indonesia Automotive & Logistics Week are welcome to contact VIAFA to discuss their products, target sector and the co-located fairs relevant to them.",
       benefits: [
         "Participation Guidance",
-        "Sector & Sub-Fair Fit Assessment",
+        "Sector & Fair Fit Assessment",
         "Pre-Exhibition Guidance",
       ],
       primary: "Contact VIAFA",
@@ -49,10 +49,10 @@ function GemCTA({ event }) {
         ? "INAPA 2027 ile mi ilgileniyorsunuz?"
         : "Transport & Logistics Indonesia 2027 ile mi ilgileniyorsunuz?",
       description:
-        "Indonesia Automotive & Logistics Week'e katılmayı düşünen Türkiye'deki firmalar; ürünlerini, hedef sektörlerini ve kendileriyle ilgili alt fuarları görüşmek üzere VIAFA ile iletişime geçebilir.",
+        "Indonesia Automotive & Logistics Week'e katılmayı düşünen Türkiye'deki firmalar; ürünlerini, hedef sektörlerini ve kendileriyle ilgili eş zamanlı fuarları görüşmek üzere VIAFA ile iletişime geçebilir.",
       benefits: [
         "Katılım Danışmanlığı",
-        "Sektör ve Alt Fuar Uygunluk Değerlendirmesi",
+        "Sektör ve Fuar Uygunluk Değerlendirmesi",
         "Fuar Öncesi Yönlendirme",
       ],
       primary: "VIAFA ile İletişime Geçin",
