@@ -2,7 +2,6 @@ import { useTranslation } from "../../../hooks/useTranslation";
 
 import {
   GEM_UMBRELLA,
-  gemEventFacts,
 } from "../../../data/gemIndonesia2027";
 
 // About-the-event section. All wording is grounded in the organizers' own

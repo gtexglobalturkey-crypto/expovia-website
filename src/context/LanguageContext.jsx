@@ -5,6 +5,9 @@ import {
   useState,
 } from "react";
 
+// Context and provider live together by design; splitting them only for
+// react-refresh adds indirection without benefit in this app.
+// eslint-disable-next-line react-refresh/only-export-components
 export const LanguageContext = createContext(null);
 
 const DEFAULT_LANGUAGE = "en";
