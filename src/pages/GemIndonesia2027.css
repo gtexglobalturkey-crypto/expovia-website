@@ -1,0 +1,7 @@
+.gem-2027 .gem-hero-panel { display: grid; align-content: center; gap: 1rem; min-height: 260px; padding: clamp(1.5rem, 5vw, 4rem); background: #7a1f2b; color: white; border-radius: 12px; overflow-wrap: anywhere; }
+.gem-hero-panel strong { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; }
+.gem-sector-nav { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0; }
+.gem-sector-nav a { border: 1px solid #7a1f2b; color: #7a1f2b; padding: .5rem .8rem; border-radius: 6px; }
+.gem-sector-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; }
+.gem-sector-card { border: 1px solid #dedede; border-radius: 10px; padding: 1.5rem; scroll-margin-top: 120px; }
+.gem-sector-card h3 { color: #7a1f2b; margin-bottom: .75rem; }
