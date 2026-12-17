@@ -1,0 +1,571 @@
+/* GEM Indonesia 2027 exhibition pages (inapa-2027,
+   transport-logistics-indonesia-2027).
+   Imported globally via src/index.css so the gem- classes always load —
+   the V1 bug was a missing CSS import, not missing rules.
+   Layout vocabulary reuses the SECUREX/CONTECH detail-page system
+   (section-spacing, section-header, overview-card, cta-card). */
+
+/* ------------------------------------------------------------------ */
+/* Hero                                                                */
+/* ------------------------------------------------------------------ */
+
+.gem-hero-logo {
+  display: flex;
+  align-items: center;
+  margin: 0 0 18px;
+}
+
+.gem-hero-logo img {
+  width: 132px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.gem-hero-actions {
+  margin-top: 26px;
+}
+
+.gem-hero-visual {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+  align-self: center;
+}
+
+.gem-hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1600 / 400;
+  object-fit: cover;
+}
+
+/* The official banners are wide strips; keep them readable at the
+   detail-page column width without stretching. */
+@media (max-width: 1024px) {
+  .detail-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gem-hero-visual {
+    order: -1;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* About / overview                                                    */
+/* ------------------------------------------------------------------ */
+
+.gem-umbrella-note {
+  margin: 18px 0 0;
+  padding: 14px 18px;
+  background: rgba(128, 22, 42, 0.06);
+  border-left: 3px solid #80162a;
+  border-radius: 0 10px 10px 0;
+  font-size: 0.95rem;
+}
+
+.gem-facts-list {
+  display: grid;
+  gap: 12px;
+}
+
+.gem-fact-item {
+  margin: 0;
+  padding: 12px 16px;
+  background: #f8f7f5;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+/* ------------------------------------------------------------------ */
+/* Sub-fair navigation                                                 */
+/* ------------------------------------------------------------------ */
+
+.gem-fair-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 0 0 40px;
+}
+
+.gem-fair-nav a {
+  display: inline-block;
+  padding: 9px 18px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  border-radius: 999px;
+  color: #1f2937;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gem-fair-nav a:hover,
+.gem-fair-nav a:focus-visible {
+  border-color: #80162a;
+  color: #80162a;
+  box-shadow: 0 4px 14px rgba(128, 22, 42, 0.14);
+}
+
+/* Anchor targets must clear the sticky header. */
+.gem-fair-card {
+  scroll-margin-top: 110px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Sub-fair horizontal cards                                           */
+/* ------------------------------------------------------------------ */
+
+.gem-fair-list {
+  display: grid;
+  gap: 36px;
+}
+
+.gem-fair-card {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 32px;
+  padding: 34px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.gem-fair-logo-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: start;
+  padding: 18px;
+  background: #f8f7f5;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  border-radius: 14px;
+  min-height: 150px;
+}
+
+.gem-fair-logo-panel img {
+  max-width: 100%;
+  max-height: 140px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.gem-fair-body {
+  min-width: 0;
+}
+
+.gem-fair-body h3 {
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.gem-fair-sector {
+  margin: 0 0 14px;
+  color: #80162a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.gem-fair-intro {
+  margin: 0 0 20px;
+  color: #374151;
+  line-height: 1.65;
+}
+
+.gem-fair-detail {
+  margin: 0 0 20px;
+}
+
+.gem-fair-detail:last-child {
+  margin-bottom: 0;
+}
+
+.gem-fair-detail h4 {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.gem-fair-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gem-fair-chips li {
+  padding: 6px 13px;
+  background: #f8f7f5;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: #1f2937;
+}
+
+.gem-fair-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gem-fair-points {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  color: #374151;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.gem-fair-actions {
+  margin-top: 22px;
+}
+
+.gem-fair-actions .btn {
+  display: inline-block;
+}
+
+@media (max-width: 900px) {
+  .gem-fair-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 26px;
+  }
+
+  .gem-fair-logo-panel {
+    max-width: 320px;
+    min-height: 110px;
+  }
+
+  .gem-fair-logo-panel img {
+    max-height: 96px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gem-fair-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gem-fair-nav {
+    gap: 8px;
+  }
+
+  .gem-fair-nav a {
+    font-size: 0.8rem;
+    padding: 7px 14px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Product category grid                                               */
+/* ------------------------------------------------------------------ */
+
+.gem-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gem-product-card {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+}
+
+.gem-product-card h3 {
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(128, 22, 42, 0.25);
+  font-size: 1.08rem;
+}
+
+.gem-product-card ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+  color: #374151;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .gem-product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Profiles — balanced two columns on desktop                          */
+/* ------------------------------------------------------------------ */
+
+.gem-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.gem-profile-card {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+}
+
+.gem-profile-card h2 {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+}
+
+.gem-profile-card ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 9px;
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .gem-profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Market stats + opportunities                                        */
+/* ------------------------------------------------------------------ */
+
+.gem-market-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.gem-market-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 22px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-top: 3px solid #80162a;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+}
+
+.gem-market-value {
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #80162a;
+}
+
+.gem-market-label {
+  color: #1f2937;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  flex: 1;
+}
+
+.gem-market-source {
+  color: #6b7280;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.gem-market-opportunities {
+  padding: 30px;
+  background: #f8f7f5;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+}
+
+.gem-market-opportunities h3 {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+}
+
+.gem-market-opportunities ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 10px;
+  color: #374151;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------ */
+/* Buttons — .btn is scoped per section in this design system, so the  */
+/* GEM sections define their own button styling, matching the          */
+/* detail-page visual language.                                        */
+/* ------------------------------------------------------------------ */
+
+.gem-fair-actions .btn,
+.gem-crosslink-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 21px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.gem-fair-actions .btn:hover,
+.gem-crosslink-actions .btn:hover {
+  transform: translateY(-2px);
+}
+
+.gem-fair-actions .btn-secondary {
+  color: #27262a;
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid #d6d2ca;
+}
+
+.gem-crosslink-actions .btn-primary {
+  color: #ffffff;
+  background: #871c37;
+  border: 1px solid #871c37;
+  box-shadow: 0 12px 26px rgba(135, 28, 55, 0.16);
+}
+
+.gem-crosslink-actions .btn-primary:hover {
+  background: #71152d;
+  border-color: #71152d;
+}
+
+/* ------------------------------------------------------------------ */
+/* Cross-link promo card                                               */
+/* ------------------------------------------------------------------ */
+
+.gem-crosslink-card {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+.gem-crosslink-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f8f7f5;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  border-radius: 14px;
+}
+
+.gem-crosslink-logo img {
+  max-width: 100%;
+  max-height: 120px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.gem-crosslink-body {
+  min-width: 0;
+}
+
+.gem-crosslink-body h2 {
+  margin: 0 0 6px;
+  font-size: 1.45rem;
+  line-height: 1.3;
+}
+
+.gem-crosslink-tagline {
+  margin: 0 0 10px;
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.gem-crosslink-meta {
+  margin: 0 0 12px;
+  color: #80162a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.gem-crosslink-description {
+  margin: 0 0 20px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.gem-crosslink-actions {
+  display: flex;
+}
+
+@media (max-width: 900px) {
+  .gem-crosslink-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 28px;
+  }
+
+  .gem-crosslink-logo {
+    max-width: 280px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* CTA card additions                                                  */
+/* ------------------------------------------------------------------ */
+
+.gem-cta-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.gem-cta-brand img {
+  object-fit: contain;
+}
+
+.gem-cta-note {
+  max-width: 640px;
+  margin: 20px auto 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}

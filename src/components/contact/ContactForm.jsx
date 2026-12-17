@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "../../hooks/useTranslation";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mdenpjol";
@@ -15,6 +15,23 @@ const INITIAL_FORM = {
 
 function ContactForm() {
   const { language } = useTranslation();
+
+  // Exhibition pages link here as /contact?fair=<fair name>; the fair name
+  // prefills the message so the inquiry reaches VIAFA with its context.
+  const [searchParams] = useSearchParams();
+  const fairParam = searchParams.get("fair");
+
+  const getInitialForm = () =>
+    fairParam
+      ? {
+          ...INITIAL_FORM,
+          message: `${fairParam} — ${
+            language === "tr"
+              ? "katılım bilgisi talebi"
+              : "participation inquiry"
+          }`,
+        }
+      : INITIAL_FORM;
 
   const content = {
     en: {
@@ -78,7 +95,7 @@ function ContactForm() {
 
   const t = content[language];
 
-  const [form, setForm] = useState(INITIAL_FORM);
+  const [form, setForm] = useState(getInitialForm);
   const [status, setStatus] = useState("idle");
 
   function handleChange(event) {
@@ -112,7 +129,7 @@ function ContactForm() {
       });
 
       if (response.ok) {
-        setForm(INITIAL_FORM);
+        setForm(getInitialForm());
         setStatus("success");
       } else {
         setStatus("error");

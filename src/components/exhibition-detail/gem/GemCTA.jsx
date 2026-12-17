@@ -2,23 +2,37 @@ import { Link } from "react-router-dom";
 
 import { useTranslation } from "../../../hooks/useTranslation";
 
+import { gemEventMeta } from "../../../data/gemIndonesia2027";
+
 import inapaWhiteLogo from "../../../assets/exhibitions/gem/logos/inapa-white.png";
 import logisticsLogo from "../../../assets/exhibitions/gem/logos/transport-logistics.png";
 
+const ctaLogos = {
+  inapa: { src: inapaWhiteLogo, width: 84, height: 64, name: "INAPA" },
+  logistics: {
+    src: logisticsLogo,
+    width: 96,
+    height: 69,
+    name: "Transport & Logistics Indonesia",
+  },
+};
+
 // Participation & information request. Same structure and contact
-// mechanism (/contact) as the other exhibition pages. No prices, no
-// stand rates, and no hall-plan or brochure downloads are published —
-// those areas stay offline until the documents are approved.
+// mechanism (/contact) as the other exhibition pages; the fair name is
+// passed to the contact form. No prices, no stand rates, and no hall-plan
+// or brochure downloads are published — those areas stay offline until the
+// documents are approved.
 function GemCTA({ event }) {
   const { language } = useTranslation();
+  const config = gemEventMeta[event];
+  const ctaLogo = ctaLogos[event];
 
   const content = {
     en: {
       label: "Participation & Information Request",
-      title:
-        event === "inapa"
-          ? "Interested in INAPA 2027?"
-          : "Interested in Transport & Logistics Indonesia 2027?",
+      title: event === "inapa"
+        ? "Interested in INAPA 2027?"
+        : "Interested in Transport & Logistics Indonesia 2027?",
       description:
         "Companies from Türkiye interested in exhibiting at Indonesia Automotive & Logistics Week are welcome to contact VIAFA to discuss their products, target sector and the sub-fairs relevant to them.",
       benefits: [
@@ -31,10 +45,9 @@ function GemCTA({ event }) {
     },
     tr: {
       label: "Katılım ve Bilgi Talebi",
-      title:
-        event === "inapa"
-          ? "INAPA 2027 ile mi ilgileniyorsunuz?"
-          : "Transport & Logistics Indonesia 2027 ile mi ilgileniyorsunuz?",
+      title: event === "inapa"
+        ? "INAPA 2027 ile mi ilgileniyorsunuz?"
+        : "Transport & Logistics Indonesia 2027 ile mi ilgileniyorsunuz?",
       description:
         "Indonesia Automotive & Logistics Week'e katılmayı düşünen Türkiye'deki firmalar; ürünlerini, hedef sektörlerini ve kendileriyle ilgili alt fuarları görüşmek üzere VIAFA ile iletişime geçebilir.",
       benefits: [
@@ -48,6 +61,7 @@ function GemCTA({ event }) {
   };
 
   const t = content[language];
+  const contactHref = `/contact?fair=${encodeURIComponent(config.name)}`;
 
   return (
     <section className="exhibition-detail-cta section-spacing">
@@ -59,12 +73,10 @@ function GemCTA({ event }) {
             }`}
           >
             <img
-              src={event === "inapa" ? inapaWhiteLogo : logisticsLogo}
-              alt={`${event === "inapa" ? "INAPA" : "Transport & Logistics Indonesia"} ${
-                language === "tr" ? "logosu" : "logo"
-              }`}
-              width={event === "inapa" ? 84 : 96}
-              height={event === "inapa" ? 64 : 69}
+              src={ctaLogo.src}
+              alt={`${ctaLogo.name} ${language === "tr" ? "logosu" : "logo"}`}
+              width={ctaLogo.width}
+              height={ctaLogo.height}
               loading="lazy"
             />
           </div>
@@ -89,7 +101,7 @@ function GemCTA({ event }) {
 
           <div className="cta-actions">
             <Link
-              to="/contact"
+              to={contactHref}
               className="btn btn-primary"
             >
               {t.primary}

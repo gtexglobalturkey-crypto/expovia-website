@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import { useTranslation } from "../../../hooks/useTranslation";
 
 import {
@@ -36,8 +38,9 @@ const fairLogos = {
   karoseri: { src: karoseriLogo, width: 1920, height: 607 },
 };
 
-// Branded sub-fair cards with in-page anchors. No separate pages are
-// created for the sub-fairs — each card anchors here on the main page.
+// Branded horizontal sub-fair sections with in-page anchors. No separate
+// pages are created for the sub-fairs — each card anchors here on the main
+// page, and each card carries its own VIAFA inquiry link.
 function GemFairs({ event }) {
   const { language } = useTranslation();
   const fairs =
@@ -51,6 +54,11 @@ function GemFairs({ event }) {
       description:
         "Each sub-fair covers its own industry and has its own identity — explore the ones relevant to your products. All shows run at the same time and venue, so one visit covers them all.",
       navLabel: "Sub-fairs",
+      productsLabel: "Main Products & Technologies",
+      exhibitorsLabel: "Who Should Exhibit",
+      buyersLabel: "Target Buyers",
+      advantagesLabel: "Why Join This Fair",
+      inquiry: "Inquiry for This Fair",
     },
     tr: {
       label: "Eş Zamanlı Alt Fuarlar",
@@ -58,6 +66,11 @@ function GemFairs({ event }) {
       description:
         "Her alt fuar kendi endüstrisini ve kendi kimliğini kapsar — ürünlerinizle ilgili olanları inceleyin. Tüm fuarlar aynı tarih ve mekânda düzenlenir; tek ziyaret hepsini kapsar.",
       navLabel: "Alt fuarlar",
+      productsLabel: "Başlıca Ürün ve Teknolojiler",
+      exhibitorsLabel: "Kimler Katılmalı",
+      buyersLabel: "Hedef Alıcılar",
+      advantagesLabel: "Bu Fuarın Ticari Avantajları",
+      inquiry: "Bu Fuar İçin Bilgi Talebi",
     },
   };
 
@@ -94,32 +107,101 @@ function GemFairs({ event }) {
           ))}
         </nav>
 
-        <div className="gem-fair-grid">
-          {fairs.map((fair) => (
-            <article
-              key={fair.id}
-              id={fair.id}
-              className="gem-fair-card"
-            >
-              <div className="gem-fair-logo">
-                <img
-                  src={fairLogos[fair.id].src}
-                  alt={`${fair.name} ${logoSuffix}`}
-                  width={fairLogos[fair.id].width}
-                  height={fairLogos[fair.id].height}
-                  loading="lazy"
-                />
-              </div>
+        <div className="gem-fair-list">
+          {fairs.map((fair) => {
+            const inquiryHref = `/contact?fair=${encodeURIComponent(fair.name)}`;
 
-              <h3 lang="en">{fair.name}</h3>
+            return (
+              <article
+                key={fair.id}
+                id={fair.id}
+                className="gem-fair-card"
+              >
+                <div className="gem-fair-logo-panel">
+                  <img
+                    src={fairLogos[fair.id].src}
+                    alt={`${fair.name} ${logoSuffix}`}
+                    width={fairLogos[fair.id].width}
+                    height={fairLogos[fair.id].height}
+                    loading="lazy"
+                  />
+                </div>
 
-              <p className="gem-fair-sector">
-                {fair.sector}
-              </p>
+                <div className="gem-fair-body">
+                  <h3 lang="en">
+                    {fair.name}
+                  </h3>
 
-              <p>{fair.description}</p>
-            </article>
-          ))}
+                  <p className="gem-fair-sector">
+                    {fair.sector}
+                  </p>
+
+                  <p className="gem-fair-intro">
+                    {fair.intro}
+                  </p>
+
+                  <div className="gem-fair-detail">
+                    <h4>{t.productsLabel}</h4>
+
+                    <ul className="gem-fair-chips">
+                      {fair.products.map((product) => (
+                        <li key={product}>
+                          {product}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="gem-fair-columns">
+                    <div className="gem-fair-detail">
+                      <h4>{t.exhibitorsLabel}</h4>
+
+                      <ul className="gem-fair-points">
+                        {fair.exhibitors.map((item) => (
+                          <li key={item}>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <div className="gem-fair-detail">
+                      <h4>{t.buyersLabel}</h4>
+
+                      <ul className="gem-fair-points">
+                        {fair.buyers.map((item) => (
+                          <li key={item}>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div className="gem-fair-detail">
+                    <h4>{t.advantagesLabel}</h4>
+
+                    <ul className="gem-fair-points">
+                      {fair.advantages.map((item) => (
+                        <li key={item}>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="gem-fair-actions">
+                    <Link
+                      to={inquiryHref}
+                      className="btn btn-secondary"
+                    >
+                      {t.inquiry}
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

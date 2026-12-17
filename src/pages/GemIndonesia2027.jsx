@@ -9,7 +9,6 @@ import GemFairs from "../components/exhibition-detail/gem/GemFairs";
 import GemProducts from "../components/exhibition-detail/gem/GemProducts";
 import GemProfiles from "../components/exhibition-detail/gem/GemProfiles";
 import GemMarket from "../components/exhibition-detail/gem/GemMarket";
-import GemGallery from "../components/exhibition-detail/gem/GemGallery";
 import GemCrossLink from "../components/exhibition-detail/gem/GemCrossLink";
 import GemCTA from "../components/exhibition-detail/gem/GemCTA";
 
@@ -73,8 +72,6 @@ function GemIndonesia2027({ event }) {
         <GemProfiles event={event} />
 
         <GemMarket event={event} />
-
-        <GemGallery event={event} />
 
         <GemCrossLink event={event} />
 

@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "../../../hooks/useTranslation";
 
 import {
-  GEM_UMBRELLA,
   gemEventFacts,
+  gemEventMeta,
 } from "../../../data/gemIndonesia2027";
 
 import inapaLogo from "../../../assets/exhibitions/gem/logos/inapa.png";
@@ -16,50 +16,30 @@ import logisticsBanner from "../../../assets/exhibitions/gem/gem-logistics-2027-
 // (see the source manifest in gemIndonesia2027.js). Every fact that matters
 // — event name, date, venue, organizer, edition — is also rendered as HTML
 // so nothing depends on text embedded in the images.
-const eventConfig = {
+const logos = {
+  inapa: inapaLogo,
+  logistics: logisticsLogo,
+};
+
+const banners = {
+  inapa: inapaBanner,
+  logistics: logisticsBanner,
+};
+
+const bannerAlt = {
   inapa: {
-    name: "INAPA 2027",
-    path: "/exhibition-detail/inapa-2027",
-    edition: gemEventFacts.inapaEdition,
-    logo: inapaLogo,
-    banner: inapaBanner,
-    label: {
-      en: "Automotive Industry Exhibition",
-      tr: "Otomotiv Endüstrisi Fuarı",
-    },
-    tagline: {
-      en: "Indonesia International Auto Parts, Accessories & Equip Exhibition",
-      tr: "Indonesia International Auto Parts, Accessories & Equip Exhibition",
-    },
-    bannerAlt: {
-      en: "Official INAPA 2027 banner: 26–28 May 2027, Jakarta International Expo, with INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia and Fastener & Hardware Indonesia",
-      tr: "Resmi INAPA 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo; INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia ve Fastener & Hardware Indonesia ile birlikte",
-    },
+    en: "Official INAPA 2027 banner: 26–28 May 2027, Jakarta International Expo, with INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia and Fastener & Hardware Indonesia",
+    tr: "Resmi INAPA 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo; INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia ve Fastener & Hardware Indonesia ile birlikte",
   },
   logistics: {
-    name: "Transport & Logistics Indonesia 2027",
-    path: "/exhibition-detail/transport-logistics-indonesia-2027",
-    edition: gemEventFacts.logisticsEdition,
-    logo: logisticsLogo,
-    banner: logisticsBanner,
-    label: {
-      en: "Transport & Logistics Exhibition",
-      tr: "Taşımacılık ve Lojistik Fuarı",
-    },
-    tagline: {
-      en: "International Transport, Logistics, Equipment and Services Exhibition",
-      tr: "International Transport, Logistics, Equipment and Services Exhibition",
-    },
-    bannerAlt: {
-      en: "Official 2027 banner of Indonesia Automotive & Logistics Week: 26–28 May 2027, Jakarta International Expo",
-      tr: "Indonesia Automotive & Logistics Week resmi 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo",
-    },
+    en: "Official 2027 banner of Indonesia Automotive & Logistics Week: 26–28 May 2027, Jakarta International Expo",
+    tr: "Indonesia Automotive & Logistics Week resmi 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo",
   },
 };
 
 function GemHero({ event }) {
   const { language } = useTranslation();
-  const config = eventConfig[event];
+  const config = gemEventMeta[event];
 
   const content = {
     en: {
@@ -69,6 +49,7 @@ function GemHero({ event }) {
       editionLabel: "Edition",
       cta: "Request Participation Information",
       scopeAnchor: "Explore the Sub-Fairs",
+      ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
     },
     tr: {
       dateLabel: "Tarih",
@@ -77,6 +58,7 @@ function GemHero({ event }) {
       editionLabel: "Edisyon",
       cta: "Katılım Bilgisi Talep Edin",
       scopeAnchor: "Alt Fuarları İnceleyin",
+      ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
     },
   };
 
@@ -93,7 +75,7 @@ function GemHero({ event }) {
 
             <div className="gem-hero-logo">
               <img
-                src={config.logo}
+                src={logos[event]}
                 alt={`${config.name} ${language === "tr" ? "logosu" : "logo"}`}
                 width="132"
                 height="96"
@@ -127,13 +109,13 @@ function GemHero({ event }) {
 
               <div>
                 <strong>{t.editionLabel}</strong>
-                <span lang="en">{config.edition}</span>
+                <span>{config.edition[language]}</span>
               </div>
             </div>
 
             <div className="detail-hero-actions gem-hero-actions">
               <Link
-                to="/contact"
+                to={t.ctaHref}
                 className="btn btn-primary"
               >
                 {t.cta}
@@ -150,17 +132,12 @@ function GemHero({ event }) {
 
           <figure className="gem-hero-visual">
             <img
-              src={config.banner}
-              alt={config.bannerAlt[language]}
+              src={banners[event]}
+              alt={bannerAlt[event][language]}
               width="1600"
               height="400"
               fetchPriority="high"
             />
-
-            <figcaption className="gem-hero-caption">
-              <span lang="en">{GEM_UMBRELLA}</span>
-              <strong>Jakarta · 2027</strong>
-            </figcaption>
           </figure>
         </div>
       </div>

@@ -2,40 +2,74 @@ import { useTranslation } from "../../../hooks/useTranslation";
 
 import { gemMarket } from "../../../data/gemIndonesia2027";
 
-// Indonesia market section. Qualitative points grounded in the
-// organizers' published market framing; no statistics.
+// Indonesia market section. Every figure is verified, dated and sourced in
+// plain text (see the source manifest in gemIndonesia2027.js); each stat is
+// tied to a commercial opportunity. No sales or investment outcomes are
+// promised.
 function GemMarket({ event }) {
   const { language } = useTranslation();
   const t = gemMarket[event][language];
 
+  const content = {
+    en: {
+      label: "Market",
+      opportunitiesTitle: "What This Means for Exhibitors",
+    },
+    tr: {
+      label: "Pazar",
+      opportunitiesTitle: "Bunun Katılımcılar İçin Anlamı",
+    },
+  };
+
+  const c = content[language];
+
   return (
-    <section className="gem-market section-spacing">
+    <section
+      id="market"
+      className="gem-market section-spacing"
+    >
       <div className="container">
         <div className="section-header">
           <p className="section-label">
-            {language === "tr" ? "Pazar" : "Market"}
+            {c.label}
           </p>
 
           <h2>{t.title}</h2>
+
+          <p>{t.lead}</p>
         </div>
 
-        <div className="gem-market-grid">
-          {t.points.map((point, index) => (
+        <div className="gem-market-stats">
+          {t.stats.map((stat) => (
             <article
-              key={point.title}
-              className="overview-card"
+              key={stat.label}
+              className="gem-market-stat"
             >
-              <span className="overview-card-number">
-                {String(index + 1).padStart(2, "0")}
+              <span className="gem-market-value">
+                {stat.value}
               </span>
 
-              <div>
-                <h3>{point.title}</h3>
+              <span className="gem-market-label">
+                {stat.label}
+              </span>
 
-                <p>{point.description}</p>
-              </div>
+              <span className="gem-market-source">
+                {stat.source}
+              </span>
             </article>
           ))}
+        </div>
+
+        <div className="gem-market-opportunities">
+          <h3>{c.opportunitiesTitle}</h3>
+
+          <ul>
+            {t.opportunities.map((item) => (
+              <li key={item}>
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
