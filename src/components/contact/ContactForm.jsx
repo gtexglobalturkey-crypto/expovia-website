@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "../../hooks/useTranslation";
+import { sectors } from "../../data/sectors";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mdenpjol";
 
@@ -18,20 +19,35 @@ function ContactForm() {
 
   // Exhibition pages link here as /contact?fair=<fair name>; the fair name
   // prefills the message so the inquiry reaches VIAFA with its context.
+  // Sector pages link here as /contact?industry=<sector>; the sector prefills
+  // the industry select.
   const [searchParams] = useSearchParams();
   const fairParam = searchParams.get("fair");
+  const industryParam = searchParams.get("industry");
 
-  const getInitialForm = () =>
-    fairParam
-      ? {
-          ...INITIAL_FORM,
-          message: `${fairParam} — ${
-            language === "tr"
-              ? "katılım bilgisi talebi"
-              : "participation inquiry"
-          }`,
-        }
-      : INITIAL_FORM;
+  const getInitialForm = () => {
+    let form = INITIAL_FORM;
+
+    if (fairParam) {
+      form = {
+        ...form,
+        message: `${fairParam} — ${
+          language === "tr"
+            ? "katılım bilgisi talebi"
+            : "participation inquiry"
+        }`,
+      };
+    }
+
+    if (industryParam) {
+      form = {
+        ...form,
+        industry: industryParam,
+      };
+    }
+
+    return form;
+  };
 
   const content = {
     en: {
@@ -46,6 +62,7 @@ function ContactForm() {
         email: "Business Email *",
         phone: "Phone",
         industry: "Industry",
+        industryOption: "Select your industry",
         message:
           "Tell us about your products, target markets and the exhibitions you are interested in. *",
       },
@@ -75,6 +92,7 @@ function ContactForm() {
         email: "Kurumsal E-posta *",
         phone: "Telefon",
         industry: "Sektör",
+        industryOption: "Sektörünüzü seçin",
         message:
           "Ürünleriniz, hedef pazarlarınız ve ilgilendiğiniz fuarlar hakkında bize bilgi verin. *",
       },
@@ -141,6 +159,15 @@ function ContactForm() {
 
   const isSubmitting = status === "submitting";
 
+  // Sector options follow the site-wide main sector structure. If a stored
+  // value is not among them (e.g. the language was switched after a
+  // sector page prefill), it is kept visible as an extra option.
+  const sectorOptions = sectors.map((sector) => sector.title[language]);
+  const extraOption =
+    form.industry && !sectorOptions.includes(form.industry)
+      ? [form.industry]
+      : [];
+
   return (
     <section className="contact-workspace-form-panel">
       <div className="contact-workspace-form-header">
@@ -192,13 +219,30 @@ function ContactForm() {
           />
         </div>
 
-        <input
-          type="text"
+        <select
           name="industry"
-          placeholder={t.placeholders.industry}
           value={form.industry}
           onChange={handleChange}
-        />
+          className={
+            form.industry ? "" : "contact-form-select--placeholder"
+          }
+        >
+          <option
+            value=""
+            disabled
+          >
+            {t.placeholders.industryOption}
+          </option>
+
+          {[...extraOption, ...sectorOptions].map((option) => (
+            <option
+              key={option}
+              value={option}
+            >
+              {option}
+            </option>
+          ))}
+        </select>
 
         <textarea
           name="message"

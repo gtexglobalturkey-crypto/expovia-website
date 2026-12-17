@@ -40,9 +40,8 @@ const PAGE_CONFIG = {
   },
 };
 
-// Draft pages for the two GEM Indonesia 2027 main exhibitions.
-// Deliberately kept out of the main exhibitions list and marked noIndex
-// until the owner approves publication. No prices; no hall-plan or
+// The two GEM Indonesia 2027 exhibition pages. Published in the main
+// exhibitions portfolio on owner approval. No prices; no hall-plan or
 // brochure download areas.
 function GemIndonesia2027({ event }) {
   const { language } = useTranslation();
@@ -55,7 +54,6 @@ function GemIndonesia2027({ event }) {
         description={config.description[language]}
         canonical={config.path}
         image={ogImage}
-        noIndex
       />
 
       <Header />

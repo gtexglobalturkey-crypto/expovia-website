@@ -19,6 +19,7 @@ import FlipItPrivacyPolicy from "./pages/FlipItPrivacyPolicy";
 import Home from "./pages/Home";
 import GemIndonesia2027 from "./pages/GemIndonesia2027";
 import Industries from "./pages/Industries";
+import IndustryDetail from "./pages/IndustryDetail";
 import MozaikPrivacyPolicy from "./pages/MozaikPrivacyPolicy";
 import NotFound from "./pages/NotFound";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -70,6 +71,11 @@ function App() {
         <Route
           path="/industries"
           element={<Industries />}
+        />
+
+        <Route
+          path="/industries/:sectorSlug"
+          element={<IndustryDetail />}
         />
 
         <Route

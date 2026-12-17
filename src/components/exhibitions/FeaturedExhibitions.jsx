@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "../../hooks/useTranslation";
 
 import securexImage from "../../assets/exhibitions/securex/securex-2027-hero.webp";
+import gemInapaImage from "../../assets/exhibitions/gem/gem-inapa-2027-banner.webp";
+import gemLogisticsImage from "../../assets/exhibitions/gem/gem-logistics-2027-banner.webp";
 
 import { SECUREX_PATH } from "../../data/securexSouthAfrica2027";
 import {
@@ -10,7 +12,12 @@ import {
   CONTECH_PATH,
   CONTECH_VENUE,
 } from "../../data/contechVietnam2027";
+import {
+  GEM_INAPA_PATH,
+  GEM_LOGISTICS_PATH,
+} from "../../data/gemIndonesia2027";
 
+// Portfolio cards, ordered by the fairs' start dates.
 function FeaturedExhibitions() {
   const { language } = useTranslation();
 
@@ -29,6 +36,36 @@ function FeaturedExhibitions() {
       button: "View Exhibition",
 
       exhibitions: [
+        {
+          id: 4,
+          path: GEM_INAPA_PATH,
+          image: gemInapaImage,
+          imageAlt:
+            "INAPA 2027 official banner: Indonesia International Auto Parts, Accessories & Equip Exhibition, 26–28 May 2027, Jakarta International Expo",
+          name: "INAPA 2027",
+          country: "Indonesia",
+          city: "Jakarta",
+          date: "26–28 May 2027",
+          industry: "Automotive & Aftermarket",
+          organizer: "GEM Indonesia",
+          description:
+            "Indonesia International Auto Parts, Accessories & Equip Exhibition, co-located with INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia and Fastener & Hardware Indonesia.",
+        },
+        {
+          id: 5,
+          path: GEM_LOGISTICS_PATH,
+          image: gemLogisticsImage,
+          imageAlt:
+            "Transport & Logistics Indonesia 2027 official banner: international transport, logistics, equipment and services exhibition, 26–28 May 2027, Jakarta International Expo",
+          name: "Transport & Logistics Indonesia 2027",
+          country: "Indonesia",
+          city: "Jakarta",
+          date: "26–28 May 2027",
+          industry: "Transport & Logistics",
+          organizer: "GEM Indonesia",
+          description:
+            "International transport, logistics, equipment and services exhibition, co-located with Forklift Indonesia, CON-MINE, BusTruck Southeast Asia, ColdChain & Logistics Indonesia and Karoseri Indonesia.",
+        },
         {
           id: 2,
           path: SECUREX_PATH,
@@ -57,7 +94,7 @@ function FeaturedExhibitions() {
           country: "Vietnam",
           city: "Hanoi",
           date: "17–19 August 2027",
-          industry: "Construction · Mining · Transport",
+          industry: "Construction & Infrastructure",
           organizer: "HADIFA",
           description:
             "Machinery, equipment, technologies, vehicles and materials for construction, mining and transport infrastructure.",
@@ -81,6 +118,36 @@ function FeaturedExhibitions() {
 
       exhibitions: [
         {
+          id: 4,
+          path: GEM_INAPA_PATH,
+          image: gemInapaImage,
+          imageAlt:
+            "INAPA 2027 resmi banner'ı: Indonesia International Auto Parts, Accessories & Equip Exhibition, 26–28 Mayıs 2027, Jakarta International Expo",
+          name: "INAPA 2027",
+          country: "Endonezya",
+          city: "Cakarta",
+          date: "26–28 Mayıs 2027",
+          industry: "Otomotiv ve Yan Sanayi",
+          organizer: "GEM Indonesia",
+          description:
+            "Indonesia Automotive & Logistics Week kapsamında INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia ve Fastener & Hardware Indonesia ile eş zamanlı düzenlenen uluslararası otomotiv parça, aksesuar ve ekipman fuarı.",
+        },
+        {
+          id: 5,
+          path: GEM_LOGISTICS_PATH,
+          image: gemLogisticsImage,
+          imageAlt:
+            "Transport & Logistics Indonesia 2027 resmi banner'ı: uluslararası taşımacılık, lojistik, ekipman ve hizmetler fuarı, 26–28 Mayıs 2027, Jakarta International Expo",
+          name: "Transport & Logistics Indonesia 2027",
+          country: "Endonezya",
+          city: "Cakarta",
+          date: "26–28 Mayıs 2027",
+          industry: "Taşımacılık ve Lojistik",
+          organizer: "GEM Indonesia",
+          description:
+            "Indonesia Automotive & Logistics Week kapsamında Forklift Indonesia, CON-MINE, BusTruck Southeast Asia, ColdChain & Logistics Indonesia ve Karoseri Indonesia ile eş zamanlı düzenlenen uluslararası taşımacılık, lojistik, ekipman ve hizmetler fuarı.",
+        },
+        {
           id: 2,
           path: SECUREX_PATH,
           image: securexImage,
@@ -91,7 +158,7 @@ function FeaturedExhibitions() {
           country: "Güney Afrika",
           city: "Johannesburg",
           date: "1–3 Haziran 2027",
-          industry: "Güvenlik & İSG",
+          industry: "Güvenlik ve İş Güvenliği",
           organizer: "Montgomery Group Africa",
           description:
             "Güvenlik teknolojileri, iş sağlığı ve güvenliği, tesis yönetimi ve yangın güvenliği alanlarını aynı mekânda buluşturan dört fuar.",
@@ -108,7 +175,7 @@ function FeaturedExhibitions() {
           country: "Vietnam",
           city: "Hanoi",
           date: "17–19 Ağustos 2027",
-          industry: "İnşaat · Madencilik · Ulaştırma",
+          industry: "İnşaat ve Altyapı",
           organizer: "HADIFA",
           description:
             "İnşaat, madencilik ve ulaştırma altyapısına yönelik makine, ekipman, teknoloji, araç ve malzemeler.",

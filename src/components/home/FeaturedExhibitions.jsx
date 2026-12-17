@@ -1,10 +1,34 @@
 import { useEffect, useRef, useState } from "react";
-import { Factory, HardHat, Pickaxe, Wheat, Zap } from "lucide-react";
+import {
+  Briefcase,
+  Car,
+  Cpu,
+  Factory,
+  HardHat,
+  Pickaxe,
+  ShieldCheck,
+  Truck,
+  Wheat,
+  Zap,
+} from "lucide-react";
+import { Link } from "react-router-dom";
 
+import { sectors } from "../../data/sectors";
 import { useTranslation } from "../../hooks/useTranslation";
 import "./FeaturedExhibitions.css";
 
-const sectorIcons = [Pickaxe, HardHat, Zap, Wheat, Factory];
+const sectorIcons = {
+  car: Car,
+  pickaxe: Pickaxe,
+  hardhat: HardHat,
+  zap: Zap,
+  wheat: Wheat,
+  factory: Factory,
+  truck: Truck,
+  shield: ShieldCheck,
+  cpu: Cpu,
+  briefcase: Briefcase,
+};
 
 function FeaturedExhibitions() {
   const { language } = useTranslation();
@@ -37,34 +61,6 @@ function FeaturedExhibitions() {
       title: "International Exhibition Portfolio",
       description:
         "VIAFA is building its international exhibition portfolio and establishing partnerships with international exhibition organizers across these strategic sectors.",
-
-      sectors: [
-        {
-          name: "Mining",
-          description:
-            "Mining equipment, extraction technologies and processing solutions.",
-        },
-        {
-          name: "Construction",
-          description:
-            "Building materials, construction machinery and infrastructure technologies.",
-        },
-        {
-          name: "Energy",
-          description:
-            "Conventional and renewable energy generation technologies.",
-        },
-        {
-          name: "Agriculture",
-          description:
-            "Agricultural machinery, production and processing technologies.",
-        },
-        {
-          name: "Manufacturing",
-          description:
-            "Industrial production, automation and manufacturing technologies.",
-        },
-      ],
     },
 
     tr: {
@@ -72,34 +68,6 @@ function FeaturedExhibitions() {
       title: "Uluslararası Fuar Portföyü",
       description:
         "VIAFA, bu stratejik sektörlerde uluslararası fuar portföyünü oluşturmakta ve fuar organizatörleriyle iş birlikleri kurmaktadır.",
-
-      sectors: [
-        {
-          name: "Madencilik",
-          description:
-            "Maden çıkarma ekipmanları, işleme teknolojileri ve saha çözümleri.",
-        },
-        {
-          name: "İnşaat",
-          description:
-            "Yapı malzemeleri, inşaat makineleri ve altyapı teknolojileri.",
-        },
-        {
-          name: "Enerji",
-          description:
-            "Geleneksel ve yenilenebilir enerji üretim teknolojileri.",
-        },
-        {
-          name: "Tarım",
-          description:
-            "Tarım makineleri, üretim ve işleme teknolojileri.",
-        },
-        {
-          name: "Üretim",
-          description:
-            "Endüstriyel üretim, otomasyon ve imalat teknolojileri.",
-        },
-      ],
     },
   };
 
@@ -132,12 +100,13 @@ function FeaturedExhibitions() {
             sectorsVisible ? "is-visible" : ""
           }`}
         >
-          {t.sectors.map((sector, index) => {
-            const Icon = sectorIcons[index];
+          {sectors.map((sector) => {
+            const Icon = sectorIcons[sector.icon] ?? Factory;
 
             return (
-              <div
-                key={sector.name}
+              <Link
+                key={sector.slug}
+                to={`/industries/${sector.slug}`}
                 className="home-featured-exhibitions__sector-card"
               >
                 <div className="home-featured-exhibitions__sector-icon">
@@ -147,10 +116,10 @@ function FeaturedExhibitions() {
                   />
                 </div>
 
-                <h3>{sector.name}</h3>
+                <h3>{sector.title[language]}</h3>
 
-                <p>{sector.description}</p>
-              </div>
+                <p>{sector.card[language]}</p>
+              </Link>
             );
           })}
         </div>

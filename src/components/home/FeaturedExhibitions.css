@@ -176,6 +176,26 @@
   transition-delay: 320ms;
 }
 
+.home-featured-exhibitions__sector-card:nth-child(6) {
+  transition-delay: 400ms;
+}
+
+.home-featured-exhibitions__sector-card:nth-child(7) {
+  transition-delay: 480ms;
+}
+
+.home-featured-exhibitions__sector-card:nth-child(8) {
+  transition-delay: 560ms;
+}
+
+.home-featured-exhibitions__sector-card:nth-child(9) {
+  transition-delay: 640ms;
+}
+
+.home-featured-exhibitions__sector-card:nth-child(10) {
+  transition-delay: 720ms;
+}
+
 .home-featured-exhibitions__sector-card:hover {
   transition-delay: 0ms;
   transform: translateY(-5px);

@@ -33,6 +33,78 @@
   </url>
 
   <url>
+    <loc>https://expoviafair.com/exhibition-detail/inapa-2027</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/exhibition-detail/transport-logistics-indonesia-2027</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/otomotiv-ve-yan-sanayi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/madencilik</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/insaat-ve-altyapi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/enerji</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/gida-ve-tarim</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/endustri-ve-imalat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/tasimacilik-ve-lojistik</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/guvenlik-ve-is-guvenligi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/teknoloji</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://expoviafair.com/industries/is-hizmetleri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://expoviafair.com/services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
