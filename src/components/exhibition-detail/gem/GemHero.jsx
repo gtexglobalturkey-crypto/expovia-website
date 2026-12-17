@@ -9,37 +9,82 @@ import {
 
 import inapaLogo from "../../../assets/exhibitions/gem/logos/inapa.png";
 import logisticsLogo from "../../../assets/exhibitions/gem/logos/transport-logistics.png";
-import inapaBanner from "../../../assets/exhibitions/gem/gem-inapa-2027-banner.webp";
-import logisticsBanner from "../../../assets/exhibitions/gem/gem-logistics-2027-banner.webp";
+import inabikeLogo from "../../../assets/exhibitions/gem/logos/inabike.png";
+import tyreLogo from "../../../assets/exhibitions/gem/logos/tyre-rubber.png";
+import lubeLogo from "../../../assets/exhibitions/gem/logos/lube.png";
+import evLogo from "../../../assets/exhibitions/gem/logos/ev-charging.png";
+import fastenerLogo from "../../../assets/exhibitions/gem/logos/fastener-hardware.png";
+import forkliftLogo from "../../../assets/exhibitions/gem/logos/forklift.png";
+import conMineLogo from "../../../assets/exhibitions/gem/logos/con-mine.png";
+import busTruckLogo from "../../../assets/exhibitions/gem/logos/bus-truck.png";
+import coldchainLogo from "../../../assets/exhibitions/gem/logos/coldchain.png";
+import karoseriLogo from "../../../assets/exhibitions/gem/logos/karoseri.png";
 
-// Official organizer artwork: logos and 2027 banners from the event sites
-// (see the source manifest in gemIndonesia2027.js). Every fact that matters
-// — event name, date, venue, organizer, edition — is also rendered as HTML
-// so nothing depends on text embedded in the images.
-const logos = {
+// Official organizer artwork: logos from the event sites (see the source
+// manifest in gemIndonesia2027.js). The hero shows the main fair's logo on
+// the left only; the right column stacks the other five sub-fair logos of
+// the same event, never the main fair's own logo.
+const mainLogos = {
   inapa: inapaLogo,
   logistics: logisticsLogo,
 };
 
-const banners = {
-  inapa: inapaBanner,
-  logistics: logisticsBanner,
-};
-
-const bannerAlt = {
-  inapa: {
-    en: "Official INAPA 2027 banner: 26–28 May 2027, Jakarta International Expo, with INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia and Fastener & Hardware Indonesia",
-    tr: "Resmi INAPA 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo; INABIKE, Tyre & Rubber Indonesia, Lube Indonesia, EV & Charging Indonesia ve Fastener & Hardware Indonesia ile birlikte",
-  },
-  logistics: {
-    en: "Official 2027 banner of Indonesia Automotive & Logistics Week: 26–28 May 2027, Jakarta International Expo",
-    tr: "Indonesia Automotive & Logistics Week resmi 2027 bannerı: 26–28 Mayıs 2027, Jakarta International Expo",
-  },
+const sideLogos = {
+  inapa: [
+    { name: "INABIKE 2027", src: inabikeLogo, width: 512, height: 512 },
+    {
+      name: "Tyre & Rubber Indonesia 2027",
+      src: tyreLogo,
+      width: 1080,
+      height: 353,
+    },
+    { name: "Lube Indonesia 2027", src: lubeLogo, width: 681, height: 307 },
+    {
+      name: "EV & Charging Indonesia 2027",
+      src: evLogo,
+      width: 1080,
+      height: 518,
+    },
+    {
+      name: "Fastener & Hardware Indonesia 2027",
+      src: fastenerLogo,
+      width: 1080,
+      height: 358,
+    },
+  ],
+  logistics: [
+    {
+      name: "Forklift Indonesia 2027",
+      src: forkliftLogo,
+      width: 842,
+      height: 404,
+    },
+    { name: "CON-MINE 2027", src: conMineLogo, width: 1080, height: 646 },
+    {
+      name: "BusTruck Southeast Asia 2027",
+      src: busTruckLogo,
+      width: 1080,
+      height: 382,
+    },
+    {
+      name: "ColdChain & Logistics Indonesia 2027",
+      src: coldchainLogo,
+      width: 1080,
+      height: 406,
+    },
+    {
+      name: "Karoseri Indonesia 2027",
+      src: karoseriLogo,
+      width: 1920,
+      height: 607,
+    },
+  ],
 };
 
 function GemHero({ event }) {
   const { language } = useTranslation();
   const config = gemEventMeta[event];
+  const logoSuffix = language === "tr" ? "logosu" : "logo";
 
   const content = {
     en: {
@@ -50,6 +95,7 @@ function GemHero({ event }) {
       cta: "Request Participation Information",
       scopeAnchor: "Explore the Sub-Fairs",
       ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
+      sideLabel: "Co-Located Sub-Fairs",
     },
     tr: {
       dateLabel: "Tarih",
@@ -59,6 +105,7 @@ function GemHero({ event }) {
       cta: "Katılım Bilgisi Talep Edin",
       scopeAnchor: "Alt Fuarları İnceleyin",
       ctaHref: `/contact?fair=${encodeURIComponent(config.name)}`,
+      sideLabel: "Eş Zamanlı Alt Fuarlar",
     },
   };
 
@@ -75,8 +122,8 @@ function GemHero({ event }) {
 
             <div className="gem-hero-logo">
               <img
-                src={logos[event]}
-                alt={`${config.name} ${language === "tr" ? "logosu" : "logo"}`}
+                src={mainLogos[event]}
+                alt={`${config.name} ${logoSuffix}`}
                 width="132"
                 height="96"
                 fetchPriority="high"
@@ -130,14 +177,24 @@ function GemHero({ event }) {
             </div>
           </div>
 
-          <figure className="gem-hero-visual">
-            <img
-              src={banners[event]}
-              alt={bannerAlt[event][language]}
-              width="1600"
-              height="400"
-              fetchPriority="high"
-            />
+          <figure className="gem-hero-logos">
+            <figcaption className="gem-hero-logos-label">
+              {t.sideLabel}
+            </figcaption>
+
+            <ul className="gem-hero-logos-list">
+              {sideLogos[event].map((logo) => (
+                <li key={logo.name}>
+                  <img
+                    src={logo.src}
+                    alt={`${logo.name} ${logoSuffix}`}
+                    width={logo.width}
+                    height={logo.height}
+                    loading="lazy"
+                  />
+                </li>
+              ))}
+            </ul>
           </figure>
         </div>
       </div>

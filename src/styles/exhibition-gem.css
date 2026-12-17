@@ -25,31 +25,71 @@
   margin-top: 26px;
 }
 
-.gem-hero-visual {
+/* Right hero column: the other five sub-fair logos of the same event,
+   stacked, evenly spaced and at their original aspect ratios. Sized to
+   balance the left column's height without stretching the hero. */
+.gem-hero-logos {
   margin: 0;
+  padding: 26px 30px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.12);
   align-self: center;
 }
 
-.gem-hero-visual img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1600 / 400;
-  object-fit: cover;
+.gem-hero-logos-label {
+  margin: 0 0 14px;
+  text-align: center;
+  color: #80162a;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
 }
 
-/* The official banners are wide strips; keep them readable at the
-   detail-page column width without stretching. */
+.gem-hero-logos-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gem-hero-logos-list li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 62px;
+}
+
+.gem-hero-logos-list img {
+  max-width: 88%;
+  max-height: 62px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* The hero column stacks above the content on tablet and mobile. */
 @media (max-width: 1024px) {
   .detail-hero-grid {
     grid-template-columns: 1fr;
   }
 
-  .gem-hero-visual {
+  .gem-hero-logos {
     order: -1;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 20px 24px;
+  }
+
+  .gem-hero-logos-list li {
+    height: 54px;
+  }
+
+  .gem-hero-logos-list img {
+    max-height: 54px;
   }
 }
 
