@@ -24,9 +24,9 @@ import karoseriLogo from "../../../assets/exhibitions/gem/logos/karoseri.png";
 // manifest in gemIndonesia2027.js). The hero shows the main fair's logo on
 // the left only; the right panel lays the other five sub-fair logos of the
 // same event out as a 2 + 2 + 1 grid (last row centered), never the main
-// fair's own logo. heroH (px) is the render height; padded source files
-// (e.g. INABIKE's whitespace) get a larger render height to equalise the
-// visual weight of the marks themselves.
+// fair's own logo. heroH (px) is the render height; all rows share the same
+// height so the grid stays regular (source files are whitespace-trimmed so
+// padded logos still carry equal visual weight).
 const mainLogos = {
   inapa: inapaLogo,
   logistics: logisticsLogo,
@@ -34,7 +34,7 @@ const mainLogos = {
 
 const sideLogos = {
   inapa: [
-    { name: "INABIKE 2027", src: inabikeLogo, width: 512, height: 512, heroH: 150 },
+    { name: "INABIKE 2027", src: inabikeLogo, width: 509, height: 316 },
     {
       name: "Tyre & Rubber Indonesia 2027",
       src: tyreLogo,

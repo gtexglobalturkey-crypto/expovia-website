@@ -25,7 +25,7 @@ import karoseriLogo from "../../../assets/exhibitions/gem/logos/karoseri.png";
 // logos are stored unaltered.
 const fairLogos = {
   inapa: { src: inapaLogo, width: 1080, height: 836 },
-  inabike: { src: inabikeLogo, width: 512, height: 512 },
+  inabike: { src: inabikeLogo, width: 509, height: 316 },
   "tyre-rubber": { src: tyreLogo, width: 1080, height: 353 },
   lube: { src: lubeLogo, width: 681, height: 307 },
   "ev-charging": { src: evLogo, width: 1080, height: 518 },

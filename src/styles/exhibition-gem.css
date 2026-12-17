@@ -27,8 +27,7 @@
 
 /* Right hero column: the other five sub-fair logos of the same event in a
    2 + 2 + 1 grid (last row centered, full span). Each li carries a
-   --logo-h render height from GemHero.jsx; padded source files pass a
-   larger value so the marks themselves weigh the same. Original aspect
+   --logo-h render height from GemHero.jsx (uniform, so rows stay even); Original aspect
    ratios are kept via object-fit: contain. */
 .gem-hero-logos {
   margin: 0;
