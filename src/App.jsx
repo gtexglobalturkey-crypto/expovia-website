@@ -7,6 +7,9 @@ import {
 
 import About from "./pages/About";
 import AirHockeyPrivacyPolicy from "./pages/AirHockeyPrivacyPolicy";
+import AnalogLifePrivacyPolicy, {
+  AnalogLifePrivacyPolicyTr,
+} from "./pages/AnalogLifePrivacyPolicy";
 import CircuitFlowPrivacyPolicy from "./pages/CircuitFlowPrivacyPolicy";
 import Contact from "./pages/Contact";
 import ContechVietnam2027 from "./pages/ContechVietnam2027";
@@ -87,6 +90,10 @@ function App() {
           path="/viamate"
           element={<Viamate />}
         />
+
+        <Route path="/analog-life/privacy" element={<AnalogLifePrivacyPolicy />} />
+
+        <Route path="/analog-life/privacy/tr" element={<AnalogLifePrivacyPolicyTr />} />
 
         <Route path="/flip-it/privacy" element={<FlipItPrivacyPolicy />} />
 
