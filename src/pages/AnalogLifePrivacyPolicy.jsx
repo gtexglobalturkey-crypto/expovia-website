@@ -20,7 +20,7 @@ const sectionsEn = [
     title: "2. Summary",
     content: (
       <>
-        <p>There is no account, no advertising, no analytics and no crash reporting. We run no servers for the app. What you write and the photo you choose stay on your device and are never sent to us. The app uses the internet only while you have its radio switched on.</p>
+        <p>There is no account, no advertising, no analytics and no crash reporting. We run no servers for the app. What you write and the photo you choose stay on your device and are never sent to us. The app&apos;s own features do not require an internet connection.</p>
       </>
     ),
   },
@@ -34,7 +34,6 @@ const sectionsEn = [
           <li>The text you write on the typewriter.</li>
           <li>A copy of the photo you pick for the frame. It is chosen with the Android photo picker; the app cannot see the rest of your gallery.</li>
           <li>The alarm time and whether it is on.</li>
-          <li>The radio volume and station.</li>
         </ul>
         <p>This data is kept in the app&apos;s private storage and used only to run the feature it belongs to.</p>
       </>
@@ -54,11 +53,10 @@ const sectionsEn = [
   },
   {
     id: "s5",
-    title: "5. Internet radio",
+    title: "5. Network and external links",
     content: (
       <>
-        <p>When you switch the radio on, your device connects directly to the station&apos;s streaming server. As with any internet connection, that server can see your IP address and technical details such as the time of the connection and the type of player. Analog Life does not send it your notes, photo, name or a user identifier, and does not tell us what you listen to. No connection is made while the radio is off.</p>
-        <p>The station is The Classical Station (WCPE, <a href="https://theclassicalstation.org/privacy-policy/">theclassicalstation.org</a>); its stream is delivered by streamtheworld.com servers. The privacy policies of those services apply to their servers.</p>
+        <p>The app does not request INTERNET or ACCESS_NETWORK_STATE permissions, and its own features do not require an internet connection. If you open a link or share content, the browser or other app handles the connection and its own privacy policy applies.</p>
       </>
     ),
   },
@@ -82,7 +80,7 @@ const sectionsEn = [
     title: "7. Backup",
     content: (
       <>
-        <p>If Android backup is on, app data (notes, typewriter text, photo, alarm and radio settings) may be backed up to your own Google account or moved to a new device. Android does this; we cannot access those backups. You control it in your device settings.</p>
+        <p>If Android backup is on, app data (notes, typewriter text, photo and alarm) may be backed up to your own Google account or moved to a new device. Android does this; we cannot access those backups. You control it in your device settings.</p>
       </>
     ),
   },
@@ -93,8 +91,7 @@ const sectionsEn = [
       <>
         <ul>
           <li><strong>Notifications, alarms &amp; reminders, full-screen notification:</strong> to ring the alarm on time, show it on the lock screen and let you silence it.</li>
-          <li><strong>Internet and network state:</strong> to play the radio and to tell you when there is no connection.</li>
-          <li><strong>Foreground service, wake lock and vibration:</strong> so the alarm can ring and vibrate with the app closed and the radio can play with the screen off.</li>
+          <li><strong>Foreground service, wake lock and vibration:</strong> so the alarm can ring and vibrate with the app closed.</li>
           <li><strong>Run at startup:</strong> to set your alarm again after the phone restarts.</li>
         </ul>
       </>
@@ -154,7 +151,7 @@ const sectionsTr = [
     title: "2. Kısaca",
     content: (
       <>
-        <p>Hesap, reklam, kullanım analizi ve çökme raporu yoktur. Uygulama için sunucu çalıştırmıyoruz. Yazdıklarınız ve seçtiğiniz fotoğraf cihazınızda kalır, bize hiçbir zaman gönderilmez. Uygulama interneti yalnızca radyosu açıkken kullanır.</p>
+        <p>Hesap, reklam, kullanım analizi ve çökme raporu yoktur. Uygulama için sunucu çalıştırmıyoruz. Yazdıklarınız ve seçtiğiniz fotoğraf cihazınızda kalır, bize hiçbir zaman gönderilmez. Uygulamanın kendi işlevleri internet bağlantısı gerektirmez.</p>
       </>
     ),
   },
@@ -168,7 +165,6 @@ const sectionsTr = [
           <li>Daktiloda yazdığınız metin.</li>
           <li>Çerçeve için seçtiğiniz fotoğrafın bir kopyası. Fotoğraf Android fotoğraf seçicisiyle alınır; uygulama galerinizin geri kalanını göremez.</li>
           <li>Alarm saati ve açık olup olmadığı.</li>
-          <li>Radyo ses düzeyi ve istasyon bilgisi.</li>
         </ul>
         <p>Bu veriler uygulamanın özel alanında tutulur ve yalnızca ilgili özelliği çalıştırmak için kullanılır.</p>
       </>
@@ -188,11 +184,10 @@ const sectionsTr = [
   },
   {
     id: "s5",
-    title: "5. İnternet radyosu",
+    title: "5. Ağ ve dış bağlantılar",
     content: (
       <>
-        <p>Radyoyu açtığınızda cihazınız istasyonun yayın sunucusuna doğrudan bağlanır. Her internet bağlantısında olduğu gibi sunucu IP adresinizi ve bağlantı saati, oynatıcı türü gibi teknik bilgileri görebilir. Analog Life bu sunucuya notlarınızı, fotoğrafınızı, adınızı veya bir kullanıcı kimliği göndermez; ne dinlediğinizi bize bildirmez. Radyo kapalıyken bağlantı kurulmaz.</p>
-        <p>İstasyon The Classical Station&apos;dır (WCPE, <a href="https://theclassicalstation.org/privacy-policy/">theclassicalstation.org</a>); yayını streamtheworld.com sunucuları iletir. Bu sunucular için ilgili hizmetlerin gizlilik politikaları geçerlidir.</p>
+        <p>Uygulama <code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinlerini istemez; kendi işlevleri internet bağlantısı gerektirmez. Bir bağlantıyı açtığınızda veya içerik paylaştığınızda bağlantıyı tarayıcı veya diğer uygulama yönetir ve kendi gizlilik politikası geçerlidir.</p>
       </>
     ),
   },
@@ -216,7 +211,7 @@ const sectionsTr = [
     title: "7. Yedekleme",
     content: (
       <>
-        <p>Android yedeklemesi açıksa uygulama verileri (notlar, daktilo metni, fotoğraf, alarm ve radyo ayarları) kendi Google hesabınıza yedeklenebilir veya yeni cihazınıza aktarılabilir. Bunu Android yapar; biz bu yedeklere erişemeyiz. Cihaz ayarlarınızdan yönetebilirsiniz.</p>
+        <p>Android yedeklemesi açıksa uygulama verileri (notlar, daktilo metni, fotoğraf ve alarm) kendi Google hesabınıza yedeklenebilir veya yeni cihazınıza aktarılabilir. Bunu Android yapar; biz bu yedeklere erişemeyiz. Cihaz ayarlarınızdan yönetebilirsiniz.</p>
       </>
     ),
   },
@@ -227,8 +222,7 @@ const sectionsTr = [
       <>
         <ul>
           <li><strong>Bildirimler, alarmlar ve hatırlatıcılar, tam ekran bildirim:</strong> alarmın zamanında çalması, kilit ekranında görünmesi ve susturabilmeniz için.</li>
-          <li><strong>İnternet ve ağ durumu:</strong> radyoyu çalmak ve bağlantı yoksa bildirmek için.</li>
-          <li><strong>Ön plan hizmeti, uyanık tutma ve titreşim:</strong> alarm uygulama kapalıyken çalıp titresin, radyo ekran kapalıyken çalsın diye.</li>
+          <li><strong>Ön plan hizmeti, uyanık tutma ve titreşim:</strong> alarm uygulama kapalıyken çalıp titresin diye.</li>
           <li><strong>Açılışta çalışma:</strong> telefon yeniden başlayınca alarmı tekrar kurmak için.</li>
         </ul>
       </>
@@ -285,7 +279,7 @@ export default function AnalogLifePrivacyPolicy() {
         title="Analog Life Privacy Policy"
         description="How the Analog Life Android app handles information."
         updatedLabel="Effective date"
-        updatedDate="December 20, 2026"
+        updatedDate="December 21, 2026"
         sections={sectionsEn}
       />
     </>
@@ -305,7 +299,7 @@ export function AnalogLifePrivacyPolicyTr() {
         title="Analog Life Gizlilik Politikası"
         description="Analog Life Android uygulaması bilgileri nasıl işler."
         updatedLabel="Yürürlük tarihi"
-        updatedDate="20 Aralık 2026"
+        updatedDate="21 Aralık 2026"
         sections={sectionsTr}
       />
     </div>
