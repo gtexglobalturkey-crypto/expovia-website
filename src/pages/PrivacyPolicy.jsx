@@ -21,7 +21,7 @@ function PrivacyPolicy() {
       description:
         "This Privacy Policy explains how EXPOVIA collects, uses, stores and protects personal information when you visit our website or contact us.",
       updatedLabel: "Last updated",
-      updatedDate: "July 20, 2026",
+      updatedDate: "December 25, 2026",
 
       sections: [
         {
@@ -434,6 +434,10 @@ function PrivacyPolicy() {
           content: (
             <>
               <p>
+                If you opt in, Google Analytics 4 processes corporate website usage information as described in our Cookie Policy. Google may process measurement data outside Türkiye. We do not send inquiry form contents or use this analytics setup for advertising. For further information about Google’s processing, see {" "}<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">How Google uses information from sites that use its services</a>.
+              </p>
+
+              <p>
                 The EXPOVIA website may use cookies and
                 similar technologies to provide essential
                 website functionality, remember user
@@ -601,7 +605,7 @@ function PrivacyPolicy() {
       description:
         "Bu Gizlilik Politikası, EXPOVIA’nun internet sitemizi ziyaret ettiğinizde veya bizimle iletişime geçtiğinizde kişisel verileri nasıl topladığını, kullandığını, sakladığını ve koruduğunu açıklar.",
       updatedLabel: "Son güncelleme",
-      updatedDate: "20 Temmuz 2026",
+      updatedDate: "25 Aralık 2026",
 
       sections: [
         {
@@ -1004,6 +1008,10 @@ function PrivacyPolicy() {
           title: "Çerezler ve Analiz Teknolojileri",
           content: (
             <>
+              <p>
+                İzin vermeniz halinde Google Analytics 4, Çerez Politikamızda açıklanan kurumsal site kullanım bilgilerini işler. Google ölçüm verilerini Türkiye dışında işleyebilir. İletişim formu içeriklerini göndermiyor ve bu analiz kurulumunu reklam amacıyla kullanmıyoruz. Google’ın veri işlemesi hakkında bilgi için {" "}<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">Google hizmetlerini kullanan sitelerden alınan bilgileri nasıl işler</a>.
+              </p>
+
               <p>
                 EXPOVIA internet sitesi; temel site
                 işlevlerinin sağlanması, kullanıcı

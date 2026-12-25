@@ -36,6 +36,7 @@ import Viawa from "./pages/Viawa";
 
 import ScrollToTop from "./components/layout/ScrollToTop";
 import WhatsAppButton from "./components/ui/WhatsAppButton";
+import AnalyticsConsent from "./components/analytics/AnalyticsConsent";
 
 function App() {
   return (
@@ -151,6 +152,7 @@ function App() {
       </Routes>
 
       <WhatsAppButton />
+      <AnalyticsConsent />
     </BrowserRouter>
   );
 }

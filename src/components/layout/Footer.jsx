@@ -1,4 +1,5 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { CONSENT_OPEN, isCorporatePage } from "../../lib/analytics";
 
 import { useTranslation } from "../../hooks/useTranslation";
 
@@ -8,6 +9,7 @@ import "./Footer.css";
 
 function Footer() {
   const { language } = useTranslation();
+  const { pathname } = useLocation();
 
   const currentYear = new Date().getFullYear();
 
@@ -19,6 +21,7 @@ function Footer() {
       terms: "Terms of Use",
       rights: "All Rights Reserved.",
       footerNav: "Footer",
+      preferences: "Cookie Preferences",
     },
 
     tr: {
@@ -28,6 +31,7 @@ function Footer() {
       terms: "Kullanım Koşulları",
       rights: "Tüm hakları saklıdır.",
       footerNav: "Alt Bilgi",
+      preferences: "Çerez Tercihleri",
     },
   };
 
@@ -85,6 +89,11 @@ function Footer() {
               {item.label}
             </Link>
           ))}
+          {isCorporatePage(pathname) && (
+            <button type="button" className="analytics-preferences" onClick={() => window.dispatchEvent(new Event(CONSENT_OPEN))}>
+              {t.preferences}
+            </button>
+          )}
         </nav>
       </div>
     </footer>
