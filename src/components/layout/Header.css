@@ -337,4 +337,6 @@ padding:0 14px;
 transition:none!important;
 }
 
-}
+}/* Keep the expanded menu readable; switch to the existing mobile menu sooner. */
+@media (min-width: 1201px) { .nav { gap: 22px; } .nav a { white-space: nowrap; } .header-right { margin-left: 13px; } }
+@media (min-width: 1025px) and (max-width: 1200px) { .nav { display:none; } .menu-toggle { display:flex; } }
