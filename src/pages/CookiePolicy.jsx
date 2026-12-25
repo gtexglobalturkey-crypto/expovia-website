@@ -162,7 +162,7 @@ function CookiePolicy() {
           content: (
             <>
               <p>
-                Google Analytics 4, provided by Google, is used on corporate public pages only after you choose to allow analytics. Its optional _ga and _ga_8T1N5W7MBZ cookies distinguish visits and may persist for up to 180 days. Measurements include viewed pages, referral source, device information, approximate location and whether an inquiry succeeded; we do not send form fields or enable advertising features. You can withdraw permission at any time via Cookie Preferences in the footer.
+                Google Analytics 4, provided by Google, is used on corporate public pages only after you choose to allow analytics. Its optional _ga and _ga_8T1N5W7MBZ cookies distinguish visits and may persist for up to 180 days. Measurements include viewed pages, referral source, device information, approximate location, contact-link click category and whether an inquiry succeeded; we do not send form fields or contact destinations or enable advertising features. A short-lived session preference may associate a relevant exhibition or article with a click or successful inquiry. You can withdraw permission at any time via Cookie Preferences in the footer.
               </p>
 
               <p>
@@ -672,7 +672,7 @@ function CookiePolicy() {
           content: (
             <>
               <p>
-                Google tarafından sağlanan Google Analytics 4, kurumsal açık sayfalarda yalnızca analize izin vermenizin ardından kullanılır. İsteğe bağlı _ga ve _ga_8T1N5W7MBZ çerezleri ziyaretleri ayırt eder ve en fazla 180 gün kalabilir. Görüntülenen sayfalar, yönlendiren kaynak, cihaz bilgileri, yaklaşık konum ve iletişim talebinin başarıyla sonuçlanıp sonuçlanmadığı ölçülür; form alanlarını göndermiyor, reklam özelliklerini etkinleştirmiyoruz. Alt bilgideki Çerez Tercihleri ile izninizi istediğiniz zaman geri alabilirsiniz.
+                Google tarafından sağlanan Google Analytics 4, kurumsal açık sayfalarda yalnızca analize izin vermenizin ardından kullanılır. İsteğe bağlı _ga ve _ga_8T1N5W7MBZ çerezleri ziyaretleri ayırt eder ve en fazla 180 gün kalabilir. Görüntülenen sayfalar, yönlendiren kaynak, cihaz bilgileri, yaklaşık konum, iletişim bağlantısı tıklamasının türü ve iletişim talebinin başarıyla sonuçlanıp sonuçlanmadığı ölçülür; form alanlarını veya iletişim adreslerini göndermiyor, reklam özelliklerini etkinleştirmiyoruz. Kısa süreli oturum bilgisi, ilgili fuar ya da yazıyı tıklama veya başarılı taleple ilişkilendirebilir. Alt bilgideki Çerez Tercihleri ile izninizi istediğiniz zaman geri alabilirsiniz.
               </p>
 
               <p>
