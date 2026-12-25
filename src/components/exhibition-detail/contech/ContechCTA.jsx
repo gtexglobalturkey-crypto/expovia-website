@@ -62,7 +62,7 @@ function ContechCTA() {
 
           <div className="cta-actions">
             <Link
-              to="/contact"
+              to={`/contact?fair=${encodeURIComponent("CONTECH Vietnam 2027")}`}
               className="btn btn-primary"
             >
               {t.primary}
