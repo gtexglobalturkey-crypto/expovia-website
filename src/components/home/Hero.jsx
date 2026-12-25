@@ -4,6 +4,9 @@ import { useTranslation } from "../../hooks/useTranslation";
 
 import heroImage from "../../assets/images/hero.webp";
 import Button from "../ui/Button";
+import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
+import { newsArticles, NEWS_PATHS, articlePath } from "../../data/news";
 
 function Hero() {
   const { language } = useTranslation();
@@ -193,24 +196,22 @@ function Hero() {
           </div>
         </div>
 
-        <div className="premium-hero__principles">
-          {t.principles.map((principle) => (
-            <article
-              key={principle.id}
-              className="premium-hero__principle"
-            >
-              <span className="premium-hero__principle-number">
-                {principle.id}
-              </span>
-
+        <aside className="premium-hero__principles premium-hero__news" aria-label={language === "tr" ? "Bilgi ve Haberler" : "News & Insights"}>
+          <div className="premium-hero__news-heading">
+            <h2>{language === "tr" ? "Bilgi ve Haberler" : "News & Insights"}</h2>
+            <Link to={NEWS_PATHS[language]}>{language === "tr" ? "Tümü" : "View all"}<ArrowUpRight size={15}/></Link>
+          </div>
+          {newsArticles.slice(0,3).map((article,index) => (
+            <Link key={article.id} to={articlePath(article,language)} className="premium-hero__principle premium-hero__news-link">
+              <span className="premium-hero__principle-number">{String(index+1).padStart(2,"0")}</span>
               <div>
-                <h3>{principle.title}</h3>
-
-                <p>{principle.description}</p>
+                <p className="premium-hero__news-label">{article.country[language]} · {language === "tr" ? "Pazar Analizi" : "Market Analysis"}</p>
+                <h3>{article[language].title}</h3>
               </div>
-            </article>
+              <span className="premium-hero__news-cta">{language === "tr" ? "Oku" : "Read"}<ArrowUpRight size={15}/></span>
+            </Link>
           ))}
-        </div>
+        </aside>
       </div>
 
       <a

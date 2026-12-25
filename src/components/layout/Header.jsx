@@ -1,6 +1,6 @@
 import "./Header.css";
 
-import { Link, NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useContext, useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -10,6 +10,7 @@ import viawaLogo from "../../assets/images/viawa/viawa-logo.png";
 
 import { useTranslation } from "../../hooks/useTranslation";
 import { LanguageContext } from "../../context/LanguageContext";
+import { NEWS_PATHS, newsPathForLanguage } from "../../data/news";
 
 function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -19,6 +20,12 @@ function Header() {
   const { changeLanguage } = useContext(LanguageContext);
 
   const location = useLocation();
+  const navigate = useNavigate();
+  function selectLanguage(next) {
+    changeLanguage(next);
+    const destination = newsPathForLanguage(location.pathname, next);
+    if (destination && destination !== location.pathname) navigate(destination + location.search);
+  }
   const [lastPathname, setLastPathname] = useState(location.pathname);
 
   // Close the mobile menu whenever the route changes. Adjusting state
@@ -133,6 +140,10 @@ function Header() {
             {t.header.industries}
           </NavLink>
 
+          <NavLink to={NEWS_PATHS[language]}>
+            {language === "tr" ? "Bilgi ve Haberler" : "News & Insights"}
+          </NavLink>
+
           <NavLink to="/about">
             {t.header.about}
           </NavLink>
@@ -167,7 +178,7 @@ function Header() {
                 : ""
             }`}
             onClick={() =>
-              changeLanguage("en")
+              selectLanguage("en")
             }
           >
             EN
@@ -181,7 +192,7 @@ function Header() {
                 : ""
             }`}
             onClick={() =>
-              changeLanguage("tr")
+              selectLanguage("tr")
             }
           >
             TR
@@ -249,6 +260,10 @@ function Header() {
               {t.header.industries}
             </NavLink>
 
+            <NavLink to={NEWS_PATHS[language]} onClick={closeMobileMenu}>
+              {language === "tr" ? "Bilgi ve Haberler" : "News & Insights"}
+            </NavLink>
+
             <NavLink
               to="/about"
               onClick={closeMobileMenu}
@@ -298,7 +313,7 @@ function Header() {
                 className={
                   language === "en" ? "active" : ""
                 }
-                onClick={() => changeLanguage("en")}
+                onClick={() => selectLanguage("en")}
               >
                 EN
               </button>
@@ -308,7 +323,7 @@ function Header() {
                 className={
                   language === "tr" ? "active" : ""
                 }
-                onClick={() => changeLanguage("tr")}
+                onClick={() => selectLanguage("tr")}
               >
                 TR
               </button>
