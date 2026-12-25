@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
+import { NEWS_PATHS } from "../../data/news";
 import { CONSENT_OPEN, isCorporatePage } from "../../lib/analytics";
 
 import { useTranslation } from "../../hooks/useTranslation";
@@ -16,6 +17,7 @@ function Footer() {
   const content = {
     en: {
       about: "About",
+      news: "News & Insights",
       privacy: "Privacy Policy",
       cookies: "Cookie Policy",
       terms: "Terms of Use",
@@ -26,6 +28,7 @@ function Footer() {
 
     tr: {
       about: "Hakkımızda",
+      news: "Bilgi ve Haberler",
       privacy: "Gizlilik Politikası",
       cookies: "Çerez Politikası",
       terms: "Kullanım Koşulları",
@@ -38,6 +41,7 @@ function Footer() {
   const t = content[language] ?? content.en;
 
   const links = [
+    { label: t.news, to: NEWS_PATHS[language] },
     {
       label: t.about,
       to: "/about",
