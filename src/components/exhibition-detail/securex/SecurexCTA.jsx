@@ -62,7 +62,7 @@ function SecurexCTA() {
 
           <div className="cta-actions">
             <Link
-              to="/contact"
+              to={`/contact?fair=${encodeURIComponent("SECUREX South Africa 2027")}`}
               className="btn btn-primary"
             >
               {t.secondary}
