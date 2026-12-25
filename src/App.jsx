@@ -37,6 +37,7 @@ import Viawa from "./pages/Viawa";
 import ScrollToTop from "./components/layout/ScrollToTop";
 import WhatsAppButton from "./components/ui/WhatsAppButton";
 import AnalyticsConsent from "./components/analytics/AnalyticsConsent";
+import { NewsIndex, NewsArticle } from "./components/news/NewsContent";
 
 function App() {
   return (
@@ -49,6 +50,10 @@ function App() {
           element={<Home />}
         />
 
+        <Route path="/bilgi-ve-haberler" element={<NewsIndex lang="tr" />} />
+        <Route path="/bilgi-ve-haberler/:slug" element={<NewsArticle lang="tr" />} />
+        <Route path="/news" element={<NewsIndex lang="en" />} />
+        <Route path="/news/:slug" element={<NewsArticle lang="en" />} />
         <Route
           path="/exhibitions"
           element={<Exhibitions />}
