@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "../../hooks/useTranslation";
 import { sectors } from "../../data/sectors";
+import { trackLead } from "../../lib/analytics";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mdenpjol";
 
@@ -147,6 +148,7 @@ function ContactForm() {
       });
 
       if (response.ok) {
+        trackLead();
         setForm(getInitialForm());
         setStatus("success");
       } else {
