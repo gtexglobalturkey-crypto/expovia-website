@@ -1,10 +1,12 @@
 // Analytics is opt-in and limited to the corporate public website.
+import { newsPagePaths } from "../data/news.js";
 const ID = "G-8T1N5W7MBZ";
 export const CONSENT_KEY = "viafa-analytics-consent-v1";
 export const CONSENT_OPEN = "viafa:analytics-consent-open";
 const OPT_OUT = `ga-disable-${ID}`;
 const SIX_MONTHS = 180 * 24 * 60 * 60;
 const PUBLIC_ROUTES = new Set([
+  ...newsPagePaths,
   "/", "/about", "/services", "/contact", "/exhibitions", "/industries", "/viamate",
   "/exhibition-detail/inapa-2027",
   "/exhibition-detail/transport-logistics-indonesia-2027",
