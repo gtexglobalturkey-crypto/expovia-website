@@ -21,7 +21,7 @@ function CookiePolicy() {
       description:
         "This Cookie Policy explains how EXPOVIA may use cookies and similar technologies when you visit our website and how you can manage your preferences.",
       updatedLabel: "Last updated",
-      updatedDate: "July 20, 2026",
+      updatedDate: "December 25, 2026",
 
       sections: [
         {
@@ -161,6 +161,10 @@ function CookiePolicy() {
           title: "Analytics and Performance Cookies",
           content: (
             <>
+              <p>
+                Google Analytics 4, provided by Google, is used on corporate public pages only after you choose to allow analytics. Its optional _ga and _ga_8T1N5W7MBZ cookies distinguish visits and may persist for up to 180 days. Measurements include viewed pages, referral source, device information, approximate location and whether an inquiry succeeded; we do not send form fields or enable advertising features. You can withdraw permission at any time via Cookie Preferences in the footer.
+              </p>
+
               <p>
                 EXPOVIA may use analytics technologies to
                 understand website performance and visitor
@@ -523,7 +527,7 @@ function CookiePolicy() {
       description:
         "Bu Çerez Politikası, EXPOVIA internet sitesini ziyaret ettiğinizde çerezlerin ve benzeri teknolojilerin nasıl kullanılabileceğini ve tercihlerinizi nasıl yönetebileceğinizi açıklar.",
       updatedLabel: "Son güncelleme",
-      updatedDate: "20 Temmuz 2026",
+      updatedDate: "25 Aralık 2026",
 
       sections: [
         {
@@ -667,6 +671,10 @@ function CookiePolicy() {
           title: "Analiz ve Performans Çerezleri",
           content: (
             <>
+              <p>
+                Google tarafından sağlanan Google Analytics 4, kurumsal açık sayfalarda yalnızca analize izin vermenizin ardından kullanılır. İsteğe bağlı _ga ve _ga_8T1N5W7MBZ çerezleri ziyaretleri ayırt eder ve en fazla 180 gün kalabilir. Görüntülenen sayfalar, yönlendiren kaynak, cihaz bilgileri, yaklaşık konum ve iletişim talebinin başarıyla sonuçlanıp sonuçlanmadığı ölçülür; form alanlarını göndermiyor, reklam özelliklerini etkinleştirmiyoruz. Alt bilgideki Çerez Tercihleri ile izninizi istediğiniz zaman geri alabilirsiniz.
+              </p>
+
               <p>
                 EXPOVIA, internet sitesinin performansını ve
                 ziyaretçi etkileşimlerini anlamak amacıyla
