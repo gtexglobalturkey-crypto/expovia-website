@@ -105,7 +105,7 @@ function ContechHero() {
 
             <div className="contech-hero-actions">
               <Link
-                to="/contact"
+                to={`/contact?fair=${encodeURIComponent("CONTECH Vietnam 2027")}`}
                 className="contech-btn"
               >
                 {t.cta}
