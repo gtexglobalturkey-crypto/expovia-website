@@ -5,6 +5,7 @@ import { useTranslation } from "../../hooks/useTranslation";
 import Button from "../ui/Button";
 
 import { CONTACT_EMAIL } from "../../config/site";
+import { trackContactIntent } from "../../lib/analytics";
 
 function CTA() {
   const { language } = useTranslation();
@@ -38,6 +39,7 @@ function CTA() {
       return;
     }
 
+    trackContactIntent("email");
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
       t.subject
     )}`;

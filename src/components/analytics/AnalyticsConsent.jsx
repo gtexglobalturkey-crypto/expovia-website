@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "../../hooks/useTranslation";
-import { CONSENT_KEY, CONSENT_OPEN, isAnalyticsPage, isCorporatePage, readConsent, saveConsent, stopAnalytics, trackPage } from "../../lib/analytics";
+import { CONSENT_KEY, CONSENT_OPEN, handleContactLink, isAnalyticsPage, isCorporatePage, readConsent, saveConsent, stopAnalytics, trackPage } from "../../lib/analytics";
 import "./AnalyticsConsent.css";
 
 const COPY = {
-  tr: { title: "Çerez tercihleriniz", description: "İzin verirseniz Google Analytics ile ziyaretleri, ilgi gören fuar sayfalarını ve başarılı iletişim taleplerini ölçeriz. Analiz çerezleri isteğe bağlıdır; reddetmeniz siteyi kullanmanızı engellemez.", policy: "Çerez Politikası", accept: "Analize izin ver", reject: "Analizi reddet" },
-  en: { title: "Your cookie preferences", description: "With your permission, Google Analytics measures visits, popular exhibition pages and successful inquiries. Analytics cookies are optional; declining does not prevent you from using the website.", policy: "Cookie Policy", accept: "Allow analytics", reject: "Reject analytics" },
+  tr: { title: "Çerez tercihleriniz", description: "İzin verirseniz Google Analytics ile ziyaretleri, ilgi gören fuar sayfalarını, iletişim bağlantısı tıklamalarını ve başarılı iletişim taleplerini ölçeriz. Analiz çerezleri isteğe bağlıdır; reddetmeniz siteyi kullanmanızı engellemez.", policy: "Çerez Politikası", accept: "Analize izin ver", reject: "Analizi reddet" },
+  en: { title: "Your cookie preferences", description: "With your permission, Google Analytics measures visits, popular exhibition pages, contact-link clicks and successful inquiries. Analytics cookies are optional; declining does not prevent you from using the website.", policy: "Cookie Policy", accept: "Allow analytics", reject: "Reject analytics" },
 };
 
 export default function AnalyticsConsent() {
@@ -27,9 +27,11 @@ export default function AnalyticsConsent() {
       }
     };
     window.addEventListener(CONSENT_OPEN, show);
+    document.addEventListener("click", handleContactLink, true);
     window.addEventListener("storage", sync);
     return () => {
       window.removeEventListener(CONSENT_OPEN, show);
+      document.removeEventListener("click", handleContactLink, true);
       window.removeEventListener("storage", sync);
     };
   }, []);
