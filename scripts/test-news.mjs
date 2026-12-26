@@ -27,15 +27,15 @@ try{
   if(screenshots)await page.screenshot({path:join(screenshots,'VIAFA_haber_detay.png'),fullPage:true});
   await page.getByRole('button',{name:'EN',exact:true}).first().click();await page.waitForURL(`**${articlePath(newsArticles[0],'en')}`);await page.getByRole('heading',{name:newsArticles[0].en.title,exact:true}).waitFor();
   await page.getByRole('button',{name:'TR',exact:true}).first().click();await page.waitForURL(`**${articlePath(newsArticles[0],'tr')}`);
-  await page.getByRole('link',{name:/Tüm haber ve analizler/}).click();await page.waitForURL(`**${NEWS_PATHS.tr}`);await page.waitForFunction(()=>document.querySelectorAll(".news-card").length===4);
+  await page.getByRole('link',{name:/Tüm haber ve analizler/}).click();await page.waitForURL(`**${NEWS_PATHS.tr}`);await page.waitForFunction(count=>document.querySelectorAll(".news-card").length===count,newsArticles.length);
   if(screenshots)await page.screenshot({path:join(screenshots,'VIAFA_bilgi_ve_haberler.png'),fullPage:true});
-  await page.getByRole('button',{name:'Sektör Haberleri',exact:true}).click();await page.waitForFunction(()=>document.querySelectorAll(".news-card").length===1);
-  await page.getByRole('button',{name:'Pazar Analizleri',exact:true}).click();await page.waitForFunction(()=>document.querySelectorAll(".news-card").length===3);
-  await page.getByRole('button',{name:'Tümü',exact:true}).click();await page.waitForFunction(()=>document.querySelectorAll(".news-card").length===4);
+  await page.getByRole('button',{name:'Sektör Haberleri',exact:true}).click();await page.waitForFunction(count=>document.querySelectorAll(".news-card").length===count,newsArticles.filter(a=>a.category==='news').length);
+  await page.getByRole('button',{name:'Pazar Analizleri',exact:true}).click();await page.waitForFunction(count=>document.querySelectorAll(".news-card").length===count,newsArticles.filter(a=>a.category==='analysis').length);
+  await page.getByRole('button',{name:'Tümü',exact:true}).click();await page.waitForFunction(count=>document.querySelectorAll(".news-card").length===count,newsArticles.length);
   await page.setViewportSize({width:390,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));if(screenshots)await page.screenshot({path:join(screenshots,'VIAFA_haberler_mobil.png'),fullPage:true});
   await page.goto(`${origin}${articlePath(newsArticles[1],'tr')}`);assert(await page.getByRole('heading',{name:newsArticles[1].tr.title,exact:true}).isVisible());assert.equal(tagLoads,0,'no analytics after rejection');
   await page.getByRole('button',{name:'Çerez Tercihleri',exact:true}).click();await page.getByRole('button',{name:'Analize izin ver',exact:true}).click();await page.waitForFunction(()=>!!document.querySelector('script[src*="googletagmanager.com/gtag/js"]'));assert.equal(tagLoads,1,'new routes measured after consent');
   const events=await page.evaluate(()=>window.dataLayer.map(x=>Array.from(x)));assert(events.some(x=>x[0]==='event'&&x[1]==='page_view'&&x[2].page_location.includes('/bilgi-ve-haberler/')));
   const map=readFileSync('dist/sitemap.xml','utf8');for(const lang of ['tr','en']){for(const article of newsArticles){const path=articlePath(article,lang);const source=readFileSync(join(root,path,'index.html'),'utf8');assert(map.includes(`https://expoviafair.com${path}`));assert(source.includes('application/ld+json'));assert(source.includes('og:image'));assert(source.includes('data-viafa-news'));assert(source.includes( article[lang].title.replaceAll('&','&amp;') ));}}
-  assert.deepEqual(errors,[]);console.log('PASS: 7 viewport widths, three hero CTAs, no duplicate grid, four articles, category filters, TR/EN route switching, canonical/hreflang, consent, prerendered article metadata and sitemap.');
+  assert.deepEqual(errors,[]);console.log('PASS: 7 viewport widths, three hero CTAs, no duplicate grid, all articles, category filters, TR/EN route switching, canonical/hreflang, consent, prerendered article metadata and sitemap.');
 }finally{await browser.close();}
