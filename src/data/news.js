@@ -1,5 +1,332 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
+{
+  "id": "indonesia-steering-imports",
+  "category": "analysis",
+  "sector": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "date": "2026-12-26",
+  "slug": {
+    "tr": "endonezya-direksiyon-parcalari-ithalati",
+    "en": "indonesia-steering-components-imports"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "image": "automotive",
+  "metric": {
+    "tr": "193,8 M$",
+    "en": "$193.8M"
+  },
+  "metricLabel": {
+    "tr": "2025 direksiyon parçası ithalatı",
+    "en": "2025 steering-component imports"
+  },
+  "tr": {
+    "title": "Endonezya’nın direksiyon parçası ithalatı 193,8 milyon dolar: Türkiye nerede?",
+    "summary": "Endonezya’nın 2025’te kendi bildirdiği direksiyon parçası ithalatı 193,8 milyon dolar; Türkiye’nin payı yaklaşık %0,06.",
+    "stats": [
+      [
+        "193,8 milyon $",
+        "Endonezya’nın 2025 ithalatı"
+      ],
+      [
+        "121,17 bin $",
+        "Türkiye’den ithalat"
+      ],
+      [
+        "%0,06",
+        "Türkiye’nin değer bazında payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat hacmi",
+        "2025 yılında Endonezya’nın HS 870894 kodlu ürün ithalatı 193,8 milyon dolar olarak kaydedildi. 2024’te 195,1 milyon dolar olan tutar, 2025’te %0,66 geriledi; ithalat hacmi değer bazında büyük ölçüde korundu."
+      ],
+      [
+        "Türkiye’nin mevcut payı",
+        "Endonezya’nın Türkiye’den bildirdiği 121,17 bin dolarlık ithalat, toplam ithalatın yaklaşık %0,06’sına karşılık geliyor. Bu düşük pay, uygun ürün gamına sahip üreticiler için distribütör ve ithalatçı ilişkilerini araştırmaya değer bir gösterge; satış garantisi değildir."
+      ],
+      [
+        "Hangi ürünleri kapsıyor?",
+        "HS 870894; 8701–8705 kapsamındaki motorlu taşıtların direksiyon simitleri, direksiyon kolonları, direksiyon kutuları ve bunların parçalarını kapsar. Rakam, bütün direksiyon sistemi pazarının perakende değeri değildir."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta’da düzenlenecek INAPA, otomotiv parçaları, aksesuar ve ekipman üreticilerinin sektör profesyonelleriyle temas kurabileceği bir platform. Türkiye’den katılım seçenekleri hakkında VIAFA ile görüşebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, Endonezya’nın 2024–2025 ithalat beyanı, HS 870894; BM İstatistik Bölümü, HS 870894 ürün kapsamı. Hesaplamalar VIAFA."
+    ]
+  },
+  "en": {
+    "title": "Indonesia imported $193.8m in steering components: where does Türkiye stand?",
+    "summary": "Indonesia’s reported 2025 imports under HS 870894 reached $193.8 million, while Türkiye accounted for around 0.06%.",
+    "stats": [
+      [
+        "$193.8 million",
+        "Indonesia’s 2025 imports"
+      ],
+      [
+        "$121,170",
+        "Imports from Türkiye"
+      ],
+      [
+        "0.06%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import volume",
+        "In 2025, Indonesia recorded $193.8 million in imports under HS 870894. The value was $195.1 million in 2024, meaning a slight 0.66% decline in 2025 and broadly stable nominal import value."
+      ],
+      [
+        "Türkiye’s current share",
+        "Imports reported from Türkiye amounted to $121,170, or approximately 0.06% of total imports. The small share suggests an area worth researching for manufacturers with suitable product ranges looking for importer and distributor relationships, not guaranteed sales."
+      ],
+      [
+        "Product coverage",
+        "HS 870894 covers steering wheels, steering columns, steering boxes and related parts for motor vehicles of headings 8701–8705. The figures do not represent the retail value of the entire steering-system market."
+      ],
+      [
+        "INAPA 2027",
+        "INAPA will take place in Jakarta on 26–28 May 2027. It provides an automotive trade platform where suppliers of parts, accessories and equipment can meet industry professionals. Contact VIAFA for participation options from Türkiye."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, Indonesia-reported 2024–2025 imports, HS 870894; UN Statistics Division, HS 870894. Calculations by VIAFA."
+    ]
+  }
+},
+{
+  "id": "vietnam-expressway",
+  "category": "news",
+  "sector": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "date": "2026-12-26",
+  "slug": {
+    "tr": "vietnam-bac-kan-cao-bang-otoyolu",
+    "en": "vietnam-bac-kan-cao-bang-expressway"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "image": "machinery",
+  "metric": {
+    "tr": "1,12 milyar $",
+    "en": "$1.12B"
+  },
+  "metricLabel": {
+    "tr": "Otoyol proje toplam yatırımı",
+    "en": "Expressway project total investment"
+  },
+  "tr": {
+    "title": "Vietnam’da 1,12 milyar dolarlık otoyol projesi: İnşaat başladı",
+    "summary": "20 Aralık 2026’da temeli atılan Bac Kan–Cao Bang otoyolu, altyapı ve iş makineleri üreticileri için yeni bir pazar sinyali sunuyor.",
+    "stats": [
+      [
+        "1,12 milyar $",
+        "Proje toplam yatırımı"
+      ],
+      [
+        "82,5 km",
+        "Ana güzergâh"
+      ],
+      [
+        "93",
+        "Planlanan köprü"
+      ]
+    ],
+    "sections": [
+      [
+        "Yatırım başladı",
+        "20 Aralık 2026’da 29,3 trilyon VND (yaklaşık 1,12 milyar ABD doları) toplam yatırımlı otoyolun yapımına başlandı. Proje merkezi bütçeden finanse ediliyor ve 2029’da işletmeye açılması hedefleniyor."
+      ],
+      [
+        "Makine üreticileri için anlamı",
+        "Dört şeritli ana güzergâh 82,5 km; projede 93 köprü ve üç dağ tüneli planlanıyor. Bu ölçek hafriyat, kırma-eleme, beton ve asfalt makineleri ile köprü-tünel ekipmanı tedarikçileri için yerel müteahhitlerle ve distribütörlerle görüşmeye değer bir sinyal."
+      ],
+      [
+        "İhale durumu",
+        "EPC ana yüklenicisi seçilmiş durumda. Bildirilen tutar proje yatırımıdır; açık bir makine ihalesi, gerçekleşmiş makine harcaması veya satış garantisi değildir."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027’de Hanoi’de düzenlenecek fuar, Türk iş ve inşaat makinesi üreticilerinin potansiyel yerel iş ortaklarıyla temas kurabileceği bir platform."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News, 21 Aralık 2026: Bac Kan–Cao Bang otoyolunda inşaatın başlaması."
+    ]
+  },
+  "en": {
+    "title": "Vietnam starts construction of a US$1.12 billion expressway",
+    "summary": "Groundbreaking on 20 December 2026 for the Bac Kan–Cao Bang Expressway offers a new infrastructure market signal for construction equipment suppliers.",
+    "stats": [
+      [
+        "US$1.12 billion",
+        "Total project investment"
+      ],
+      [
+        "82.5 km",
+        "Main route"
+      ],
+      [
+        "93",
+        "Planned bridges"
+      ]
+    ],
+    "sections": [
+      [
+        "Construction begins",
+        "On 20 December 2026 construction began on the centrally funded expressway, with total investment of VND 29.3 trillion (about US$1.12 billion). Opening is targeted for 2029."
+      ],
+      [
+        "What it means for machinery suppliers",
+        "The four-lane, 82.5-km main route includes 93 bridges and three mountain tunnels. Suppliers of earthmoving, crushing and screening, concrete and asphalt, bridge and tunnel equipment may explore relationships with local contractors and distributors."
+      ],
+      [
+        "Procurement status",
+        "The EPC contractor has already been selected. The stated value represents overall project investment, not an open machinery tender, actual equipment spend or a guarantee of orders."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "Held in Hanoi on 17–19 August 2027, the exhibition gives machinery manufacturers from Türkiye an opportunity to connect with potential business partners."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News, 21 December 2026: construction begins on the Bac Kan–Cao Bang Expressway."
+    ]
+  }
+},
+{
+  "id": "south-africa-extinguishers",
+  "category": "analysis",
+  "sector": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "date": "2026-12-26",
+  "slug": {
+    "tr": "guney-afrika-yangin-sondurucu-ithalati",
+    "en": "south-africa-fire-extinguisher-imports"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "image": "security",
+  "metric": {
+    "tr": "1,07 milyon adet",
+    "en": "1.07M units"
+  },
+  "metricLabel": {
+    "tr": "2025 yangın söndürücü ithalatı",
+    "en": "2025 fire-extinguisher imports"
+  },
+  "tr": {
+    "title": "Güney Afrika 2025’te 1 milyonu aşkın yangın söndürücü ithal etti",
+    "summary": "Güney Afrika’nın 2025 yangın söndürücü ithalatı değer bakımından %4,76, adet bakımından %11,82 arttı. Türkiye’nin ithalat değerindeki payı yaklaşık %1,07.",
+    "stats": [
+      [
+        "18,65 milyon $",
+        "2025 ithalat değeri"
+      ],
+      [
+        "1.070.220 adet",
+        "2025 ithalat miktarı"
+      ],
+      [
+        "%1,07",
+        "Türkiye’nin değer bazında payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat hacmi",
+        "Ülkenin kendi ticaret beyanına göre 2024’te 17,80 milyon dolar ve 957.129 adet olan ithalat, 2025’te 18,65 milyon dolar ve 1.070.220 adede ulaştı."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "2025’te Türkiye’den ithalat 199.950 dolar ve 3.243 adet oldu. Değer bazında yaklaşık %1,07’lik pay, yerel distribütörlerle yeni ilişkiler kurmayı değerlendirecek Türk üreticileri için bir gösterge; satış garantisi değildir."
+      ],
+      [
+        "Ürün kapsamı",
+        "HS 842410, dolu olsun olmasın yangın söndürücüleri kapsar; tüm yangın algılama ve söndürme sistemlerini veya iç pazar satışlarını göstermez."
+      ],
+      [
+        "Fuar bağlantısı",
+        "1–3 Haziran 2027’de Johannesburg’daki SECUREX platformunun yangın ve can güvenliği bölümü, yangın güvenliği üreticilerinin potansiyel alıcı ve dağıtım kanallarıyla görüşebileceği bir ortam sunuyor. Uygunluk belgeleri, yerel gereklilikler ve satış sonrası destek ayrıca değerlendirilmeli."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, Güney Afrika, 2024–2025, HS 842410; büyüme ve pay VIAFA hesaplamaları."
+    ]
+  },
+  "en": {
+    "title": "South Africa imported over one million fire extinguishers in 2025",
+    "summary": "South African imports of fire extinguishers grew by 4.76% in value and 11.82% in units in 2025. Türkiye accounted for approximately 1.07% of import value.",
+    "stats": [
+      [
+        "$18.65 million",
+        "2025 import value"
+      ],
+      [
+        "1,070,220 units",
+        "2025 import quantity"
+      ],
+      [
+        "1.07%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import volume",
+        "South Africa’s own trade declarations show imports rising from $17.80 million and 957,129 units in 2024 to $18.65 million and 1,070,220 units in 2025."
+      ],
+      [
+        "Türkiye’s position",
+        "Imports from Türkiye amounted to $199,950 and 3,243 units in 2025. A roughly 1.07% value share is an indicator for Turkish manufacturers considering new distributor relationships, not a sales guarantee."
+      ],
+      [
+        "Product scope",
+        "HS 842410 covers fire extinguishers, charged or uncharged; it does not represent all fire detection and suppression systems or domestic market sales."
+      ],
+      [
+        "Exhibition link",
+        "The Fire & Life Safety sector of the SECUREX platform, held in Johannesburg on 1–3 June 2027, offers fire safety manufacturers a setting to explore potential buyers and distribution relationships. Compliance documentation, local requirements and after-sales support should be assessed separately."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, South Africa, 2024–2025 imports, HS 842410; growth and share calculated by VIAFA."
+    ]
+  }
+},
   {
     id: 'indonesia-filters', category: 'analysis', sector: 'automotive', country: {tr:'Endonezya',en:'Indonesia'}, date: '2026-12-25',
     slug: {tr:'endonezya-yag-yakit-filtresi-pazari',en:'indonesia-engine-filter-market'},
