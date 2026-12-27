@@ -1,6 +1,333 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-new-tyres-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "date": "2026-12-27",
+  "slug": {
+    "tr": "endonezya-yeni-lastik-ithalati",
+    "en": "indonesia-new-tyre-imports"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "image": "automotive",
+  "metric": {
+    "tr": "801,9 M$",
+    "en": "$801.9M"
+  },
+  "metricLabel": {
+    "tr": "2025 yeni pnömatik lastik ithalatı",
+    "en": "2025 new pneumatic tyre imports"
+  },
+  "tr": {
+    "title": "Endonezya’nın 801,9 milyon dolarlık yeni lastik ithalatı: Türkiye nerede?",
+    "summary": "Endonezya 2025’te 801,9 milyon dolarlık yeni pnömatik kauçuk lastik ithal etti. Kamyon ve otobüs lastikleri bunun 305,5 milyon dolarını oluşturdu.",
+    "stats": [
+      [
+        "801,9 milyon $",
+        "2025 toplam yeni lastik ithalatı"
+      ],
+      [
+        "305,5 milyon $",
+        "Kamyon ve otobüs lastikleri"
+      ],
+      [
+        "%0,05",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "Pazarın büyüklüğü",
+        "Endonezya’nın dünya genelinden yeni pnömatik kauçuk lastik ithalatı 2025’te 801,86 milyon dolardı. 2024’te 1,12 milyar dolar olan ithalat, değer bazında %28,4 geriledi. Bu nedenle rakam büyüme değil, mevcut ithalat talebinin ölçeğini gösterir."
+      ],
+      [
+        "Türk üreticileri için gösterge",
+        "Türkiye’den ithalat 392.090 dolar, toplamın yaklaşık %0,05’i. Kamyon ve otobüs lastiklerinin ithalat değeri ise 305,50 milyon dolar; bu alt grup toplamın yaklaşık %38,1’i. Ürün özellikleri, yerel standartlar, fiyatlandırma ve dağıtım koşulları ayrı değerlendirilmelidir."
+      ],
+      [
+        "Veri kapsamı",
+        "HS 4011 yeni pnömatik kauçuk lastikleri kapsar; yalnız binek otomobil lastikleri değildir. HS 401120 kamyon ve otobüs lastiklerinin alt grubudur, toplamın üzerine eklenmez. İthalat değeri iç pazar satışını veya gelecek siparişleri ölçmez."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta’da düzenlenecek INAPA, ilgili otomotiv yan sanayi üreticileri için potansiyel alıcılarla görüşme fırsatıdır. Katılım ve ürün grubuna uygunluk için VIAFA ile iletişime geçin."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade; Endonezya, dünya geneli 2024–2025 ithalatı, HS 4011 ve 401120 (H0); VIAFA hesaplamaları."
+    ]
+  },
+  "en": {
+    "title": "Indonesia’s $801.9 million in new tyre imports: where does Türkiye stand?",
+    "summary": "Indonesia imported $801.9 million in new pneumatic rubber tyres in 2025, including $305.5 million in truck and bus tyres.",
+    "stats": [
+      [
+        "$801.9 million",
+        "2025 total new tyre imports"
+      ],
+      [
+        "$305.5 million",
+        "Truck and bus tyres"
+      ],
+      [
+        "0.05%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Market scale",
+        "Indonesia reported $801.86 million in new pneumatic rubber tyre imports from the world in 2025, down 28.4% by value from $1.12 billion in 2024. This indicates the scale of current import demand, not growth."
+      ],
+      [
+        "What this means for Turkish producers",
+        "Imports from Türkiye totalled $392,090, approximately 0.05% of import value. Truck and bus tyres accounted for $305.50 million, approximately 38.1% of the total. Product specifications, local standards, pricing and distribution conditions need separate evaluation."
+      ],
+      [
+        "Data scope",
+        "HS 4011 covers new pneumatic rubber tyres, not just passenger-car tyres. HS 401120 is the truck and bus tyre subcategory; it must not be added to the total. Import value does not measure domestic sales or future orders."
+      ],
+      [
+        "INAPA 2027",
+        "INAPA takes place in Jakarta on 26–28 May 2027, providing a setting for automotive aftermarket manufacturers to explore potential buyers. Contact VIAFA for participation options and sector fit."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade; Indonesia, imports from world 2024–2025, HS 4011 and 401120 (H0); VIAFA calculations."
+    ]
+  }
+},
+{
+  "id": "vietnam-dong-nai-materials-2026",
+  "category": "news",
+  "sector": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "date": "2026-12-27",
+  "slug": {
+    "tr": "vietnam-dong-nai-insaat-tasi-ihtiyaci",
+    "en": "vietnam-dong-nai-construction-stone-demand"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "image": "machinery",
+  "metric": {
+    "tr": "24,44 milyon m³",
+    "en": "24.44 million m³"
+  },
+  "metricLabel": {
+    "tr": "2026–2030 tahmini inşaat taşı ihtiyacı",
+    "en": "2026–2030 estimated construction stone requirement"
+  },
+  "tr": {
+    "title": "Vietnam’da 184 proje: Đồng Nai’nin inşaat taşı ihtiyacı 24,44 milyon m³",
+    "summary": "Đồng Nai’nin kamu yatırımları ve öncelikli projeler için 2026–2030 malzeme planı, kırma-eleme ve taş ocağı ekipmanı üreticilerine takip edilecek bir pazar göstergesi sunuyor.",
+    "stats": [
+      [
+        "184",
+        "Öncelikli / kamu yatırım projesi"
+      ],
+      [
+        "51,67 milyon m³",
+        "Tahmini toplam malzeme ihtiyacı"
+      ],
+      [
+        "24,44 milyon m³",
+        "İnşaat taşı ihtiyacı"
+      ]
+    ],
+    "sections": [
+      [
+        "Malzeme planı ne diyor?",
+        "Đồng Nai Halk Komitesi’nin 30 Kasım 2026 tarihli planında 2026–2030 döneminde 184 öncelikli ve kamu yatırım projesi için yaklaşık 51,67 milyon m³ olağan inşaat malzemesi ihtiyacı öngörülüyor. Bunun 24,44 milyon m³’ü inşaat taşı, 16,39 milyon m³’ü dolgu toprağı, 5,69 milyon m³’ü dolgu kumu ve 5,15 milyon m³’ü inşaat kumu."
+      ],
+      [
+        "2027’de taş ihtiyacı",
+        "Ekim 2026 derlemesine göre 2027 yılı inşaat taşı ihtiyacı yaklaşık 11,70 milyon m³ olarak tahmin ediliyor. Plan revizyonlarıyla bu miktar değişebilir. Bu rakamlar gerçekleşmiş satış veya ithalat değildir."
+      ],
+      [
+        "Makine üreticileri açısından",
+        "Taş ocakları, mobil ve sabit kırıcılar, eleme tesisleri, konveyörler ve aşınma yedek parçaları üreten firmalar için yerel kapasite ve yatırım planlarını izlemek değerlidir. Açık ihale veya kesin makine siparişi olarak yorumlanmamalıdır."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027’de Hanoi’de düzenlenecek CONTECH, iş ve inşaat makineleri, madencilik ve ulaşım altyapısı sektörlerini kapsıyor. Uygun ürün grupları ve katılım seçenekleri için VIAFA ile görüşebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Đồng Nai Halk Komitesi 30 Kasım 2026 malzeme temin planı; Báo Đồng Nai / Vietnam.vn, 3 Aralık 2026; Nhân Dân, 16 Aralık 2026."
+    ]
+  },
+  "en": {
+    "title": "Vietnam’s 184 projects: Đồng Nai estimates a need for 24.44 million m³ of construction stone",
+    "summary": "Đồng Nai’s 2026–2030 materials plan for priority and public investment projects offers a market signal for crushing, screening and quarry equipment suppliers.",
+    "stats": [
+      [
+        "184",
+        "Priority / public investment projects"
+      ],
+      [
+        "51.67 million m³",
+        "Estimated total material requirement"
+      ],
+      [
+        "24.44 million m³",
+        "Construction stone requirement"
+      ]
+    ],
+    "sections": [
+      [
+        "What the materials plan says",
+        "Đồng Nai’s People’s Committee plan dated 30 November 2026 estimates approximately 51.67 million m³ of ordinary construction materials for 184 priority and public investment projects in 2026–2030: 24.44 million m³ construction stone, 16.39 million m³ fill soil, 5.69 million m³ fill sand and 5.15 million m³ construction sand."
+      ],
+      [
+        "Construction stone in 2027",
+        "The October 2026 compilation estimates that construction stone requirements in 2027 will be approximately 11.70 million m³. This may change with plan revisions. The figures are not actual sales or imports."
+      ],
+      [
+        "Implications for machinery suppliers",
+        "Quarry operators and manufacturers of mobile and stationary crushers, screening plants, conveyors and wear parts can monitor local capacity and investment plans. The forecasts are not open tenders or confirmed equipment orders."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "CONTECH takes place in Hanoi on 17–19 August 2027 and covers construction machinery, mining and transport infrastructure. Contact VIAFA for product-group fit and participation options."
+      ]
+    ],
+    "sources": [
+      "Đồng Nai People’s Committee materials supply plan, 30 November 2026; Báo Đồng Nai / Vietnam.vn, 3 December 2026; Nhân Dân, 16 December 2026."
+    ]
+  }
+},
+{
+  "id": "south-africa-protective-footwear-2025",
+  "category": "analysis",
+  "sector": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "date": "2026-12-27",
+  "slug": {
+    "tr": "guney-afrika-metal-burun-korumali-ayakkabi-ithalati",
+    "en": "south-africa-metal-toe-cap-footwear-imports"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "image": "security",
+  "metric": {
+    "tr": "3,48 milyon çift",
+    "en": "3.48 million pairs"
+  },
+  "metricLabel": {
+    "tr": "2025 metal burun korumalı deri sayalı ayakkabı ithalatı",
+    "en": "2025 metal toe-cap leather-upper footwear imports"
+  },
+  "tr": {
+    "title": "Güney Afrika 3,48 milyon çift metal burun korumalı deri sayalı ayakkabı ithal etti",
+    "summary": "Güney Afrika’nın deri sayalı, koruyucu metal burunlu ayakkabı ithalatı 2025’te 34,74 milyon dolar ve 3,48 milyon çift oldu. Türkiye’nin değer payı yaklaşık %0,25.",
+    "stats": [
+      [
+        "34,74 milyon $",
+        "2025 ithalat değeri"
+      ],
+      [
+        "3,48 milyon çift",
+        "2025 ithalat miktarı"
+      ],
+      [
+        "%0,25",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat hacmi",
+        "2025’te 34,74 milyon dolar ve 3.479.580 çift ithal edildi. 2024’te 39,22 milyon dolar ve 3.979.450 çift olan ithalat, değerde %11,42, miktarda %12,56 geriledi."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "2025’te Türkiye’den 87.870 dolarlık, 650 çift ürün ithal edildi. 2024’te 21.510 dolar olan Türkiye’den ithalat düşük bazdan yaklaşık 4,1 katına çıktı. 2025 değer payı %0,25; bu araştırmaya değer bir pazar göstergesidir, satış garantisi değildir."
+      ],
+      [
+        "Ürün kapsamı",
+        "HS 640340 yalnızca deri sayalı, metal koruyucu burunlu ayakkabıları kapsar. Farklı saya malzemeleri veya kompozit burun korumasına sahip diğer iş güvenliği ayakkabılarını ya da iç pazar satışlarını temsil etmez."
+      ],
+      [
+        "A-OSH Expo / SECUREX 2027",
+        "1–3 Haziran 2027’de Johannesburg’da SECUREX ile birlikte düzenlenen A-OSH Expo, kişisel koruyucu donanım üreticilerinin potansiyel alıcılarla görüşebileceği bir ortam sunuyor. Yerel ürün uygunluğu, fiyat ve dağıtım şartları ayrıca değerlendirilmelidir."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade; Güney Afrika, dünya geneli 2024–2025 ithalatı, HS 640340 (H0); VIAFA hesaplamaları."
+    ]
+  },
+  "en": {
+    "title": "South Africa imported 3.48 million pairs of metal toe-cap leather-upper footwear",
+    "summary": "South Africa imported $34.74 million and 3.48 million pairs of leather-upper footwear with protective metal toe caps in 2025. Türkiye accounted for approximately 0.25% by value.",
+    "stats": [
+      [
+        "$34.74 million",
+        "2025 import value"
+      ],
+      [
+        "3.48 million pairs",
+        "2025 import quantity"
+      ],
+      [
+        "0.25%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import volume",
+        "In 2025 South Africa imported $34.74 million and 3,479,580 pairs. Compared with $39.22 million and 3,979,450 pairs in 2024, imports fell 11.42% by value and 12.56% by volume."
+      ],
+      [
+        "Türkiye’s position",
+        "Imports from Türkiye reached $87,870 and 650 pairs in 2025, about 4.1 times the $21,510 value in 2024, from a small base. Türkiye’s value share was 0.25%: a market indicator worth exploring, not a sales guarantee."
+      ],
+      [
+        "Product scope",
+        "HS 640340 covers leather-upper footwear with protective metal toe caps. It does not cover all safety footwear, including other upper materials or composite toe caps, or domestic sales."
+      ],
+      [
+        "A-OSH Expo / SECUREX 2027",
+        "A-OSH Expo, held alongside SECUREX in Johannesburg, 1–3 June 2027, provides PPE manufacturers a setting to explore potential buyer and distributor relationships. Local product compliance, pricing and distribution requirements should be assessed separately."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade; South Africa, imports from world 2024–2025, HS 640340 (H0); VIAFA calculations."
+    ]
+  }
+},
+{
   "id": "indonesia-steering-imports",
   "category": "analysis",
   "sector": "automotive",
