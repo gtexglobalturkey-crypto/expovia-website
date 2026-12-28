@@ -1,6 +1,333 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-lubricating-preparations-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "date": "2026-12-28",
+  "slug": {
+    "tr": "endonezya-yaglayici-mustahzar-ithalati",
+    "en": "indonesia-lubricating-preparations-imports"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "image": "automotive",
+  "metric": {
+    "tr": "128 milyon $",
+    "en": "$128 million"
+  },
+  "metricLabel": {
+    "tr": "2025 seçili iki yağlayıcı müstahzar grubunun ithalatı",
+    "en": "2025 imports of two selected lubricating preparation groups"
+  },
+  "tr": {
+    "title": "Endonezya’nın seçili yağlayıcı müstahzar ithalatı 128 milyon dolara ulaştı",
+    "summary": "Endonezya’nın bildirdiği HS 340319 ve 340399 ithalatı 2025’te 128 milyon dolar oldu; iki ürün grubunda nominal değer %3,8 arttı.",
+    "stats": [
+      [
+        "128 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "%3,8",
+        "2024’e göre değişim"
+      ],
+      [
+        "1.530 $",
+        "Türkiye’den ithalat"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalatın büyüklüğü",
+        "2025’te HS 340319 kapsamında 50,4 milyon dolar, HS 340399 kapsamında 77,6 milyon dolar ithalat kaydedildi. 2024’te iki kalemin toplamı 123,3 milyon dolardı; 2025’te 128 milyon dolara ulaşarak nominal değer bazında %3,8 artış gösterdi."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "Endonezya, iki kod kapsamında Türkiye’den toplam 1.530 dolar ithalat bildirdi. Değer bazında pay %0,01’in altında. Uygun ürün gamına sahip üreticiler için yerel ithalatçı ve distribütörlerin gereksinimlerini araştırmaya değer bir veri; satış garantisi değildir."
+      ],
+      [
+        "Verinin kapsamı",
+        "HS 340319, ağırlıkça %70’ten az petrol veya bitümlü mineral yağı içeren yağlayıcı müstahzarları; HS 340399 ise bu yağları içermeyen ilgili müstahzarları kapsar. İki grup da tekstil, deri ve benzeri malzeme işlemeye özgü ürünleri hariç tutar. Toplam motor veya madeni yağ pazarı değildir; otomotiv dışı uygulamalar da dahildir."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta’da düzenlenecek INAPA, otomotiv ekipmanı ve yedek parça sektöründe profesyonel temas ortamı sunar. Otomotiv odaklı yağlayıcı üreticileri, ürün ve katılım uygunluğunu VIAFA ile değerlendirebilir."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade; Endonezya bildirimi, HS 1988/92 (H0) 340319 ve 340399, 2024–2025, değer bazında; VIAFA hesaplamaları. BM İstatistik Bölümü ürün sınıflandırması."
+    ]
+  },
+  "en": {
+    "title": "Indonesia’s imports of selected lubricating preparations reached $128 million",
+    "summary": "Indonesia’s reported imports under HS 340319 and 340399 totalled $128 million in 2025, a 3.8% year-on-year increase in nominal value.",
+    "stats": [
+      [
+        "$128 million",
+        "2025 combined imports"
+      ],
+      [
+        "+3.8%",
+        "Year on year"
+      ],
+      [
+        "$1,530",
+        "Imports from Türkiye"
+      ]
+    ],
+    "sections": [
+      [
+        "Import value",
+        "Indonesia recorded $50.4 million in imports under HS 340319 and $77.6 million under HS 340399 in 2025. Their combined value rose 3.8% in nominal terms from $123.3 million in 2024 to $128 million in 2025."
+      ],
+      [
+        "Türkiye’s position",
+        "Indonesia recorded a combined $1,530 in imports from Türkiye under these codes, below 0.01% of import value. Manufacturers with suitable products may find it worth researching local importer and distributor requirements; the figures do not guarantee sales."
+      ],
+      [
+        "Scope of the data",
+        "HS 340319 covers lubricating preparations containing less than 70% petroleum oils or oils obtained from bituminous minerals by weight; HS 340399 covers relevant preparations not containing those oils. Both exclude preparations for treating textiles, leather and similar materials. They do not represent the entire mineral-oil or engine-oil market and include non-automotive applications."
+      ],
+      [
+        "INAPA 2027",
+        "INAPA, in Jakarta on 26–28 May 2027, provides an environment for automotive parts and equipment professionals to meet. Automotive-focused lubricant manufacturers can discuss product fit and participation with VIAFA."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, Indonesia-reported imports, HS 1988/92 (H0) 340319 and 340399, 2024–2025; VIAFA calculations. UN Statistics Division product classifications."
+    ]
+  }
+},
+{
+  "id": "vietnam-northern-railway-2027",
+  "category": "news",
+  "sector": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "date": "2026-12-28",
+  "slug": {
+    "tr": "vietnam-lao-cai-hanoi-hai-phong-demiryolu",
+    "en": "vietnam-lao-cai-hanoi-hai-phong-railway"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "image": "machinery",
+  "metric": {
+    "tr": "363 km",
+    "en": "363 km"
+  },
+  "metricLabel": {
+    "tr": "Planlanan ana demiryolu hattı",
+    "en": "Planned main railway line"
+  },
+  "tr": {
+    "title": "Vietnam’ın 363 km’lik kuzey demiryolu projesinde 2027 hazırlıkları",
+    "summary": "Lào Cai–Hanoi–Hai Phong hattında 2027 için istasyon bağlantı altyapısı ve ana hat inşaatına hazırlık çalışmaları planlanıyor.",
+    "stats": [
+      [
+        "363 km",
+        "Ana hat"
+      ],
+      [
+        "63 km",
+        "Bağlantı hatları"
+      ],
+      [
+        "2030",
+        "Ana kesim temel tamamlanma hedefi"
+      ]
+    ],
+    "sections": [
+      [
+        "Projenin kapsamı",
+        "Vietnam Ulusal Meclisinin 24 Ağustos 2026 tarihli 40/2026/QH16 sayılı kararında 363 km ana hat ve 63 km bağlantı hatları öngörülüyor. Yolcu ve yük taşımacılığı için tasarlanan, 1.435 mm hat açıklığına sahip ana hatta elektrikli çekiş planlanıyor. Kararda ön tahmini toplam yatırım 289,34 trilyon VND olarak belirtiliyor; bu tutar gerçekleşmiş harcama değildir."
+      ],
+      [
+        "2027’de hangi çalışmalar gündemde?",
+        "13 Aralık tarihli Báo Xây dựng haberine göre 2027’de beş istasyondaki bağlantı altyapısı çalışmalarının sürdürülmesi ve kalan 15 istasyonla ilgili iki inşaat paketinin gerçekleştirilmesi hedefleniyor. Ana hattın inşaatına hazırlık için kamulaştırma ve teknik tasarım paketlerinin ilerletilmesi planlanıyor."
+      ],
+      [
+        "Makine üreticileri açısından",
+        "Hafriyat, sıkıştırma, beton üretim ve demiryolu altyapı ekipmanı üreten firmalar için yerel yüklenicilerin planları ve teknik gereksinimlerini takip etmek anlamlıdır. Bunlar makine ihalesi veya kesin sipariş değildir; ana hattın tamamında inşaat başladığı da söylenemez."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027’de Hanoi’de düzenlenecek CONTECH, iş ve inşaat makineleri, madencilik ve ulaşım altyapısını kapsar. Katılım ve sektörel uygunluk konusunda VIAFA ile görüşebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Vietnam Ulusal Meclisi, 40/2026/QH16 sayılı karar, 24 Ağustos 2026; Báo Xây dựng, 13 Aralık 2026."
+    ]
+  },
+  "en": {
+    "title": "Vietnam’s 363 km northern railway project: preparations for 2027",
+    "summary": "The Lào Cai–Hanoi–Hai Phong railway project has 2027 plans for station access infrastructure and preparations for construction of the main line.",
+    "stats": [
+      [
+        "363 km",
+        "Main line"
+      ],
+      [
+        "63 km",
+        "Connecting lines"
+      ],
+      [
+        "2030",
+        "Target for basic completion of main section"
+      ]
+    ],
+    "sections": [
+      [
+        "Project scope",
+        "Vietnam’s National Assembly Resolution 40/2026/QH16, dated 24 August 2026, sets out 363 km of main line and 63 km of connecting lines. Intended for passenger and freight transport, the main line is planned with a 1,435 mm gauge and electric traction. The resolution puts the preliminary total investment estimate at VND 289.34 trillion, not actual expenditure."
+      ],
+      [
+        "What is planned for 2027?",
+        "According to Báo Xây dựng on 13 December, the 2027 plans include continuing access infrastructure works at five stations and implementing two construction packages for the remaining 15 stations. Land acquisition and technical design packages are expected to progress in preparation for construction of the main line."
+      ],
+      [
+        "What it means for equipment manufacturers",
+        "Earthmoving, compaction, concrete production and railway infrastructure equipment suppliers may benefit from following local contractors’ plans and technical requirements. These are not equipment tenders or guaranteed orders, and construction across the main line has not been established."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "CONTECH, in Hanoi on 17–19 August 2027, covers construction machinery, mining and transport infrastructure. Contact VIAFA to assess participation and sector fit."
+      ]
+    ],
+    "sources": [
+      "Vietnam National Assembly, Resolution 40/2026/QH16, 24 August 2026; Báo Xây dựng, 13 December 2026."
+    ]
+  }
+},
+{
+  "id": "south-africa-breathing-apparatus-2025",
+  "category": "analysis",
+  "sector": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "date": "2026-12-28",
+  "slug": {
+    "tr": "guney-afrika-solunum-cihazlari-gaz-maskesi-ithalati",
+    "en": "south-africa-breathing-apparatus-gas-mask-imports"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "image": "security",
+  "metric": {
+    "tr": "21,8 milyon $",
+    "en": "$21.8 million"
+  },
+  "metricLabel": {
+    "tr": "2025 solunum cihazı ve gaz maskesi ithalatı",
+    "en": "2025 breathing apparatus and gas mask imports"
+  },
+  "tr": {
+    "title": "Güney Afrika’nın solunum cihazı ve gaz maskesi ithalatı 2025’te %19 arttı",
+    "summary": "HS 902000 ürün grubunda Güney Afrika’nın 2025 ithalatı 21,8 milyon dolar oldu. Türkiye’nin değer bazında payı %10,14’e ulaştı.",
+    "stats": [
+      [
+        "21,8 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "%19,1",
+        "Yıllık değer artışı"
+      ],
+      [
+        "%10,14",
+        "Türkiye’nin payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat verileri",
+        "Güney Afrika’nın dünya genelinden HS 902000 ithalatı 2024’te 18,30 milyon dolarken 2025’te 21,81 milyon dolara ulaştı. Nominal değer artışı %19,1. Bildirilen ağırlık 433,6 tondan 617,6 tona çıktı."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "2025’te Türkiye’den 2,21 milyon dolarlık ithalat kaydedildi; 2024’te 1,18 milyon dolardı. Türkiye’nin 2025 değer payı yaklaşık %10,14. Uygun ekipman, iş güvenliği standartları ve dağıtım koşulları ayrı değerlendirilmelidir."
+      ],
+      [
+        "Ürün kapsamı",
+        "HS 902000 diğer solunum cihazları ve gaz maskelerini kapsar; mekanik parçası veya değiştirilebilir filtresi olmayan basit koruyucu maskeler ile HS 901920 kapsamındaki yapay/terapötik solunum cihazları hariçtir. İthalat değeri tüm kişisel koruyucu ekipman pazarı veya yurtiçi satış değildir."
+      ],
+      [
+        "SECUREX / A-OSH 2027",
+        "1–3 Haziran 2027’de Johannesburg’da düzenlenecek SECUREX platformundaki A-OSH Expo, iş sağlığı ve güvenliği ürünlerine de odaklanıyor. Türkiye’den katılım ve uygunluk için VIAFA ile görüşebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade; Güney Afrika bildirimi, HS 902000 (H5), 2024–2025; VIAFA hesaplamaları ve BM ürün sınıflandırması."
+    ]
+  },
+  "en": {
+    "title": "South Africa’s breathing apparatus and gas mask imports grew 19% in 2025",
+    "summary": "South Africa’s reported imports under HS 902000 reached $21.8 million in 2025; Türkiye’s share by value reached 10.14%.",
+    "stats": [
+      [
+        "$21.8 million",
+        "2025 total imports"
+      ],
+      [
+        "+19.1%",
+        "Year-on-year value growth"
+      ],
+      [
+        "10.14%",
+        "Türkiye’s share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import figures",
+        "South Africa’s world imports under HS 902000 rose from $18.30 million in 2024 to $21.81 million in 2025, a nominal increase of 19.1%. Reported weight rose from 433.6 tonnes to 617.6 tonnes."
+      ],
+      [
+        "Türkiye’s position",
+        "Imports from Türkiye totalled $2.21 million in 2025, compared with $1.18 million in 2024. Türkiye accounted for approximately 10.14% of 2025 import value. Equipment requirements, safety standards and distribution conditions need separate assessment."
+      ],
+      [
+        "Product scope",
+        "HS 902000 covers other breathing appliances and gas masks, excluding simple protective masks without mechanical parts or replaceable filters and artificial or therapeutic respiration apparatus under HS 901920. Import value is not the entire PPE market or domestic sales."
+      ],
+      [
+        "SECUREX / A-OSH 2027",
+        "A-OSH Expo, part of the SECUREX platform in Johannesburg on 1–3 June 2027, focuses on occupational health and safety products. Contact VIAFA for participation and sector fit."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, South Africa-reported imports, HS 902000 (H5), 2024–2025; VIAFA calculations and UN product classification."
+    ]
+  }
+},
+{
   "id": "indonesia-new-tyres-2025",
   "category": "analysis",
   "sector": "automotive",
