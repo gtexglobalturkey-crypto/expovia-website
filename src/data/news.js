@@ -1,6 +1,333 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-motor-vehicle-parts-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "date": "2026-12-29",
+  "slug": {
+    "tr": "endonezya-motorlu-arac-parcalari-ithalati",
+    "en": "indonesia-motor-vehicle-parts-imports"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "image": "automotive",
+  "metric": {
+    "tr": "3,13 milyar $",
+    "en": "$3.13 billion"
+  },
+  "metricLabel": {
+    "tr": "2025 motorlu araç parçası ve aksesuar ithalatı",
+    "en": "2025 motor vehicle parts and accessories imports"
+  },
+  "tr": {
+    "title": "Endonezya’nın motorlu araç parçası ve aksesuar ithalatı 2025’te 3,13 milyar dolar oldu",
+    "summary": "HS 8708 ithalatı 2025’te 3,13 milyar dolar; Türkiye’nin değer bazındaki payı %0,21.",
+    "stats": [
+      [
+        "3,13 milyar $",
+        "2025 ithalatı"
+      ],
+      [
+        "−%1,24",
+        "2024’e göre değer değişimi"
+      ],
+      [
+        "%0,21",
+        "Türkiye’nin payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat talebi",
+        "Endonezya’nın dünya genelinden HS 8708 ithalatı 2024’te 3,17 milyar dolardan 2025’te 3,13 milyar dolara geriledi. Nominal değer %1,24 azalsa da bildirilen ağırlık 361,3 bin tondan 402 bin tona çıktı."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "Endonezya 2025’te Türkiye’den 6,70 milyon dolarlık ithalat bildirdi; 2024’te 9,39 milyon dolardı. 2025 değer payı yaklaşık %0,21. Üreticiler için yerel alıcıların teknik gereksinimlerini ve distribütör seçeneklerini araştırmaya değer bir pazar sinyali; satış garantisi değildir."
+      ],
+      [
+        "Verinin kapsamı",
+        "HS 8708, 8701–8705 pozisyonlarındaki motorlu araçların parça ve aksesuarlarını kapsar; örneğin fren, şanzıman, süspansiyon, direksiyon ve kaporta parçaları. Ayrı sınıflandırılan lastik ve aküler dahil değildir; ithalat değeri tüm satış sonrası pazarının cirosu değildir."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta’da düzenlenecek INAPA, otomotiv yan sanayi firmaları ve sektör profesyonellerini buluşturuyor. Katılım ve ürün uygunluğunu VIAFA ile değerlendirebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade; Endonezya bildirimi, HS 8708, 2024–2025; VIAFA hesaplamaları; BM İstatistik Bölümü ürün sınıflandırması."
+    ]
+  },
+  "en": {
+    "title": "Indonesia’s motor vehicle parts and accessories imports reached $3.13 billion in 2025",
+    "summary": "Imports under HS 8708 totalled $3.13 billion in 2025; Türkiye’s share by value was 0.21%.",
+    "stats": [
+      [
+        "$3.13 billion",
+        "2025 imports"
+      ],
+      [
+        "−1.24%",
+        "Year-on-year value change"
+      ],
+      [
+        "0.21%",
+        "Türkiye’s share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import demand",
+        "Indonesia’s worldwide HS 8708 imports decreased from $3.17 billion in 2024 to $3.13 billion in 2025. Nominal value fell 1.24%, while reported weight rose from 361,300 to 402,000 tonnes."
+      ],
+      [
+        "Türkiye’s position",
+        "Indonesia reported imports of $6.70 million from Türkiye in 2025, down from $9.39 million in 2024. Türkiye accounted for approximately 0.21% of 2025 import value. Local buyer specifications and distribution options are worth exploring for manufacturers with suitable products; these figures do not guarantee sales."
+      ],
+      [
+        "Scope of the data",
+        "HS 8708 covers parts and accessories for motor vehicles under headings 8701–8705, including brakes, gearboxes, suspension, steering and body parts. Separately classified tyres and batteries are excluded; import value is not total aftermarket turnover."
+      ],
+      [
+        "INAPA 2027",
+        "Held in Jakarta on 26–28 May 2027, INAPA connects automotive parts suppliers with industry professionals. Contact VIAFA to assess participation and product fit."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, Indonesia-reported imports, HS 8708, 2024–2025; VIAFA calculations; UN Statistics Division product classification."
+    ]
+  }
+},
+{
+  "id": "vietnam-expressway-investment-2643km",
+  "category": "news",
+  "sector": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "date": "2026-12-29",
+  "slug": {
+    "tr": "vietnam-2643-km-otoyol-yatirimi",
+    "en": "vietnam-2643-km-expressway-investment"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "image": "machinery",
+  "metric": {
+    "tr": "2.643 km",
+    "en": "2,643 km"
+  },
+  "metricLabel": {
+    "tr": "2030 öncesi tamamlanması öngörülen otoyol yatırımları",
+    "en": "Expressway investment expected to be completed before 2030"
+  },
+  "tr": {
+    "title": "Vietnam’da 2030 öncesi 2.643 km otoyol yatırımı",
+    "summary": "Vietnam İnşaat Bakanlığının 26 Aralık 2026 raporuna göre yaklaşık 2.643 km otoyol yatırımı devam ediyor; projelerin 2030 öncesinde tamamlanması öngörülüyor.",
+    "stats": [
+      [
+        "2.643 km",
+        "Devam eden yatırımlar"
+      ],
+      [
+        "395 km",
+        "2026’da işletmeye açılan"
+      ],
+      [
+        "3.345 km",
+        "Mevcut otoyol ağı"
+      ]
+    ],
+    "sections": [
+      [
+        "Otoyol ağındaki gelişme",
+        "Vietnam’da 2026 yılında 395 km yeni otoyol işletmeye alındı; ülke genelindeki işletmedeki otoyol uzunluğu 3.345 km’ye ulaştı."
+      ],
+      [
+        "Önümüzdeki yatırım dönemi",
+        "Bakanlık yaklaşık 2.643 km otoyol için yatırımların sürdüğünü bildirdi. 2030’a kadar 5.000 km’nin üzerinde bir otoyol ağı hedefleniyor. Bu hedef, yeni yolların tamamlandığı anlamına gelmiyor."
+      ],
+      [
+        "Türk makine üreticileri için pazar sinyali",
+        "Hafriyat, sıkıştırma, asfalt ve beton üretimi, kırma-eleme ekipmanı üreten firmaların yerel yüklenicileri ve teknik gereksinimleri araştırması anlamlı. Bu bir açık ihale veya kesin sipariş duyurusu değildir."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027’de Hanoi’de düzenlenecek fuar, iş ve inşaat makineleri, madencilik ve ulaşım altyapısı profesyonellerini buluşturuyor. Katılım için VIAFA ile görüşebilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Vietnam Hükümet Haberleri (Báo Chính Phủ), 26 Aralık 2026; İnşaat Bakanlığı 2026 yıl sonu raporu."
+    ]
+  },
+  "en": {
+    "title": "Vietnam is investing in 2,643 km of expressways ahead of 2030",
+    "summary": "Viet Nam’s Ministry of Construction reported on 26 December 2026 that investment in about 2,643 km of expressways is continuing, with completion expected before 2030.",
+    "stats": [
+      [
+        "2,643 km",
+        "Ongoing investment"
+      ],
+      [
+        "395 km",
+        "Opened in 2026"
+      ],
+      [
+        "3,345 km",
+        "Operational network"
+      ]
+    ],
+    "sections": [
+      [
+        "Network development",
+        "Viet Nam opened 395 km of new expressways in 2026, bringing its operational expressway network to 3,345 km."
+      ],
+      [
+        "Investment outlook",
+        "About 2,643 km remains under investment. The country aims for a network exceeding 5,000 km by 2030; this is a target rather than completed new roads."
+      ],
+      [
+        "Market signals for Turkish manufacturers",
+        "Earthmoving, compaction, asphalt and concrete production, crushing and screening equipment manufacturers may find it worthwhile to follow local contractors and their technical requirements. The announcement is neither an open tender nor a confirmed equipment purchase."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "The exhibition takes place in Hanoi on 17–19 August 2027 and brings together construction equipment, mining and transport infrastructure professionals. Contact VIAFA to explore participation."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News (Báo Chính Phủ), 26 December 2026; Ministry of Construction 2026 year-end report."
+    ]
+  }
+},
+{
+  "id": "south-africa-digital-banking-crime-2025",
+  "category": "news",
+  "sector": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "date": "2026-12-29",
+  "slug": {
+    "tr": "guney-afrika-dijital-bankacilik-siber-guvenlik",
+    "en": "south-africa-digital-banking-cybersecurity"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "image": "security",
+  "metric": {
+    "tr": "2,4 milyar rand",
+    "en": "R2.4 billion"
+  },
+  "metricLabel": {
+    "tr": "2025 bildirilen dijital bankacılık suç kayıpları",
+    "en": "2025 reported digital banking crime losses"
+  },
+  "tr": {
+    "title": "Güney Afrika’da dijital bankacılık suçlarında bildirilen kayıp 2,4 milyar rand oldu",
+    "summary": "SABRIC’in 2025 istatistikleri dijital bankacılık güvenliğinin önemini ortaya koyarken, 24 Aralık 2026’da hükümet siber güvenlik kapasitesini güçlendirmeye yönelik çalışmalarını açıkladı.",
+    "stats": [
+      [
+        "2,4 milyar rand",
+        "2025 bildirilen kayıp"
+      ],
+      [
+        "~1,9 milyar rand",
+        "2024 bildirilen kayıp"
+      ],
+      [
+        ">%70",
+        "Banka uygulamasıyla ilişkili suçların kayıplardaki payı"
+      ]
+    ],
+    "sections": [
+      [
+        "Dijital bankacılıkta risk",
+        "SABRIC’in 2025 yıllık rapor açıklamasına göre Güney Afrika’da dijital bankacılık suçlarından kaynaklanan bildirilen kayıp 2024’te yaklaşık 1,9 milyar rand iken 2025’te 2,4 milyar randa çıktı. Banka uygulamalarıyla ilişkili suçlar 2025 kayıplarının %70’inden fazlasını oluşturdu."
+      ],
+      [
+        "Aralık ayında yeni açıklama",
+        "24 Aralık 2026’da GCIS, erken tespit, önleme, olaylara müdahale ve kritik dijital altyapının korunması için kurumlar arası koordinasyonu güçlendirmeye yönelik çalışmaları duyurdu."
+      ],
+      [
+        "Türk teknoloji firmaları için pazar sinyali",
+        "Kimlik doğrulama, güvenli erişim, dolandırıcılık önleme ve kurumsal veri güvenliği çözümleri sunan firmalar yerel iş ortaklarının gereksinimlerini değerlendirebilir. Rakamlar bildirilen suç kayıplarıdır; siber güvenlik harcaması, ithalat veya kesin satış fırsatı değildir."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "1–3 Haziran 2027’de Johannesburg’daki entegre fuar platformu siber güvenlik ve IT profesyonellerini de hedefliyor. Katılım seçeneklerini VIAFA ile değerlendirin."
+      ]
+    ],
+    "sources": [
+      "SABRIC 2025 Yıllık Bankacılık Suçları İstatistikleri açıklaması; Güney Afrika Hükümet İletişim ve Bilgi Sistemi (GCIS), SAnews, 24 Aralık 2026."
+    ]
+  },
+  "en": {
+    "title": "Reported digital banking crime losses in South Africa reached R2.4 billion",
+    "summary": "SABRIC’s 2025 figures underline the importance of digital banking security, while on 24 December 2026 the government outlined efforts to strengthen cybersecurity capacity.",
+    "stats": [
+      [
+        "R2.4 billion",
+        "2025 reported losses"
+      ],
+      [
+        "~R1.9 billion",
+        "2024 reported losses"
+      ],
+      [
+        ">70%",
+        "Share associated with banking apps"
+      ]
+    ],
+    "sections": [
+      [
+        "Digital banking risk",
+        "SABRIC’s 2025 annual report announcement puts reported digital banking crime losses in South Africa at R2.4 billion in 2025, compared with approximately R1.9 billion in 2024. Crime associated with banking apps accounted for more than 70% of the 2025 losses."
+      ],
+      [
+        "December government update",
+        "On 24 December 2026, GCIS outlined efforts to strengthen inter-agency coordination in early detection, prevention, incident response and the protection of critical digital infrastructure."
+      ],
+      [
+        "A market signal for Turkish technology firms",
+        "Providers of identity verification, secure access, fraud prevention and enterprise data security solutions can assess local partners’ requirements. The figures represent reported crime losses, not cybersecurity expenditure, imports or guaranteed sales."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "The integrated exhibition platform in Johannesburg on 1–3 June 2027 also targets IT and cybersecurity professionals. Discuss participation with VIAFA."
+      ]
+    ],
+    "sources": [
+      "SABRIC 2025 Annual Banking Crime Statistics announcement; South African Government Communication and Information System (GCIS), SAnews, 24 December 2026."
+    ]
+  }
+},
+{
   "id": "indonesia-lubricating-preparations-2025",
   "category": "analysis",
   "sector": "automotive",
