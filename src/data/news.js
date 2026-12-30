@@ -1,6 +1,333 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-vehicle-lighting-parts-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "date": "2026-12-30",
+  "slug": {
+    "tr": "endonezya-arac-aydinlatma-sinyal-aksami-ithalati",
+    "en": "indonesia-vehicle-lighting-signalling-parts-imports"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "image": "automotive",
+  "metric": {
+    "tr": "79,7 milyon $",
+    "en": "$79.7 million"
+  },
+  "metricLabel": {
+    "tr": "2025 araç aydınlatma, sinyal ve ilgili ekipman aksamı ithalatı",
+    "en": "2025 vehicle lighting, signalling and related equipment parts imports"
+  },
+  "tr": {
+    "title": "Endonezya’da araç aydınlatma ve sinyal aksamında 79,7 milyon dolarlık ithalat",
+    "summary": "2025’te bu grupta Türkiye’den ithalat değeri bir yılda %55,4 arttı.",
+    "stats": [
+      [
+        "79,7 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "+%55,4",
+        "Türkiye’den ithalat değeri artışı"
+      ],
+      [
+        "%0,11",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalatın ölçeği",
+        "Endonezya 2025’te HS 851290 grubunda 79,68 milyon dolar ve 3,55 milyon kg ithalat gerçekleştirdi. 2024’teki 76,21 milyon dolara göre nominal değer %4,55 arttı; ağırlık %6,02 geriledi."
+      ],
+      [
+        "Türkiye için pazar sinyali",
+        "Türkiye’den ithalat 2024’te 55.310 dolardan 2025’te 85.970 dolara ulaştı. %55,4’lük değer artışı ve yaklaşık %0,11’lik pay, Türk yan sanayi üreticilerinin iş bağlantılarını genişletme potansiyelini değerlendirmesi için bir işaret."
+      ],
+      [
+        "Hangi ürünler dahil?",
+        "HS 851290, araç ve bisikletlerde kullanılan elektrikli aydınlatma, sinyal, silecek, buz ve buğu çözücü cihazların aksamını kapsar; komple farlar bu kapsama dahil değildir. İthalat rakamı iç satış veya kesin sipariş hacmi değildir."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta’da düzenlenecek INAPA’da sektör profesyonelleriyle bağlantı kurma fırsatlarını VIAFA ile değerlendirin."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, Endonezya bildirimi (HS 851290, 2024–2025), BM İstatistik Bölümü sınıflaması; VIAFA hesaplamaları."
+    ]
+  },
+  "en": {
+    "title": "Indonesia’s vehicle lighting and signalling parts imports reached $79.7 million",
+    "summary": "The value of imports from Türkiye in this group grew 55.4% year on year in 2025.",
+    "stats": [
+      [
+        "$79.7 million",
+        "2025 total imports"
+      ],
+      [
+        "+55.4%",
+        "Import value growth from Türkiye"
+      ],
+      [
+        "0.11%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import scale",
+        "In 2025, Indonesia imported $79.68 million and 3.55 million kg under HS 851290. Compared with $76.21 million in 2024, nominal value increased 4.55%, while reported weight declined 6.02%."
+      ],
+      [
+        "Market signal for Türkiye",
+        "Imports from Türkiye rose from $55,310 in 2024 to $85,970 in 2025. A 55.4% increase in value and approximately 0.11% share offer a reason for Turkish manufacturers to explore broader business connections."
+      ],
+      [
+        "Product scope",
+        "HS 851290 covers parts for electrical lighting and signalling equipment, windscreen wipers, defrosters and demisters for cycles or motor vehicles. Complete headlamps are excluded. Import statistics do not represent domestic sales or confirmed orders."
+      ],
+      [
+        "INAPA 2027",
+        "INAPA takes place in Jakarta on 26–28 May 2027. Contact VIAFA to explore participation and connections with industry professionals."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, Indonesia-reported imports (HS 851290, 2024–2025), UN Statistics Division classification; VIAFA calculations."
+    ]
+  }
+},
+{
+  "id": "vietnam-gia-binh-airport-2026",
+  "category": "news",
+  "sector": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "date": "2026-12-30",
+  "slug": {
+    "tr": "vietnam-gia-binh-havalimani-yatirimi",
+    "en": "vietnam-gia-binh-airport-investment"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "image": "machinery",
+  "metric": {
+    "tr": "643 hektar",
+    "en": "643 hectares"
+  },
+  "metricLabel": {
+    "tr": "Gia Bình Havalimanı APEC 2027 için 1.1 etabı",
+    "en": "Gia Bình Airport phase 1.1 for APEC 2027"
+  },
+  "tr": {
+    "title": "Vietnam’da Gia Bình Havalimanı: 643 hektarlık inşaat etabı",
+    "summary": "Vietnam’ın Gia Bình Uluslararası Havalimanı ve bağlantı yollarındaki çalışmalar, inşaat makineleri üreticileri için güncel bir altyapı sinyali.",
+    "stats": [
+      [
+        "643 hektar",
+        "1.1 etabı"
+      ],
+      [
+        "500+",
+        "Bağlantı yolu büyük makine/ekipmanı"
+      ],
+      [
+        "31",
+        "Bağlantı yolunda çalışma cephesi"
+      ]
+    ],
+    "sections": [
+      [
+        "Havalimanı inşaatı",
+        "Vietnam Hükümet Haberleri’nin 3 Aralık 2026 tarihli açıklamasında APEC 2027 için 1.1 etabının 643 hektarlık sahasının yatırımcıya teslim edildiği ve pist beton çalışmalarında %94 seviyesine ulaşıldığı belirtildi."
+      ],
+      [
+        "Bağlantı altyapısı",
+        "1 Aralık itibarıyla Hanoi ile havalimanı arasındaki yolun iki kesiminde 500’ün üzerinde büyük makine ve ekipmanla 31 çalışma cephesi bildirildi. 41,2 km’lik güzergâhın 32,2 km’si öncelikli. 10 Aralık açıklaması daha fazla kaynak ve modern teknoloji ihtiyacını vurguladı."
+      ],
+      [
+        "Türk üreticileri için pazar sinyali",
+        "Beton üretimi, hafriyat ve yol yapım makineleri sunan firmalar, yerel yüklenicilerin ihtiyaçlarını ve servis koşullarını araştırabilir. Bu proje bilgileri yeni ihale veya kesin ekipman siparişi anlamına gelmez."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027’de Hanoi’de düzenlenecek CONTECH’te iş ve inşaat makineleri profesyonelleriyle bağlantı kurma seçeneklerini VIAFA ile değerlendirin."
+      ]
+    ],
+    "sources": [
+      "Vietnam Hükümet Haberleri (3 ve 10 Aralık 2026); İnşaat Bakanlığı sektörel haber kaynağı (3 Aralık 2026)."
+    ]
+  },
+  "en": {
+    "title": "Gia Bình Airport in Vietnam: a 643-hectare construction phase",
+    "summary": "Work on Gia Bình International Airport and its connecting roads offers a current infrastructure signal for machinery manufacturers.",
+    "stats": [
+      [
+        "643 hectares",
+        "Phase 1.1 area"
+      ],
+      [
+        "500+",
+        "Major machines/equipment on connecting road"
+      ],
+      [
+        "31",
+        "Connecting-road work fronts"
+      ]
+    ],
+    "sections": [
+      [
+        "Airport construction",
+        "Vietnam Government News reported on 3 December 2026 that the 643-hectare phase 1.1 site for APEC 2027 had been handed to the investor and runway concrete works had reached 94%."
+      ],
+      [
+        "Connecting infrastructure",
+        "As of 1 December, more than 500 major machines and equipment and 31 work fronts were reported across two sections of the Hanoi–airport road. Of the 41.2 km route, 32.2 km was prioritised. A 10 December announcement called for more resources and modern technology."
+      ],
+      [
+        "Market signal for Turkish manufacturers",
+        "Concrete production, earthmoving and road-building equipment suppliers may explore local contractor needs and service requirements. The project update does not constitute a new tender or confirmed equipment order."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "The exhibition in Hanoi on 17–19 August 2027 brings together construction machinery professionals. Contact VIAFA to explore participation."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News (3 and 10 December 2026); Ministry of Construction sector newspaper (3 December 2026)."
+    ]
+  }
+},
+{
+  "id": "south-africa-civil-drone-training-2026",
+  "category": "news",
+  "sector": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "date": "2026-12-30",
+  "slug": {
+    "tr": "guney-afrika-sivil-drone-teknolojileri",
+    "en": "south-africa-civil-drone-technology"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "image": "security",
+  "metric": {
+    "tr": "162 pilot adayı",
+    "en": "162 prospective pilots"
+  },
+  "metricLabel": {
+    "tr": "KwaZulu-Natal sivil drone eğitim programı",
+    "en": "KwaZulu-Natal civil drone training programme"
+  },
+  "tr": {
+    "title": "Güney Afrika’da sivil drone teknolojileri: 54 belediyeyi kapsayan eğitim programı",
+    "summary": "KwaZulu-Natal’ın pilot eğitimi girişimi, sivil drone ekosisteminde insan kaynağı yatırımının güncel bir örneği.",
+    "stats": [
+      [
+        "162",
+        "Genç pilot adayı"
+      ],
+      [
+        "54",
+        "Belediye"
+      ],
+      [
+        "2 Aralık 2026",
+        "Eyalet duyurusu"
+      ]
+    ],
+    "sections": [
+      [
+        "Eğitim programı",
+        "KwaZulu-Natal eyalet yönetiminin 2 Aralık 2026 tarihli duyurusuna göre 54 belediyedeki 162 genç akredite havacılık becerileri kazanmayı hedefleyen programa dahil edilecek. Eğitim Richards Bay Aviation School iş birliğiyle yürütülüyor."
+      ],
+      [
+        "Sivil kullanım alanları",
+        "Altyapı ve tesis denetimi, çevre gözlemi ve ölçümleme gibi kullanım alanları öne çıkıyor. Enerji kuruluşu Eskom 2026 sonuç açıklamasında drone tabanlı izlemeyi değerlendirdiğini ve uygulamaya aldığını belirtiyor."
+      ],
+      [
+        "Türk firmaları için pazar sinyali",
+        "Sivil drone, görüntüleme ve denetim ekipmanları ile eğitim hizmeti sağlayıcıları yetkili yerel operatörlerle iş ortaklıklarını değerlendirebilir. Eğitim hedefi, pazar büyüklüğü veya ürün siparişi değildir."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "1–3 Haziran 2027’de Johannesburg’daki entegre fuar platformunun kapsamında drone teknolojileri de var. Katılım için VIAFA ile iletişime geçin."
+      ]
+    ],
+    "sources": [
+      "KwaZulu-Natal Eyalet Yönetimi (2 Aralık 2026); Eskom 2026 sonuç açıklaması; SECUREX Africa 2027 resmî programı."
+    ]
+  },
+  "en": {
+    "title": "Civil drone technology in South Africa: a training programme covering 54 municipalities",
+    "summary": "KwaZulu-Natal’s initiative offers a timely example of investment in skills for the civilian drone ecosystem.",
+    "stats": [
+      [
+        "162",
+        "Young prospective pilots"
+      ],
+      [
+        "54",
+        "Municipalities"
+      ],
+      [
+        "2 Dec 2026",
+        "Provincial announcement"
+      ]
+    ],
+    "sections": [
+      [
+        "Training programme",
+        "According to the KwaZulu-Natal Provincial Government announcement on 2 December 2026, 162 young people from all 54 municipalities will take part in a programme designed to develop accredited aviation skills, in partnership with Richards Bay Aviation School."
+      ],
+      [
+        "Civil applications",
+        "Infrastructure and facility inspection, environmental monitoring and surveying are among civil applications. Energy utility Eskom reports in its 2026 results announcement that it is evaluating and deploying drone-based monitoring."
+      ],
+      [
+        "Market signal for Turkish suppliers",
+        "Civil drone, imaging and inspection equipment and training providers could explore partnerships with suitably authorised local operators. The training target is not a market-size figure or product order."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "The integrated exhibition platform in Johannesburg on 1–3 June 2027 includes drone technology. Contact VIAFA for participation."
+      ]
+    ],
+    "sources": [
+      "KwaZulu-Natal Provincial Government (2 December 2026); Eskom 2026 results announcement; SECUREX Africa 2027 official programme."
+    ]
+  }
+},
+{
   "id": "indonesia-motor-vehicle-parts-2025",
   "category": "analysis",
   "sector": "automotive",
