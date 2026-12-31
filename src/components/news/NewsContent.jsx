@@ -104,9 +104,9 @@ export function NewsIndex({lang}){
       {isArchive && <p className="news-archive-hint">{a.hint}</p>}
       <div className="news-archive__top"><h2>{isArchive?a.archive:a.recent}</h2><div className="news-filters" aria-label={t.section}>{['all','analysis','news'].map(key=><button key={key} type="button" aria-pressed={category===key} onClick={()=>{setCategory(key);setRequestedPage(1);}}>{t[key]}</button>)}</div></div>
       {isArchive && <div className="news-archive-controls">
-        <label>{a.year}<select value={year} onChange={e=>{setYear(e.target.value);setRequestedPage(1);}}><option value="">{a.allYears}</option>{years.map(item=><option key={item}>{item}</option>)}</select></label>
-        <label>{a.month}<select value={month} onChange={e=>{setMonth(e.target.value);setRequestedPage(1);}}><option value="">{a.allMonths}</option>{Array.from({length:12},(_,i)=><option key={i} value={String(i+1).padStart(2,'0')}>{new Intl.DateTimeFormat(lang==='tr'?'tr-TR':'en-GB',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2026,i,1)))}</option>)}</select></label>
-        <label>{a.fair}<select value={fair} onChange={e=>{setFair(e.target.value);setRequestedPage(1);}}><option value="">{a.allFairs}</option>{fairs.map(([slug,name])=><option key={slug} value={slug}>{name}</option>)}</select></label>
+        <label>{a.year}<select aria-label={a.year} value={year} onChange={e=>{setYear(e.target.value);setRequestedPage(1);}}><option value="">{a.allYears}</option>{years.map(item=><option key={item}>{item}</option>)}</select></label>
+        <label>{a.month}<select aria-label={a.month} value={month} onChange={e=>{setMonth(e.target.value);setRequestedPage(1);}}><option value="">{a.allMonths}</option>{Array.from({length:12},(_,i)=><option key={i} value={String(i+1).padStart(2,'0')}>{new Intl.DateTimeFormat(lang==='tr'?'tr-TR':'en-GB',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2026,i,1)))}</option>)}</select></label>
+        <label>{a.fair}<select aria-label={a.fair} value={fair} onChange={e=>{setFair(e.target.value);setRequestedPage(1);}}><option value="">{a.allFairs}</option>{fairs.map(([slug,name])=><option key={slug} value={slug}>{name}</option>)}</select></label>
         <button className="news-outline" type="button" onClick={clear}>{a.reset}</button>
       </div>}
       <p className="news-result-count" role="status">{articles.length} {a.results}</p>
