@@ -9,6 +9,7 @@ import Footer from '../layout/Footer';
 import SEO from '../seo/SEO';
 import NotFound from '../../pages/NotFound';
 import './NewsContent.css';
+import { istanbulDay, partitionNews, filterNews, archivePage } from './newsArchive';
 
 const COPY = {
   tr:{section:'Bilgi ve Haberler',eyebrow:'VIAFA · İhracat Perspektifi',intro:'Hedef pazarların nabzını tutun.',description:'Türk üreticileri için güncel sektör haberleri, doğrulanmış dış ticaret verileri ve uluslararası fuar fırsatları.',all:'Tümü',analysis:'Pazar Analizleri',news:'Sektör Haberleri',read:'Haberi oku',market:'Analizi oku',latest:'Son içerikler',viewAll:'Tüm Bilgi ve Haberler',back:'Tüm haber ve analizler',source:'Veri kaynakları ve kapsam',fair:'İlgili fuar',details:'Fuarı incele',inquiry:'Katılım bilgisi al',related:'Diğer içerikler',date:'Yayın tarihi',data:'Öne çıkan göstergeler',topics:{automotive:'Otomotiv',machinery:'İş ve İnşaat Makineleri',security:'Güvenlik',rail:'Demiryolu'}},
@@ -57,10 +58,66 @@ export function NewsPreview(){
   const {language}=useTranslation();const lang=language==='tr'?'tr':'en',t=COPY[lang];
   return <section className="news-home section-spacing"><div className="container"><div className="news-home__heading"><div><p className="news-kicker">{t.eyebrow}</p><h2>{t.section}</h2><p>{t.description}</p></div><Link className="news-outline" to={NEWS_PATHS[lang]}>{t.viewAll}<ArrowRight size={18}/></Link></div><Grid articles={newsArticles.slice(0,3)} lang={lang}/></div></section>;
 }
+const ARCHIVE_COPY = {
+  tr: {recent:'Son 7 gün',archive:'Haber arşivi',hint:'Yedi günlük güncel içeriklerin dışında kalan tüm yayınlarımızı burada bulabilirsiniz.',year:'Yıl',month:'Ay',fair:'Fuar',allYears:'Tüm yıllar',allMonths:'Tüm aylar',allFairs:'Tüm fuarlar',empty:'Bu seçimle eşleşen içerik bulunmuyor.',emptyArchive:'Henüz arşivlenmiş içerik yok. Yedi günden eski yayınlar burada otomatik olarak listelenecek.',previous:'Önceki',next:'Sonraki',page:'Sayfa',results:'içerik',reset:'Filtreleri temizle'},
+  en: {recent:'Last 7 days',archive:'News archive',hint:'Browse all publications older than the current seven-day window.',year:'Year',month:'Month',fair:'Exhibition',allYears:'All years',allMonths:'All months',allFairs:'All exhibitions',empty:'No content matches these filters.',emptyArchive:'No archived content yet. Publications older than seven days will appear here automatically.',previous:'Previous',next:'Next',page:'Page',results:'articles',reset:'Clear filters'},
+};
+
+function useIstanbulDay() {
+  const [today,setToday] = useState(istanbulDay);
+  useEffect(() => {
+    const refresh = () => setToday(istanbulDay());
+    const timer = window.setInterval(refresh, 30_000);
+    document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('focus', refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', refresh);
+      window.removeEventListener('focus', refresh);
+    };
+  }, []);
+  return today;
+}
+
 export function NewsIndex({lang}){
-  usePageLanguage(lang);useNewsAlternates(null,lang);const t=COPY[lang];const [filter,setFilter]=useState('all');
-  const articles=filter==='all'?newsArticles:newsArticles.filter(a=>a.category===filter);
-  return <><SEO title={`${t.section} | VIAFA`} description={t.description} image={`/news-assets/${newsArticles[0].id}-${lang}.png`} canonical={NEWS_PATHS[lang]}/><Header/><main className="news-page"><section className="news-hero"><div className="container news-hero__inner"><div><p className="news-kicker">{t.eyebrow}</p><h1>{t.section}</h1><p className="news-hero__lead">{t.intro}</p><p>{t.description}</p></div><div className="news-hero__marks"><div><BarChart3/><span>{t.analysis}</span></div><div><Newspaper/><span>{t.news}</span></div></div></div></section><section className="container news-archive"><div className="news-archive__top"><h2>{t.latest}</h2><div className="news-filters" aria-label={t.section}>{['all','analysis','news'].map(key=><button key={key} type="button" aria-pressed={filter===key} onClick={()=>setFilter(key)}>{t[key]}</button>)}</div></div><Grid articles={articles} lang={lang}/></section></main><Footer/></>;
+  usePageLanguage(lang);useNewsAlternates(null,lang);
+  const t=COPY[lang], a=ARCHIVE_COPY[lang], today=useIstanbulDay();
+  const [mode,setMode]=useState('recent'), [category,setCategory]=useState('all');
+  const [year,setYear]=useState(''), [month,setMonth]=useState(''), [fair,setFair]=useState('');
+  const [requestedPage,setRequestedPage]=useState(1);
+  const {recent,archive}=partitionNews(newsArticles,today);
+  const isArchive=mode==='archive';
+  const filters={category,year:isArchive?year:'',month:isArchive?month:'',fair:isArchive?fair:''};
+  const articles=filterNews(isArchive?archive:recent,filters);
+  const {total,page,items}=archivePage(articles,requestedPage);
+  const years=[...new Set(archive.map(item=>item.date.slice(0,4)))];
+  const fairs=[...new Map(archive.map(item=>[item.fair.slug,item.fair.name]))];
+  const chooseMode=next=>{setMode(next);setRequestedPage(1);};
+  const clear=()=>{setCategory('all');setYear('');setMonth('');setFair('');setRequestedPage(1);};
+  return <><SEO title={`${t.section} | VIAFA`} description={t.description} image={`/news-assets/${newsArticles[0].id}-${lang}.png`} canonical={NEWS_PATHS[lang]}/><Header/><main className="news-page">
+    <section className="news-hero"><div className="container news-hero__inner"><div><p className="news-kicker">{t.eyebrow}</p><h1>{t.section}</h1><p className="news-hero__lead">{t.intro}</p><p>{t.description}</p></div><div className="news-hero__marks"><div><BarChart3/><span>{t.analysis}</span></div><div><Newspaper/><span>{t.news}</span></div></div></div></section>
+    <section className="container news-archive">
+      <div className="news-list-switch" role="group" aria-label={t.section}>
+        <button type="button" aria-pressed={!isArchive} onClick={()=>chooseMode('recent')}>{a.recent} <span>{recent.length}</span></button>
+        <button type="button" aria-pressed={isArchive} onClick={()=>chooseMode('archive')}>{a.archive} <span>{archive.length}</span></button>
+      </div>
+      {isArchive && <p className="news-archive-hint">{a.hint}</p>}
+      <div className="news-archive__top"><h2>{isArchive?a.archive:a.recent}</h2><div className="news-filters" aria-label={t.section}>{['all','analysis','news'].map(key=><button key={key} type="button" aria-pressed={category===key} onClick={()=>{setCategory(key);setRequestedPage(1);}}>{t[key]}</button>)}</div></div>
+      {isArchive && <div className="news-archive-controls">
+        <label>{a.year}<select aria-label={a.year} value={year} onChange={e=>{setYear(e.target.value);setRequestedPage(1);}}><option value="">{a.allYears}</option>{years.map(item=><option key={item}>{item}</option>)}</select></label>
+        <label>{a.month}<select aria-label={a.month} value={month} onChange={e=>{setMonth(e.target.value);setRequestedPage(1);}}><option value="">{a.allMonths}</option>{Array.from({length:12},(_,i)=><option key={i} value={String(i+1).padStart(2,'0')}>{new Intl.DateTimeFormat(lang==='tr'?'tr-TR':'en-GB',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2026,i,1)))}</option>)}</select></label>
+        <label>{a.fair}<select aria-label={a.fair} value={fair} onChange={e=>{setFair(e.target.value);setRequestedPage(1);}}><option value="">{a.allFairs}</option>{fairs.map(([slug,name])=><option key={slug} value={slug}>{name}</option>)}</select></label>
+        <button className="news-outline" type="button" onClick={clear}>{a.reset}</button>
+      </div>}
+      <p className="news-result-count" role="status">{articles.length} {a.results}</p>
+      {articles.length ? <Grid articles={isArchive?items:articles} lang={lang}/> : <p className="news-empty">{isArchive&&!archive.length?a.emptyArchive:a.empty}</p>}
+      {isArchive && total>1 && <div className="news-pagination">
+        <button type="button" className="news-outline" disabled={page===1} onClick={()=>setRequestedPage(page-1)}>{a.previous}</button>
+        <span aria-live="polite">{a.page} {page} / {total}</span>
+        <button type="button" className="news-outline" disabled={page===total} onClick={()=>setRequestedPage(page+1)}>{a.next}</button>
+      </div>}
+    </section>
+  </main><Footer/></>;
 }
 export function NewsArticle({lang}){
   const {slug}=useParams();const article=newsArticles.find(a=>a.slug[lang]===slug);const t=COPY[lang];usePageLanguage(lang);useNewsAlternates(article,lang);
