@@ -1,6 +1,325 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-transmission-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "image": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "metric": {
+    "tr": "687,6 milyon $",
+    "en": "$687.6 million"
+  },
+  "metricLabel": {
+    "tr": "2025 motorlu araç şanzımanları ithalatı (HS 870840)",
+    "en": "2025 motor vehicle transmission imports (HS 870840)"
+  },
+  "date": "2026-12-31",
+  "slug": {
+    "tr": "endonezya-sanziman-ithalati",
+    "en": "indonesia-transmission-imports"
+  },
+  "tr": {
+    "title": "Endonezya şanzıman ithalatında 687,6 milyon dolara ulaştı",
+    "summary": "2025’te ithalat değeri %9,1 arttı. Türk üreticileri için hangi yeni iş bağlantıları öne çıkıyor?",
+    "stats": [
+      [
+        "687,6 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "+%9,1",
+        "İthalat değeri artışı"
+      ],
+      [
+        "%0,053",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat büyüklüğü",
+        "Dünya Bankası WITS/UN Comtrade verilerine göre Endonezya, 2025 yılında motorlu araç şanzımanları (HS 870840) kapsamında 687,6 milyon ABD doları ve 49,29 milyon kg ithalat bildirdi."
+      ],
+      [
+        "Değer ve miktar",
+        "2024’teki 630,3 milyon dolarlık ve 47,21 milyon kg’lık ithalatla karşılaştırıldığında değer %9,1, miktar %4,4 arttı. Bu veri yalnız HS 870840 kapsamındadır; diğer aktarma organlarını, toplam otomotiv satışlarını veya iç pazar büyüklüğünü ifade etmez."
+      ],
+      [
+        "Türkiye için fırsat",
+        "Türkiye kaynaklı ithalat 2025’te 365.620 dolar oldu; yaklaşık %0,053 değer payı, Türk üreticilerinin yeni ticari kanallar geliştirmesi için araştırılmaya değer bir pazar sinyali sunuyor. Ürün uyumu, yerel ithalatçı ve dağıtıcı ihtiyaçları ayrıca incelenmeli."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs’ta Cakarta’da otomotiv yan sanayi temsilcileri bir araya gelecek. Pazar ve katılım ayrıntıları için VIAFA ile iletişime geçin."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, 2024–2025, HS 870840"
+    ]
+  },
+  "en": {
+    "title": "Indonesia’s transmission imports reached USD 687.6 million",
+    "summary": "Import value grew 9.1% in 2025. What market opportunities can Turkish manufacturers explore?",
+    "stats": [
+      [
+        "$687.6 million",
+        "2025 total imports"
+      ],
+      [
+        "+9.1%",
+        "Import value growth"
+      ],
+      [
+        "0.053%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import scale",
+        "World Bank WITS/UN Comtrade records show Indonesia reported USD 687.6 million and 49.29 million kg in motor vehicle transmission imports (HS 870840) in 2025."
+      ],
+      [
+        "Value and volume",
+        "Compared with USD 630.3 million and 47.21 million kg in 2024, import value grew 9.1% and weight grew 4.4%. These figures cover HS 870840 only, not all drivetrain components, domestic automotive sales or total market size."
+      ],
+      [
+        "Opportunity for Türkiye",
+        "Imports from Türkiye reached USD 365,620 in 2025, corresponding to approximately 0.053% by value. This is a market signal worth exploring for Turkish manufacturers seeking new commercial channels; product fit and importer/distributor requirements warrant further research."
+      ],
+      [
+        "INAPA 2027",
+        "The exhibition brings automotive supply-industry professionals together in Jakarta, 26–28 May 2027. Contact VIAFA for market and participation details."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, 2024–2025, HS 870840"
+    ]
+  }
+},
+{
+  "id": "vietnam-quang-ninh-port-investments-2026",
+  "category": "news",
+  "sector": "machinery",
+  "image": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "metric": {
+    "tr": "22 milyon ton/yıl",
+    "en": "22m tonnes/year"
+  },
+  "metricLabel": {
+    "tr": "İki liman kümesi için tasarım kapasitesi hedefi",
+    "en": "Target combined design capacity of two port clusters"
+  },
+  "date": "2026-12-31",
+  "slug": {
+    "tr": "vietnam-quang-ninh-liman-yatirimlari",
+    "en": "vietnam-quang-ninh-port-investments"
+  },
+  "tr": {
+    "title": "Vietnam’da iki liman kümesi için 22 milyon ton/yıl kapasite hedefi",
+    "summary": "Quảng Ninh’de yeni liman altyapısı Türk iş ve inşaat makinesi üreticileri için hangi pazar sinyallerini veriyor?",
+    "stats": [
+      [
+        "22 milyon ton/yıl",
+        "İki liman kümesi toplam hedefi"
+      ],
+      [
+        "124,5 hektar",
+        "Sông Chanh 3 proje alanı"
+      ],
+      [
+        "2028 ilk çeyrek",
+        "İlk aşama faaliyet hedefi"
+      ]
+    ],
+    "sections": [
+      [
+        "Yeni altyapı adımı",
+        "Vietnam Hükümeti’nin 18 Aralık 2026 tarihli haberine göre Sông Chanh 3 Limanı’nın inşaatına başlandı ve Bắc Tiền Phong Sanayi Bölgesi liman sisteminin geliştirilmesi başlatıldı. İki kümenin tamamlandığında yıllık toplam 22 milyon ton yük elleçleme kapasitesine ulaşması planlanıyor."
+      ],
+      [
+        "Proje ölçeği",
+        "Sông Chanh 3 yaklaşık 124,5 hektar alanda geliştiriliyor. İlk aşaması üç iskele ve toplam 780 metre rıhtımla yıllık 6 milyon ton kapasiteyi, 2028’in ilk çeyreğinde faaliyete geçmeyi hedefliyor. Tamamlandığında kapasite 12 milyon ton/yıl, diğer liman kümesinde ise 10 milyon ton/yıl olarak öngörülüyor."
+      ],
+      [
+        "Türk makine üreticileri için",
+        "Liman saha hazırlığı, temel ve kazık uygulamaları, beton üretimi ve agrega işleme gibi alanlar, projelerin ilerleyişiyle takip edilebilecek ekipman segmentleri. Rakamlar tasarım hedefidir; doğrulanmış ekipman talebi veya açık ihale değildir."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos’ta Hanoi’de iş ve inşaat makineleri, madencilik ve ulaştırma altyapısı sektörleri için bir buluşma fırsatı. VIAFA üzerinden katılım bilgisi alın."
+      ]
+    ],
+    "sources": [
+      "Vietnam Hükümeti Haber Portalı, 18 Aralık 2026"
+    ]
+  },
+  "en": {
+    "title": "Vietnam targets 22 million tonnes of annual capacity across two port clusters",
+    "summary": "What market signals does Quảng Ninh’s port infrastructure development offer Turkish machinery manufacturers?",
+    "stats": [
+      [
+        "22m tonnes/year",
+        "Combined target for two port clusters"
+      ],
+      [
+        "124.5 hectares",
+        "Sông Chanh 3 project site"
+      ],
+      [
+        "Q1 2028",
+        "Target for first-phase operations"
+      ]
+    ],
+    "sections": [
+      [
+        "New infrastructure milestone",
+        "Vietnam’s Government News Portal reported on 18 December 2026 that construction of Sông Chanh 3 Port began and development of the Bắc Tiền Phong Industrial Park port system was activated. Together they are designed to handle 22 million tonnes annually once completed."
+      ],
+      [
+        "Project scale",
+        "Sông Chanh 3 covers approximately 124.5 hectares. The first phase envisages three berths spanning 780 metres, annual capacity of 6 million tonnes and operations starting in Q1 2028. Full design capacity is 12 million tonnes annually, with the other cluster projected at 10 million tonnes."
+      ],
+      [
+        "Machinery market signals",
+        "Site preparation, foundations and piling, concrete production, and aggregate processing are equipment segments worth monitoring as the projects progress. The figures are capacity targets, not confirmed equipment demand or an open tender."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "Meet the construction machinery, mining and transport infrastructure sectors in Hanoi, 17–19 August 2027. Contact VIAFA for participation information."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News Portal, 18 December 2026"
+    ]
+  }
+},
+{
+  "id": "south-africa-safety-headgear-2025",
+  "category": "analysis",
+  "sector": "security",
+  "image": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "metric": {
+    "tr": "10,46 milyon $",
+    "en": "$10.46 million"
+  },
+  "metricLabel": {
+    "tr": "2025 koruyucu başlık ve kask ithalatı (HS 650610)",
+    "en": "2025 safety headgear imports (HS 650610)"
+  },
+  "date": "2026-12-31",
+  "slug": {
+    "tr": "guney-afrika-koruyucu-baslik-kask-ithalati",
+    "en": "south-africa-safety-headgear-imports"
+  },
+  "tr": {
+    "title": "Güney Afrika’da koruyucu başlık ve kask ithalatı 10,46 milyon dolara ulaştı",
+    "summary": "2025’te HS 650610 grubundaki ithalat değeri %13,9 arttı. Türk üreticileri için hangi pazar fırsatları var?",
+    "stats": [
+      [
+        "10,46 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "+%13,9",
+        "İthalat değeri artışı"
+      ],
+      [
+        "%0,01’den az",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalat değeri yükseldi",
+        "Güney Afrika’nın bildirdiği Dünya Bankası WITS / UN Comtrade verilerine göre 2025 toplamı 10,459 milyon dolar ve 2,60 milyon adet; 2024’te 9,183 milyon dolar ve 2,82 milyon adetti. İthalat değeri %13,9 arttı, adet %7,8 azaldı. Bu veriler iç satışları değil dış ticareti gösterir."
+      ],
+      [
+        "Türkiye için pazar fırsatı",
+        "Türkiye’den 2025 ithalatı 980 dolar ve 43 adet olup toplam değerin %0,01’inden azına karşılık geliyor. Yerel distribütör ve iş güvenliği tedarikçileriyle bağlantı kurmak, ürün uygunluğu ve sertifikasyon gereksinimlerini değerlendirmek Türk üreticilerinin pazar araştırmasında öne çıkabilir."
+      ],
+      [
+        "Kapsam ve fuar bağlantısı",
+        "HS 650610 koruyucu başlık ve kaskları kapsar; iş baretlerinin yanı sıra iş dışı kullanıma yönelik koruyucu kasklar da bu gruba girebilir. Rakam yalnız iş bareti veya tüm KKD pazarı değildir. SECUREX Africa 2027 ve iş sağlığı/güvenliği bileşeni A-OSH, 1–3 Haziran 2027’de Johannesburg’da gerçekleşecek. Katılım için VIAFA ile iletişime geçin."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, 2024–2025, HS 650610"
+    ]
+  },
+  "en": {
+    "title": "South Africa’s safety headgear imports reached USD 10.46 million",
+    "summary": "Import value in HS 650610 rose by 13.9% in 2025, highlighting a market worth exploring for Turkish producers.",
+    "stats": [
+      [
+        "$10.46 million",
+        "2025 total imports"
+      ],
+      [
+        "+13.9%",
+        "Import value growth"
+      ],
+      [
+        "Less than 0.01%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import value increased",
+        "South Africa-reported World Bank WITS / UN Comtrade data put 2025 imports at USD 10.459 million and 2.60 million items, compared with USD 9.183 million and 2.82 million items in 2024. Value rose 13.9% while quantity fell 7.8%. These figures measure trade rather than domestic sales."
+      ],
+      [
+        "Market opportunity for Türkiye",
+        "South Africa imported USD 980 worth of goods in this category from Türkiye in 2025, representing 43 items and less than 0.01% of total import value. Establishing local distributor and occupational safety supplier connections and assessing product compliance and certification requirements may be valuable steps in evaluating this market."
+      ],
+      [
+        "Scope and exhibition",
+        "HS 650610 covers safety headgear, including occupational and non-occupational protective helmets. These figures do not measure the workplace hard-hat segment alone or the entire PPE market. SECUREX Africa 2027 and its occupational safety and health component A-OSH take place on 1–3 June 2027 in Johannesburg. Contact VIAFA for participation opportunities."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, 2024–2025, HS 650610"
+    ]
+  }
+},
+{
   "id": "indonesia-vehicle-lighting-parts-2025",
   "category": "analysis",
   "sector": "automotive",
