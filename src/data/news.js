@@ -1,6 +1,333 @@
 // Editorial content for VIAFA. Dates are publication dates, not dates of the underlying data.
 export const newsArticles = [
 {
+  "id": "indonesia-starter-battery-2025",
+  "category": "analysis",
+  "sector": "automotive",
+  "image": "automotive",
+  "country": {
+    "tr": "Endonezya",
+    "en": "Indonesia"
+  },
+  "fair": {
+    "name": "INAPA 2027",
+    "slug": "inapa-2027",
+    "date": {
+      "tr": "26–28 Mayıs 2027 · Cakarta",
+      "en": "26–28 May 2027 · Jakarta"
+    }
+  },
+  "metric": {
+    "tr": "93,5 milyon $",
+    "en": "$93.5 million"
+  },
+  "metricLabel": {
+    "tr": "2025 marş aküsü ithalatı (HS 850710)",
+    "en": "2025 starter battery imports (HS 850710)"
+  },
+  "date": "2027-01-01",
+  "slug": {
+    "tr": "endonezya-mars-akusu-ithalati",
+    "en": "indonesia-starter-battery-imports"
+  },
+  "tr": {
+    "title": "Endonezya’da 93,5 milyon dolarlık marş aküsü ithalatı",
+    "summary": "Endonezya 2025’te 1,61 milyon adet marş aküsü ithal etti. Türk akü üreticileri için yeni iş bağlantıları değerlendirilebilir.",
+    "stats": [
+      [
+        "93,5 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "1,61 milyon adet",
+        "2025 ithalat miktarı"
+      ],
+      [
+        "%0,055",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalatın boyutu",
+        "Dünya Bankası WITS/UN Comtrade verilerine göre Endonezya, 2025’te HS 850710 kapsamında 93.522.200 ABD doları değerinde ve 1.611.940 adet kurşun-asit marş aküsü ithal etti. 2024’te 105.757.960 dolar ve 1.770.570 adet olan ithalat, değer olarak %11,57, adet olarak %8,96 azaldı."
+      ],
+      [
+        "Türkiye için pazar potansiyeli",
+        "2025’te Türkiye kaynaklı ithalat 51.610 dolar ve 890 adet; Türkiye’nin ithalat değerindeki payı yaklaşık %0,055. Bu ölçekte bir ithalat pazarında Türk akü üreticilerinin ürün uyumluluğunu, yerel dağıtım ve servis ağlarını araştırarak yeni ticari bağlantılar geliştirmesi değerlendirilebilir."
+      ],
+      [
+        "Veri kapsamı",
+        "HS 850710, pistonlu motorların ilk çalıştırılmasında kullanılan kurşun-asit akümülatörleri kapsar; bütün akü pazarı veya elektrikli araç çekiş bataryaları değildir. İthalat değeri iç pazar satış tahmini veya satış garantisi değildir."
+      ],
+      [
+        "INAPA 2027",
+        "26–28 Mayıs 2027’de Cakarta JIExpo Kemayoran’da düzenlenecek INAPA, otomotiv yan sanayi ve satış sonrası tedarik firmaları için potansiyel iş ortaklarıyla görüşme platformu sunuyor. Katılım ve ayrıntılı bilgi için VIAFA ile iletişim kurabilirsiniz."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, 2024–2025, HS 850710 (H0)"
+    ]
+  },
+  "en": {
+    "title": "Indonesia imports USD 93.5 million in starter batteries",
+    "summary": "Indonesia imported 1.61 million starter batteries in 2025, providing a market signal for Turkish suppliers.",
+    "stats": [
+      [
+        "$93.5 million",
+        "2025 total imports"
+      ],
+      [
+        "1.61 million units",
+        "2025 import volume"
+      ],
+      [
+        "0.055%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import scale",
+        "World Bank WITS/UN Comtrade records show Indonesia imported USD 93,522,200 and 1,611,940 units of lead-acid starting batteries under HS 850710 in 2025. Imports were USD 105,757,960 and 1,770,570 units in 2024, a decline of 11.57% in nominal value and 8.96% in units."
+      ],
+      [
+        "Opportunity for Türkiye",
+        "Imports sourced from Türkiye reached USD 51,610 and 890 units in 2025, approximately 0.055% of total import value. This import market offers Turkish battery manufacturers a basis to explore product compatibility, local distribution and service partnerships."
+      ],
+      [
+        "Scope",
+        "HS 850710 covers lead-acid accumulators for starting piston engines, not the entire battery market or EV traction batteries. Import values are neither domestic sales estimates nor a guarantee of sales."
+      ],
+      [
+        "INAPA 2027",
+        "INAPA will be held 26–28 May 2027 at JIExpo Kemayoran, Jakarta, providing a platform for automotive component and aftermarket suppliers to meet potential business partners. Contact VIAFA for participation details."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, 2024–2025, HS 850710 (H0)"
+    ]
+  }
+},
+{
+  "id": "vietnam-ca-na-industrial-investment-2026",
+  "category": "news",
+  "sector": "machinery",
+  "image": "machinery",
+  "country": {
+    "tr": "Vietnam",
+    "en": "Vietnam"
+  },
+  "fair": {
+    "name": "CONTECH Vietnam 2027",
+    "slug": "contech-vietnam-2027",
+    "date": {
+      "tr": "17–19 Ağustos 2027 · Hanoi",
+      "en": "17–19 August 2027 · Hanoi"
+    }
+  },
+  "metric": {
+    "tr": "61,26 trilyon dong",
+    "en": "VND 61.26 trillion"
+  },
+  "metricLabel": {
+    "tr": "Cà Ná enerji ve sanayi projelerinin planlanan yatırım tutarı",
+    "en": "Combined planned Cà Ná energy and industrial investment"
+  },
+  "date": "2027-01-01",
+  "slug": {
+    "tr": "vietnam-ca-na-sanayi-yatirimi",
+    "en": "vietnam-ca-na-industrial-investment"
+  },
+  "tr": {
+    "title": "Vietnam’da 61,26 trilyon dongluk Cà Ná enerji ve sanayi yatırımı hazırlanıyor",
+    "summary": "Khánh Hòa’da iki büyük projenin 6 Ocak’ta temel atma töreni planlanıyor. İnşaat makineleri için yeni bir pazar sinyali.",
+    "stats": [
+      [
+        "61,26 trilyon dong",
+        "Toplam planlanan yatırım"
+      ],
+      [
+        "1.500 MW",
+        "LNG santrali kapasitesi"
+      ],
+      [
+        "378 hektar",
+        "Sanayi bölgesi ilk etabı"
+      ]
+    ],
+    "sections": [
+      [
+        "Yatırım ölçeği",
+        "Vietnam Hükümeti’nin 29 Aralık 2026 tarihli açıklamasına göre Khánh Hòa eyaletinde Cà Ná enerji santrali ile sanayi bölgesinin ilk etabı için toplam yaklaşık 61,26 trilyon dong yatırım planlanıyor. 6 Ocak 2027’de temel atma töreni hedefleniyor."
+      ],
+      [
+        "İnşaat takvimi",
+        "1.500 MW LNG santrali yaklaşık 57,385 trilyon dong değerinde; 2030 sonuna kadar işletmeye alınması hedefleniyor. Yaklaşık 378 hektarlık sanayi bölgesi ilk etabının yatırım tutarı 3,875 trilyon dong, bitiş hedefi Aralık 2028. Bazı zemin hazırlığı ve yardımcı imalatlar başlamış olsa da arsa teslimi ve dolgu malzemesi teminiyle ilgili hususlar sürüyor."
+      ],
+      [
+        "Türk üreticileri için sektör sinyali",
+        "Bu ölçekteki projeler hafriyat, sıkıştırma, agrega hazırlama ve beton teknolojileri üreten firmaların Vietnam pazarını incelemesi için somut bir gerekçe oluşturuyor. Veriler proje yatırım tutarıdır; doğrulanmış makine siparişi veya açık ihale değildir."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "17–19 Ağustos 2027, Hanoi VEC. Fuara katılım ve pazar hakkında VIAFA ile iletişime geçin."
+      ]
+    ],
+    "sources": [
+      "Vietnam Hükümeti Haber Portalı, 29 Aralık 2026"
+    ]
+  },
+  "en": {
+    "title": "Vietnam prepares Cà Ná energy and industrial investment of VND 61.26 trillion",
+    "summary": "Two major developments in Khánh Hòa have a groundbreaking ceremony targeted for 6 January, a new signal for construction machinery.",
+    "stats": [
+      [
+        "VND 61.26 trillion",
+        "Combined planned investment"
+      ],
+      [
+        "1,500 MW",
+        "LNG power plant capacity"
+      ],
+      [
+        "378 hectares",
+        "First-phase industrial zone"
+      ]
+    ],
+    "sections": [
+      [
+        "Investment scale",
+        "According to Vietnam’s Government News dated 29 December 2026, the Cà Ná power plant and first phase of an industrial zone in Khánh Hòa represent combined planned investment of approximately VND 61.26 trillion. Their groundbreaking ceremony is targeted for 6 January 2027."
+      ],
+      [
+        "Project schedule",
+        "The 1,500 MW LNG plant is valued at approximately VND 57.385 trillion and targets operation by end-2030. The roughly 378-hectare industrial zone’s first phase represents VND 3.875 trillion, with completion targeted for December 2028. Some site preparation and auxiliary works are underway; land access and fill-material supply issues remain."
+      ],
+      [
+        "Sector signal for Turkish manufacturers",
+        "Projects at this scale give earthmoving, compaction, aggregate-processing and concrete-equipment suppliers a reason to evaluate the Vietnamese market. These are planned project investment figures, not verified equipment orders or open tenders."
+      ],
+      [
+        "CONTECH Vietnam 2027",
+        "The exhibition takes place 17–19 August 2027, VEC Hanoi. Contact VIAFA for exhibition participation and market information."
+      ]
+    ],
+    "sources": [
+      "Vietnam Government News, 29 December 2026"
+    ]
+  }
+},
+{
+  "id": "south-africa-base-metal-lock-2025",
+  "category": "analysis",
+  "sector": "security",
+  "image": "security",
+  "country": {
+    "tr": "Güney Afrika",
+    "en": "South Africa"
+  },
+  "fair": {
+    "name": "SECUREX South Africa 2027",
+    "slug": "securex-south-africa-2027",
+    "date": {
+      "tr": "1–3 Haziran 2027 · Johannesburg",
+      "en": "1–3 June 2027 · Johannesburg"
+    }
+  },
+  "metric": {
+    "tr": "28,58 milyon $",
+    "en": "$28.58 million"
+  },
+  "metricLabel": {
+    "tr": "2025 metal kilit ithalatı (HS 830140)",
+    "en": "2025 base-metal lock imports (HS 830140)"
+  },
+  "date": "2027-01-01",
+  "slug": {
+    "tr": "guney-afrika-metal-kilit-ithalati",
+    "en": "south-africa-base-metal-lock-imports"
+  },
+  "tr": {
+    "title": "Güney Afrika’nın metal kilit ithalatı 28,58 milyon dolar",
+    "summary": "2025’te 10,49 milyon kg metal kilit ithalatı. Türk üreticileri için yeni güvenlik ve tesis yönetimi bağlantıları.",
+    "stats": [
+      [
+        "28,58 milyon $",
+        "2025 toplam ithalat"
+      ],
+      [
+        "10,49 milyon kg",
+        "2025 ithalat ağırlığı"
+      ],
+      [
+        "%0,19",
+        "Türkiye’nin değer payı"
+      ]
+    ],
+    "sections": [
+      [
+        "İthalatın büyüklüğü",
+        "WITS/UN Comtrade 2025 verilerinde Güney Afrika’nın HS 830140 kapsamında dünya genelinden metal kilit ithalatı 28,58 milyon dolar ve 10,49 milyon kg oldu. 2024’te 28,86 milyon dolar ve 11,38 milyon kg idi; değer %0,97, ağırlık %7,84 geriledi."
+      ],
+      [
+        "Türkiye’nin konumu",
+        "Türkiye’den ithalat 53.720 dolar ve 3.084 kg; değer bazında pay yaklaşık %0,19. Mevcut ticaret, Türk üreticilerinin yerel distribütörler, güvenlik entegratörleri ve tesis yöneticileriyle iş bağlantısı kurması için bir başlangıç noktası sunuyor."
+      ],
+      [
+        "Ürün kapsamı",
+        "Anahtarlı, kombinasyonlu veya elektrikle çalışan adi metal kilitler (motorlu taşıt ve mobilya için olanlar hariç); asma kilitler, ayrı anahtar ve parçalar başka kodlardadır. Bu ithalat kalemi tüm erişim kontrolü pazarı, iç satış veya kesin sipariş değildir."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "1–3 Haziran 2027, Johannesburg Gallagher Convention Centre; güvenlik, iş sağlığı ve güvenliği, yangın ve tesis yönetimini buluşturan platform. Türk üreticiler katılım ve iş bağlantıları için VIAFA ile iletişime geçebilir."
+      ]
+    ],
+    "sources": [
+      "Dünya Bankası WITS / UN Comtrade, 2024–2025, HS 830140"
+    ]
+  },
+  "en": {
+    "title": "South Africa’s imports of other base-metal locks reach USD 28.58 million",
+    "summary": "Imports of 10.49 million kg of base-metal locks in 2025 offer a market signal for Turkish suppliers.",
+    "stats": [
+      [
+        "$28.58 million",
+        "2025 total imports"
+      ],
+      [
+        "10.49 million kg",
+        "2025 import weight"
+      ],
+      [
+        "0.19%",
+        "Türkiye’s value share"
+      ]
+    ],
+    "sections": [
+      [
+        "Import scale",
+        "WITS/UN Comtrade records South Africa’s worldwide imports of base-metal locks under HS 830140 at USD 28.58 million and 10.49 million kg in 2025, against USD 28.86 million and 11.38 million kg in 2024. Value declined 0.97%; weight 7.84%."
+      ],
+      [
+        "Türkiye’s position",
+        "Imports from Türkiye reached USD 53,720 and 3,084 kg, approximately 0.19% by value. Existing trade offers a starting point for Turkish manufacturers to develop relationships with local distributors, security integrators and facilities managers."
+      ],
+      [
+        "Product coverage",
+        "Base-metal key-operated, combination or electrically operated locks other than motor-vehicle or furniture locks; separate padlocks, keys and parts belong to other codes. These are imports, not total access-control market sales or confirmed orders."
+      ],
+      [
+        "SECUREX Africa 2027",
+        "1–3 June 2027, Gallagher Convention Centre, Johannesburg. The integrated exhibition covers security, safety and health, fire protection and facilities. Turkish manufacturers can contact VIAFA to discuss exhibiting and business connections."
+      ]
+    ],
+    "sources": [
+      "World Bank WITS / UN Comtrade, 2024–2025, HS 830140"
+    ]
+  }
+},
+{
   "id": "indonesia-transmission-2025",
   "category": "analysis",
   "sector": "automotive",
